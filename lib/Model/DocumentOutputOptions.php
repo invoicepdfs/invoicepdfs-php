@@ -403,7 +403,7 @@ class DocumentOutputOptions implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets format
      *
-     * @param string|null $format format
+     * @param string|null $format `pdf` for a plain PDF. `facturx_pdf` embeds the EN 16931 CII XML in a PDF/A-3 (Factur-X / ZUGFeRD); only invoices and credit notes can be hybrid, and the document must pass the e-invoicing rules.
      *
      * @return self
      */
@@ -440,7 +440,7 @@ class DocumentOutputOptions implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets delivery
      *
-     * @param string|null $delivery delivery
+     * @param string|null $delivery `url` answers with JSON carrying a signed `download_url`. `binary` answers with the PDF bytes themselves; it cannot be combined with `async` mode.
      *
      * @return self
      */

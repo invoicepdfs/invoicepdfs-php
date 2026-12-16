@@ -181,7 +181,7 @@ class DocumentsApi
      *
      * Archive Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['archiveDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -199,7 +199,7 @@ class DocumentsApi
      *
      * Archive Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['archiveDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -358,7 +358,7 @@ class DocumentsApi
      *
      * Archive Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['archiveDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -379,7 +379,7 @@ class DocumentsApi
      *
      * Archive Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['archiveDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -429,7 +429,7 @@ class DocumentsApi
     /**
      * Create request for operation 'archiveDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['archiveDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -873,7 +873,7 @@ class DocumentsApi
      * Create Document
      *
      * @param  \InvoicePDFs\Model\DocumentCreateRequest $document_create_request document_create_request (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -892,7 +892,7 @@ class DocumentsApi
      * Create Document
      *
      * @param  \InvoicePDFs\Model\DocumentCreateRequest $document_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1052,7 +1052,7 @@ class DocumentsApi
      * Create Document
      *
      * @param  \InvoicePDFs\Model\DocumentCreateRequest $document_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1074,7 +1074,7 @@ class DocumentsApi
      * Create Document
      *
      * @param  \InvoicePDFs\Model\DocumentCreateRequest $document_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1125,7 +1125,7 @@ class DocumentsApi
      * Create request for operation 'createDocument'
      *
      * @param  \InvoicePDFs\Model\DocumentCreateRequest $document_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1227,9 +1227,9 @@ class DocumentsApi
      *
      * Create Document Render
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderOptions $document_render_options document_render_options (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentRender'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1247,9 +1247,9 @@ class DocumentsApi
      *
      * Create Document Render
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderOptions $document_render_options (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentRender'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1408,9 +1408,9 @@ class DocumentsApi
      *
      * Create Document Render
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderOptions $document_render_options (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentRender'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1431,9 +1431,9 @@ class DocumentsApi
      *
      * Create Document Render
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderOptions $document_render_options (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentRender'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1483,9 +1483,9 @@ class DocumentsApi
     /**
      * Create request for operation 'createDocumentRender'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderOptions $document_render_options (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentRender'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1602,7 +1602,7 @@ class DocumentsApi
      *
      * Delete Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1620,7 +1620,7 @@ class DocumentsApi
      *
      * Delete Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1814,7 +1814,7 @@ class DocumentsApi
      *
      * Delete Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1835,7 +1835,7 @@ class DocumentsApi
      *
      * Delete Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1885,7 +1885,7 @@ class DocumentsApi
     /**
      * Create request for operation 'deleteDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1983,7 +1983,7 @@ class DocumentsApi
      *
      * Duplicate Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2001,7 +2001,7 @@ class DocumentsApi
      *
      * Duplicate Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2160,7 +2160,7 @@ class DocumentsApi
      *
      * Duplicate Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2181,7 +2181,7 @@ class DocumentsApi
      *
      * Duplicate Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2231,7 +2231,7 @@ class DocumentsApi
     /**
      * Create request for operation 'duplicateDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2329,7 +2329,7 @@ class DocumentsApi
      *
      * Finalize Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['finalizeDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2347,7 +2347,7 @@ class DocumentsApi
      *
      * Finalize Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['finalizeDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2506,7 +2506,7 @@ class DocumentsApi
      *
      * Finalize Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['finalizeDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2527,7 +2527,7 @@ class DocumentsApi
      *
      * Finalize Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['finalizeDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2577,7 +2577,7 @@ class DocumentsApi
     /**
      * Create request for operation 'finalizeDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['finalizeDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2675,7 +2675,7 @@ class DocumentsApi
      *
      * Get Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2693,7 +2693,7 @@ class DocumentsApi
      *
      * Get Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2852,7 +2852,7 @@ class DocumentsApi
      *
      * Get Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2873,7 +2873,7 @@ class DocumentsApi
      *
      * Get Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2923,7 +2923,7 @@ class DocumentsApi
     /**
      * Create request for operation 'getDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3021,9 +3021,9 @@ class DocumentsApi
      *
      * List Document Deliveries
      *
-     * @param  string $document_id document_id (required)
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentDeliveries'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3041,9 +3041,9 @@ class DocumentsApi
      *
      * List Document Deliveries
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentDeliveries'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3202,9 +3202,9 @@ class DocumentsApi
      *
      * List Document Deliveries
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentDeliveries'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3225,9 +3225,9 @@ class DocumentsApi
      *
      * List Document Deliveries
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentDeliveries'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3277,9 +3277,9 @@ class DocumentsApi
     /**
      * Create request for operation 'listDocumentDeliveries'
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentDeliveries'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3403,10 +3403,10 @@ class DocumentsApi
      *
      * List Documents
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
-     * @param  string $document_type document_type (optional)
-     * @param  string $status status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $document_type Only documents of this type: &#x60;invoice&#x60;, &#x60;credit_note&#x60;, &#x60;debit_note&#x60;, &#x60;quote&#x60;, &#x60;receipt&#x60;, &#x60;proforma&#x60;, &#x60;purchase_order&#x60; or &#x60;delivery_note&#x60;. (optional)
+     * @param  string $status Only documents in this state: &#x60;draft&#x60;, &#x60;finalized&#x60;, &#x60;sent&#x60;, &#x60;paid&#x60;, &#x60;void&#x60; or &#x60;archived&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocuments'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3424,10 +3424,10 @@ class DocumentsApi
      *
      * List Documents
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $document_type (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $document_type Only documents of this type: &#x60;invoice&#x60;, &#x60;credit_note&#x60;, &#x60;debit_note&#x60;, &#x60;quote&#x60;, &#x60;receipt&#x60;, &#x60;proforma&#x60;, &#x60;purchase_order&#x60; or &#x60;delivery_note&#x60;. (optional)
+     * @param  string $status Only documents in this state: &#x60;draft&#x60;, &#x60;finalized&#x60;, &#x60;sent&#x60;, &#x60;paid&#x60;, &#x60;void&#x60; or &#x60;archived&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocuments'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3586,10 +3586,10 @@ class DocumentsApi
      *
      * List Documents
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $document_type (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $document_type Only documents of this type: &#x60;invoice&#x60;, &#x60;credit_note&#x60;, &#x60;debit_note&#x60;, &#x60;quote&#x60;, &#x60;receipt&#x60;, &#x60;proforma&#x60;, &#x60;purchase_order&#x60; or &#x60;delivery_note&#x60;. (optional)
+     * @param  string $status Only documents in this state: &#x60;draft&#x60;, &#x60;finalized&#x60;, &#x60;sent&#x60;, &#x60;paid&#x60;, &#x60;void&#x60; or &#x60;archived&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocuments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3610,10 +3610,10 @@ class DocumentsApi
      *
      * List Documents
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $document_type (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $document_type Only documents of this type: &#x60;invoice&#x60;, &#x60;credit_note&#x60;, &#x60;debit_note&#x60;, &#x60;quote&#x60;, &#x60;receipt&#x60;, &#x60;proforma&#x60;, &#x60;purchase_order&#x60; or &#x60;delivery_note&#x60;. (optional)
+     * @param  string $status Only documents in this state: &#x60;draft&#x60;, &#x60;finalized&#x60;, &#x60;sent&#x60;, &#x60;paid&#x60;, &#x60;void&#x60; or &#x60;archived&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocuments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3663,10 +3663,10 @@ class DocumentsApi
     /**
      * Create request for operation 'listDocuments'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $document_type (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $document_type Only documents of this type: &#x60;invoice&#x60;, &#x60;credit_note&#x60;, &#x60;debit_note&#x60;, &#x60;quote&#x60;, &#x60;receipt&#x60;, &#x60;proforma&#x60;, &#x60;purchase_order&#x60; or &#x60;delivery_note&#x60;. (optional)
+     * @param  string $status Only documents in this state: &#x60;draft&#x60;, &#x60;finalized&#x60;, &#x60;sent&#x60;, &#x60;paid&#x60;, &#x60;void&#x60; or &#x60;archived&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocuments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3795,7 +3795,7 @@ class DocumentsApi
      *
      * Mark Paid
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markPaid'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3813,7 +3813,7 @@ class DocumentsApi
      *
      * Mark Paid
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markPaid'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3972,7 +3972,7 @@ class DocumentsApi
      *
      * Mark Paid
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markPaid'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3993,7 +3993,7 @@ class DocumentsApi
      *
      * Mark Paid
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markPaid'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4043,7 +4043,7 @@ class DocumentsApi
     /**
      * Create request for operation 'markPaid'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markPaid'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4141,7 +4141,7 @@ class DocumentsApi
      *
      * Mark Sent
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markSent'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -4159,7 +4159,7 @@ class DocumentsApi
      *
      * Mark Sent
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markSent'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -4318,7 +4318,7 @@ class DocumentsApi
      *
      * Mark Sent
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markSent'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4339,7 +4339,7 @@ class DocumentsApi
      *
      * Mark Sent
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markSent'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4389,7 +4389,7 @@ class DocumentsApi
     /**
      * Create request for operation 'markSent'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markSent'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4487,7 +4487,7 @@ class DocumentsApi
      *
      * Mark Unpaid
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markUnpaid'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -4505,7 +4505,7 @@ class DocumentsApi
      *
      * Mark Unpaid
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markUnpaid'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -4664,7 +4664,7 @@ class DocumentsApi
      *
      * Mark Unpaid
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markUnpaid'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4685,7 +4685,7 @@ class DocumentsApi
      *
      * Mark Unpaid
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markUnpaid'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4735,7 +4735,7 @@ class DocumentsApi
     /**
      * Create request for operation 'markUnpaid'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['markUnpaid'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -4834,7 +4834,7 @@ class DocumentsApi
      * Render Document
      *
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request document_render_request (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['renderDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -4853,7 +4853,7 @@ class DocumentsApi
      * Render Document
      *
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['renderDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -5048,7 +5048,7 @@ class DocumentsApi
      * Render Document
      *
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['renderDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -5070,7 +5070,7 @@ class DocumentsApi
      * Render Document
      *
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['renderDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -5121,7 +5121,7 @@ class DocumentsApi
      * Create request for operation 'renderDocument'
      *
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['renderDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -5223,7 +5223,7 @@ class DocumentsApi
      *
      * Restore Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -5241,7 +5241,7 @@ class DocumentsApi
      *
      * Restore Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -5400,7 +5400,7 @@ class DocumentsApi
      *
      * Restore Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -5421,7 +5421,7 @@ class DocumentsApi
      *
      * Restore Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -5471,7 +5471,7 @@ class DocumentsApi
     /**
      * Create request for operation 'restoreDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -5569,7 +5569,7 @@ class DocumentsApi
      *
      * Send Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DeliverySendRequest $delivery_send_request delivery_send_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendDocument'] to see the possible values for this operation
      *
@@ -5588,7 +5588,7 @@ class DocumentsApi
      *
      * Send Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DeliverySendRequest $delivery_send_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendDocument'] to see the possible values for this operation
      *
@@ -5748,7 +5748,7 @@ class DocumentsApi
      *
      * Send Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DeliverySendRequest $delivery_send_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendDocument'] to see the possible values for this operation
      *
@@ -5770,7 +5770,7 @@ class DocumentsApi
      *
      * Send Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DeliverySendRequest $delivery_send_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendDocument'] to see the possible values for this operation
      *
@@ -5821,7 +5821,7 @@ class DocumentsApi
     /**
      * Create request for operation 'sendDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DeliverySendRequest $delivery_send_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['sendDocument'] to see the possible values for this operation
      *
@@ -5934,7 +5934,7 @@ class DocumentsApi
      *
      * Update Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentPatchRequest $document_patch_request document_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateDocument'] to see the possible values for this operation
      *
@@ -5953,7 +5953,7 @@ class DocumentsApi
      *
      * Update Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentPatchRequest $document_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateDocument'] to see the possible values for this operation
      *
@@ -6113,7 +6113,7 @@ class DocumentsApi
      *
      * Update Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentPatchRequest $document_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateDocument'] to see the possible values for this operation
      *
@@ -6135,7 +6135,7 @@ class DocumentsApi
      *
      * Update Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentPatchRequest $document_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateDocument'] to see the possible values for this operation
      *
@@ -6186,7 +6186,7 @@ class DocumentsApi
     /**
      * Create request for operation 'updateDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\DocumentPatchRequest $document_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateDocument'] to see the possible values for this operation
      *
@@ -6644,7 +6644,7 @@ class DocumentsApi
      *
      * Void Document
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['voidDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -6662,7 +6662,7 @@ class DocumentsApi
      *
      * Void Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['voidDocument'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -6821,7 +6821,7 @@ class DocumentsApi
      *
      * Void Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['voidDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -6842,7 +6842,7 @@ class DocumentsApi
      *
      * Void Document
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['voidDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -6892,7 +6892,7 @@ class DocumentsApi
     /**
      * Create request for operation 'voidDocument'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['voidDocument'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

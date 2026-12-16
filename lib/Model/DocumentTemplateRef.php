@@ -316,7 +316,7 @@ class DocumentTemplateRef implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets id
      *
-     * @param string $id id
+     * @param string $id Which design to print with: a built-in template such as `tpl_modern` or `tpl_classic`, or the `id` of a custom template.
      *
      * @return self
      */

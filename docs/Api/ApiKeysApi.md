@@ -99,7 +99,7 @@ $apiInstance = new InvoicePDFs\Api\ApiKeysApi(
     new GuzzleHttp\Client(),
     $config
 );
-$api_key_id = 'api_key_id_example'; // string
+$api_key_id = 'api_key_id_example'; // string | The API key's `id` — not the secret key itself — as returned when it was created or listed.
 
 try {
     $result = $apiInstance->getApiKey($api_key_id);
@@ -113,7 +113,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **api_key_id** | **string**|  | |
+| **api_key_id** | **string**| The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. | |
 
 ### Return type
 
@@ -216,7 +216,7 @@ $apiInstance = new InvoicePDFs\Api\ApiKeysApi(
     new GuzzleHttp\Client(),
     $config
 );
-$api_key_id = 'api_key_id_example'; // string
+$api_key_id = 'api_key_id_example'; // string | The API key's `id` — not the secret key itself — as returned when it was created or listed.
 
 try {
     $result = $apiInstance->revokeApiKey($api_key_id);
@@ -230,7 +230,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **api_key_id** | **string**|  | |
+| **api_key_id** | **string**| The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. | |
 
 ### Return type
 
@@ -276,7 +276,7 @@ $apiInstance = new InvoicePDFs\Api\ApiKeysApi(
     new GuzzleHttp\Client(),
     $config
 );
-$api_key_id = 'api_key_id_example'; // string
+$api_key_id = 'api_key_id_example'; // string | The API key's `id` — not the secret key itself — as returned when it was created or listed.
 
 try {
     $result = $apiInstance->rotateApiKey($api_key_id);
@@ -290,7 +290,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **api_key_id** | **string**|  | |
+| **api_key_id** | **string**| The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. | |
 
 ### Return type
 
@@ -336,7 +336,7 @@ $apiInstance = new InvoicePDFs\Api\ApiKeysApi(
     new GuzzleHttp\Client(),
     $config
 );
-$api_key_id = 'api_key_id_example'; // string
+$api_key_id = 'api_key_id_example'; // string | The API key's `id` — not the secret key itself — as returned when it was created or listed.
 $api_key_patch_request = new \InvoicePDFs\Model\ApiKeyPatchRequest(); // \InvoicePDFs\Model\ApiKeyPatchRequest
 
 try {
@@ -351,7 +351,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **api_key_id** | **string**|  | |
+| **api_key_id** | **string**| The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. | |
 | **api_key_patch_request** | [**\InvoicePDFs\Model\ApiKeyPatchRequest**](../Model/ApiKeyPatchRequest.md)|  | |
 
 ### Return type

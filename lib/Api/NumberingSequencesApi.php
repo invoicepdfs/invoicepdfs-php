@@ -145,7 +145,7 @@ class NumberingSequencesApi
      *
      * Consume Sequence Number
      *
-     * @param  string $sequence_id sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['consumeSequenceNumber'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -163,7 +163,7 @@ class NumberingSequencesApi
      *
      * Consume Sequence Number
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['consumeSequenceNumber'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -322,7 +322,7 @@ class NumberingSequencesApi
      *
      * Consume Sequence Number
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['consumeSequenceNumber'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -343,7 +343,7 @@ class NumberingSequencesApi
      *
      * Consume Sequence Number
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['consumeSequenceNumber'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -393,7 +393,7 @@ class NumberingSequencesApi
     /**
      * Create request for operation 'consumeSequenceNumber'
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['consumeSequenceNumber'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -836,7 +836,7 @@ class NumberingSequencesApi
      *
      * Delete Sequence
      *
-     * @param  string $sequence_id sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteSequence'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -854,7 +854,7 @@ class NumberingSequencesApi
      *
      * Delete Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteSequence'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1013,7 +1013,7 @@ class NumberingSequencesApi
      *
      * Delete Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1034,7 +1034,7 @@ class NumberingSequencesApi
      *
      * Delete Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1084,7 +1084,7 @@ class NumberingSequencesApi
     /**
      * Create request for operation 'deleteSequence'
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1182,7 +1182,7 @@ class NumberingSequencesApi
      *
      * Get Sequence
      *
-     * @param  string $sequence_id sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getSequence'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1200,7 +1200,7 @@ class NumberingSequencesApi
      *
      * Get Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getSequence'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1359,7 +1359,7 @@ class NumberingSequencesApi
      *
      * Get Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1380,7 +1380,7 @@ class NumberingSequencesApi
      *
      * Get Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1430,7 +1430,7 @@ class NumberingSequencesApi
     /**
      * Create request for operation 'getSequence'
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1528,8 +1528,8 @@ class NumberingSequencesApi
      *
      * List Sequences
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listSequences'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1547,8 +1547,8 @@ class NumberingSequencesApi
      *
      * List Sequences
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listSequences'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1707,8 +1707,8 @@ class NumberingSequencesApi
      *
      * List Sequences
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listSequences'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1729,8 +1729,8 @@ class NumberingSequencesApi
      *
      * List Sequences
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listSequences'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1780,8 +1780,8 @@ class NumberingSequencesApi
     /**
      * Create request for operation 'listSequences'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listSequences'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1890,7 +1890,7 @@ class NumberingSequencesApi
      *
      * Preview Sequence
      *
-     * @param  string $sequence_id sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewSequence'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1908,7 +1908,7 @@ class NumberingSequencesApi
      *
      * Preview Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewSequence'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2067,7 +2067,7 @@ class NumberingSequencesApi
      *
      * Preview Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2088,7 +2088,7 @@ class NumberingSequencesApi
      *
      * Preview Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2138,7 +2138,7 @@ class NumberingSequencesApi
     /**
      * Create request for operation 'previewSequence'
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewSequence'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2236,7 +2236,7 @@ class NumberingSequencesApi
      *
      * Update Sequence
      *
-     * @param  string $sequence_id sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\NumberingSequencePatchRequest $numbering_sequence_patch_request numbering_sequence_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateSequence'] to see the possible values for this operation
      *
@@ -2255,7 +2255,7 @@ class NumberingSequencesApi
      *
      * Update Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\NumberingSequencePatchRequest $numbering_sequence_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateSequence'] to see the possible values for this operation
      *
@@ -2415,7 +2415,7 @@ class NumberingSequencesApi
      *
      * Update Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\NumberingSequencePatchRequest $numbering_sequence_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateSequence'] to see the possible values for this operation
      *
@@ -2437,7 +2437,7 @@ class NumberingSequencesApi
      *
      * Update Sequence
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\NumberingSequencePatchRequest $numbering_sequence_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateSequence'] to see the possible values for this operation
      *
@@ -2488,7 +2488,7 @@ class NumberingSequencesApi
     /**
      * Create request for operation 'updateSequence'
      *
-     * @param  string $sequence_id (required)
+     * @param  string $sequence_id The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\NumberingSequencePatchRequest $numbering_sequence_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateSequence'] to see the possible values for this operation
      *

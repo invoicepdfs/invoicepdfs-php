@@ -34,8 +34,8 @@ $apiInstance = new InvoicePDFs\Api\LogsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$status = ''; // string
-$limit = 100; // int
+$status = ''; // string | `success` for requests answered below 400, `error` for 400 and above. Omit it for both.
+$limit = 100; // int | How many items to return in this page. Fewer come back on the last page.
 
 try {
     $result = $apiInstance->listLogs($status, $limit);
@@ -49,8 +49,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **status** | **string**|  | [optional] [default to &#39;&#39;] |
-| **limit** | **int**|  | [optional] [default to 100] |
+| **status** | **string**| &#x60;success&#x60; for requests answered below 400, &#x60;error&#x60; for 400 and above. Omit it for both. | [optional] [default to &#39;&#39;] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 100] |
 
 ### Return type
 

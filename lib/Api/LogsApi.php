@@ -127,8 +127,8 @@ class LogsApi
      *
      * List Logs
      *
-     * @param  string $status status (optional, default to '')
-     * @param  int $limit limit (optional, default to 100)
+     * @param  string $status &#x60;success&#x60; for requests answered below 400, &#x60;error&#x60; for 400 and above. Omit it for both. (optional, default to '')
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 100)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listLogs'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -146,8 +146,8 @@ class LogsApi
      *
      * List Logs
      *
-     * @param  string $status (optional, default to '')
-     * @param  int $limit (optional, default to 100)
+     * @param  string $status &#x60;success&#x60; for requests answered below 400, &#x60;error&#x60; for 400 and above. Omit it for both. (optional, default to '')
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 100)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listLogs'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -306,8 +306,8 @@ class LogsApi
      *
      * List Logs
      *
-     * @param  string $status (optional, default to '')
-     * @param  int $limit (optional, default to 100)
+     * @param  string $status &#x60;success&#x60; for requests answered below 400, &#x60;error&#x60; for 400 and above. Omit it for both. (optional, default to '')
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 100)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listLogs'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -328,8 +328,8 @@ class LogsApi
      *
      * List Logs
      *
-     * @param  string $status (optional, default to '')
-     * @param  int $limit (optional, default to 100)
+     * @param  string $status &#x60;success&#x60; for requests answered below 400, &#x60;error&#x60; for 400 and above. Omit it for both. (optional, default to '')
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 100)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listLogs'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -379,8 +379,8 @@ class LogsApi
     /**
      * Create request for operation 'listLogs'
      *
-     * @param  string $status (optional, default to '')
-     * @param  int $limit (optional, default to 100)
+     * @param  string $status &#x60;success&#x60; for requests answered below 400, &#x60;error&#x60; for 400 and above. Omit it for both. (optional, default to '')
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 100)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listLogs'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

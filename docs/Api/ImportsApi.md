@@ -37,7 +37,7 @@ $apiInstance = new InvoicePDFs\Api\ImportsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$import_id = 'import_id_example'; // string
+$import_id = 'import_id_example'; // string | The import's `id`, as returned when the file was uploaded.
 
 try {
     $result = $apiInstance->cancelImport($import_id);
@@ -51,7 +51,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **import_id** | **string**|  | |
+| **import_id** | **string**| The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. | |
 
 ### Return type
 
@@ -97,7 +97,7 @@ $apiInstance = new InvoicePDFs\Api\ImportsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$import_id = 'import_id_example'; // string
+$import_id = 'import_id_example'; // string | The import's `id`, as returned when the file was uploaded.
 
 try {
     $result = $apiInstance->confirmImport($import_id);
@@ -111,7 +111,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **import_id** | **string**|  | |
+| **import_id** | **string**| The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. | |
 
 ### Return type
 
@@ -217,7 +217,7 @@ $apiInstance = new InvoicePDFs\Api\ImportsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$import_id = 'import_id_example'; // string
+$import_id = 'import_id_example'; // string | The import's `id`, as returned when the file was uploaded.
 
 try {
     $result = $apiInstance->getImport($import_id);
@@ -231,7 +231,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **import_id** | **string**|  | |
+| **import_id** | **string**| The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. | |
 
 ### Return type
 

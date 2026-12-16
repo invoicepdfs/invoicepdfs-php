@@ -499,7 +499,7 @@ class WebhooksApi
      *
      * Delete Webhook Endpoint
      *
-     * @param  string $endpoint_id endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -517,7 +517,7 @@ class WebhooksApi
      *
      * Delete Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -676,7 +676,7 @@ class WebhooksApi
      *
      * Delete Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -697,7 +697,7 @@ class WebhooksApi
      *
      * Delete Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -747,7 +747,7 @@ class WebhooksApi
     /**
      * Create request for operation 'deleteWebhookEndpoint'
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -845,7 +845,7 @@ class WebhooksApi
      *
      * Get Webhook Delivery
      *
-     * @param  string $delivery_id delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -863,7 +863,7 @@ class WebhooksApi
      *
      * Get Webhook Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1022,7 +1022,7 @@ class WebhooksApi
      *
      * Get Webhook Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1043,7 +1043,7 @@ class WebhooksApi
      *
      * Get Webhook Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1093,7 +1093,7 @@ class WebhooksApi
     /**
      * Create request for operation 'getWebhookDelivery'
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1191,7 +1191,7 @@ class WebhooksApi
      *
      * Get Webhook Endpoint
      *
-     * @param  string $endpoint_id endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1209,7 +1209,7 @@ class WebhooksApi
      *
      * Get Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1368,7 +1368,7 @@ class WebhooksApi
      *
      * Get Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1389,7 +1389,7 @@ class WebhooksApi
      *
      * Get Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1439,7 +1439,7 @@ class WebhooksApi
     /**
      * Create request for operation 'getWebhookEndpoint'
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1537,8 +1537,8 @@ class WebhooksApi
      *
      * List Webhook Deliveries
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookDeliveries'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1556,8 +1556,8 @@ class WebhooksApi
      *
      * List Webhook Deliveries
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookDeliveries'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1716,8 +1716,8 @@ class WebhooksApi
      *
      * List Webhook Deliveries
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookDeliveries'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1738,8 +1738,8 @@ class WebhooksApi
      *
      * List Webhook Deliveries
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookDeliveries'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1789,8 +1789,8 @@ class WebhooksApi
     /**
      * Create request for operation 'listWebhookDeliveries'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookDeliveries'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1899,8 +1899,8 @@ class WebhooksApi
      *
      * List Webhook Endpoints
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookEndpoints'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1918,8 +1918,8 @@ class WebhooksApi
      *
      * List Webhook Endpoints
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookEndpoints'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2078,8 +2078,8 @@ class WebhooksApi
      *
      * List Webhook Endpoints
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookEndpoints'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2100,8 +2100,8 @@ class WebhooksApi
      *
      * List Webhook Endpoints
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookEndpoints'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2151,8 +2151,8 @@ class WebhooksApi
     /**
      * Create request for operation 'listWebhookEndpoints'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWebhookEndpoints'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2261,7 +2261,7 @@ class WebhooksApi
      *
      * Retry Webhook Delivery
      *
-     * @param  string $delivery_id delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2279,7 +2279,7 @@ class WebhooksApi
      *
      * Retry Webhook Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2438,7 +2438,7 @@ class WebhooksApi
      *
      * Retry Webhook Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2459,7 +2459,7 @@ class WebhooksApi
      *
      * Retry Webhook Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2509,7 +2509,7 @@ class WebhooksApi
     /**
      * Create request for operation 'retryWebhookDelivery'
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryWebhookDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2607,7 +2607,7 @@ class WebhooksApi
      *
      * Rotate Webhook Secret
      *
-     * @param  string $endpoint_id endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateWebhookSecret'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2625,7 +2625,7 @@ class WebhooksApi
      *
      * Rotate Webhook Secret
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateWebhookSecret'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2784,7 +2784,7 @@ class WebhooksApi
      *
      * Rotate Webhook Secret
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateWebhookSecret'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2805,7 +2805,7 @@ class WebhooksApi
      *
      * Rotate Webhook Secret
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateWebhookSecret'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2855,7 +2855,7 @@ class WebhooksApi
     /**
      * Create request for operation 'rotateWebhookSecret'
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateWebhookSecret'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2953,7 +2953,7 @@ class WebhooksApi
      *
      * Test Webhook Endpoint
      *
-     * @param  string $endpoint_id endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['testWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2971,7 +2971,7 @@ class WebhooksApi
      *
      * Test Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['testWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3130,7 +3130,7 @@ class WebhooksApi
      *
      * Test Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['testWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3151,7 +3151,7 @@ class WebhooksApi
      *
      * Test Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['testWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3201,7 +3201,7 @@ class WebhooksApi
     /**
      * Create request for operation 'testWebhookEndpoint'
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['testWebhookEndpoint'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3299,7 +3299,7 @@ class WebhooksApi
      *
      * Update Webhook Endpoint
      *
-     * @param  string $endpoint_id endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WebhookEndpointPatchRequest $webhook_endpoint_patch_request webhook_endpoint_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWebhookEndpoint'] to see the possible values for this operation
      *
@@ -3318,7 +3318,7 @@ class WebhooksApi
      *
      * Update Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WebhookEndpointPatchRequest $webhook_endpoint_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWebhookEndpoint'] to see the possible values for this operation
      *
@@ -3478,7 +3478,7 @@ class WebhooksApi
      *
      * Update Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WebhookEndpointPatchRequest $webhook_endpoint_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWebhookEndpoint'] to see the possible values for this operation
      *
@@ -3500,7 +3500,7 @@ class WebhooksApi
      *
      * Update Webhook Endpoint
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WebhookEndpointPatchRequest $webhook_endpoint_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWebhookEndpoint'] to see the possible values for this operation
      *
@@ -3551,7 +3551,7 @@ class WebhooksApi
     /**
      * Create request for operation 'updateWebhookEndpoint'
      *
-     * @param  string $endpoint_id (required)
+     * @param  string $endpoint_id The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WebhookEndpointPatchRequest $webhook_endpoint_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWebhookEndpoint'] to see the possible values for this operation
      *

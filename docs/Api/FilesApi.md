@@ -36,7 +36,7 @@ $apiInstance = new InvoicePDFs\Api\FilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$file_id = 'file_id_example'; // string
+$file_id = 'file_id_example'; // string | The file's `id`, as returned when it was uploaded.
 
 try {
     $result = $apiInstance->deleteFile($file_id);
@@ -50,7 +50,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **file_id** | **string**|  | |
+| **file_id** | **string**| The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. | |
 
 ### Return type
 
@@ -96,7 +96,7 @@ $apiInstance = new InvoicePDFs\Api\FilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$file_id = 'file_id_example'; // string
+$file_id = 'file_id_example'; // string | The file's `id`, as returned when it was uploaded.
 
 try {
     $result = $apiInstance->getFile($file_id);
@@ -110,7 +110,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **file_id** | **string**|  | |
+| **file_id** | **string**| The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. | |
 
 ### Return type
 
@@ -157,7 +157,7 @@ $apiInstance = new InvoicePDFs\Api\FilesApi(
     $config
 );
 $file = "/path/to/file.txt"; // \SplFileObject
-$idempotency_key = 'idempotency_key_example'; // string
+$idempotency_key = 'idempotency_key_example'; // string | Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection.
 
 try {
     $result = $apiInstance->uploadFile($file, $idempotency_key);
@@ -172,7 +172,7 @@ try {
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **file** | **\SplFileObject****\SplFileObject**|  | |
-| **idempotency_key** | **string**|  | [optional] |
+| **idempotency_key** | **string**| Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. | [optional] |
 
 ### Return type
 

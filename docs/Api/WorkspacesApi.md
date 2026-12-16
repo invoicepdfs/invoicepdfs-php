@@ -42,9 +42,9 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$workspace_id = 'workspace_id_example'; // string
+$workspace_id = 'workspace_id_example'; // string | The workspace's `id`, as returned when it was created or listed.
 $workspace_member_create_request = new \InvoicePDFs\Model\WorkspaceMemberCreateRequest(); // \InvoicePDFs\Model\WorkspaceMemberCreateRequest
-$idempotency_key = 'idempotency_key_example'; // string
+$idempotency_key = 'idempotency_key_example'; // string | Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection.
 
 try {
     $result = $apiInstance->addWorkspaceMember($workspace_id, $workspace_member_create_request, $idempotency_key);
@@ -58,9 +58,9 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **workspace_id** | **string**|  | |
+| **workspace_id** | **string**| The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **workspace_member_create_request** | [**\InvoicePDFs\Model\WorkspaceMemberCreateRequest**](../Model/WorkspaceMemberCreateRequest.md)|  | |
-| **idempotency_key** | **string**|  | [optional] |
+| **idempotency_key** | **string**| Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. | [optional] |
 
 ### Return type
 
@@ -107,7 +107,7 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     $config
 );
 $workspace_create_request = new \InvoicePDFs\Model\WorkspaceCreateRequest(); // \InvoicePDFs\Model\WorkspaceCreateRequest
-$idempotency_key = 'idempotency_key_example'; // string
+$idempotency_key = 'idempotency_key_example'; // string | Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection.
 
 try {
     $result = $apiInstance->createWorkspace($workspace_create_request, $idempotency_key);
@@ -122,7 +122,7 @@ try {
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **workspace_create_request** | [**\InvoicePDFs\Model\WorkspaceCreateRequest**](../Model/WorkspaceCreateRequest.md)|  | |
-| **idempotency_key** | **string**|  | [optional] |
+| **idempotency_key** | **string**| Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. | [optional] |
 
 ### Return type
 
@@ -168,7 +168,7 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$workspace_id = 'workspace_id_example'; // string
+$workspace_id = 'workspace_id_example'; // string | The workspace's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->deleteWorkspace($workspace_id);
@@ -182,7 +182,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **workspace_id** | **string**|  | |
+| **workspace_id** | **string**| The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -228,7 +228,7 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$workspace_id = 'workspace_id_example'; // string
+$workspace_id = 'workspace_id_example'; // string | The workspace's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->getWorkspace($workspace_id);
@@ -242,7 +242,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **workspace_id** | **string**|  | |
+| **workspace_id** | **string**| The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -288,7 +288,7 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$workspace_id = 'workspace_id_example'; // string
+$workspace_id = 'workspace_id_example'; // string | The workspace's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->listWorkspaceMembers($workspace_id);
@@ -302,7 +302,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **workspace_id** | **string**|  | |
+| **workspace_id** | **string**| The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -348,8 +348,8 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listWorkspaces($limit, $cursor);
@@ -363,8 +363,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -410,8 +410,8 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$workspace_id = 'workspace_id_example'; // string
-$member_id = 'member_id_example'; // string
+$workspace_id = 'workspace_id_example'; // string | The workspace's `id`, as returned when it was created or listed.
+$member_id = 'member_id_example'; // string | The workspace member's `id`, from the workspace's member list.
 
 try {
     $result = $apiInstance->removeWorkspaceMember($workspace_id, $member_id);
@@ -425,8 +425,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **workspace_id** | **string**|  | |
-| **member_id** | **string**|  | |
+| **workspace_id** | **string**| The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
+| **member_id** | **string**| The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. | |
 
 ### Return type
 
@@ -472,9 +472,9 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$workspace_id = 'workspace_id_example'; // string
+$workspace_id = 'workspace_id_example'; // string | The workspace's `id`, as returned when it was created or listed.
 $workspace_patch_request = new \InvoicePDFs\Model\WorkspacePatchRequest(); // \InvoicePDFs\Model\WorkspacePatchRequest
-$idempotency_key = 'idempotency_key_example'; // string
+$idempotency_key = 'idempotency_key_example'; // string | Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection.
 
 try {
     $result = $apiInstance->updateWorkspace($workspace_id, $workspace_patch_request, $idempotency_key);
@@ -488,9 +488,9 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **workspace_id** | **string**|  | |
+| **workspace_id** | **string**| The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **workspace_patch_request** | [**\InvoicePDFs\Model\WorkspacePatchRequest**](../Model/WorkspacePatchRequest.md)|  | |
-| **idempotency_key** | **string**|  | [optional] |
+| **idempotency_key** | **string**| Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. | [optional] |
 
 ### Return type
 
@@ -536,8 +536,8 @@ $apiInstance = new InvoicePDFs\Api\WorkspacesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$workspace_id = 'workspace_id_example'; // string
-$member_id = 'member_id_example'; // string
+$workspace_id = 'workspace_id_example'; // string | The workspace's `id`, as returned when it was created or listed.
+$member_id = 'member_id_example'; // string | The workspace member's `id`, from the workspace's member list.
 $workspace_member_patch_request = new \InvoicePDFs\Model\WorkspaceMemberPatchRequest(); // \InvoicePDFs\Model\WorkspaceMemberPatchRequest
 
 try {
@@ -552,8 +552,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **workspace_id** | **string**|  | |
-| **member_id** | **string**|  | |
+| **workspace_id** | **string**| The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
+| **member_id** | **string**| The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. | |
 | **workspace_member_patch_request** | [**\InvoicePDFs\Model\WorkspaceMemberPatchRequest**](../Model/WorkspaceMemberPatchRequest.md)|  | |
 
 ### Return type

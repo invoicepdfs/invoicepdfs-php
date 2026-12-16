@@ -133,7 +133,7 @@ class DocumentAttachmentsApi
      *
      * Create Document Attachment
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\InvoiceAttachmentCreateRequest $invoice_attachment_create_request invoice_attachment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentAttachment'] to see the possible values for this operation
      *
@@ -152,7 +152,7 @@ class DocumentAttachmentsApi
      *
      * Create Document Attachment
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\InvoiceAttachmentCreateRequest $invoice_attachment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentAttachment'] to see the possible values for this operation
      *
@@ -312,7 +312,7 @@ class DocumentAttachmentsApi
      *
      * Create Document Attachment
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\InvoiceAttachmentCreateRequest $invoice_attachment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentAttachment'] to see the possible values for this operation
      *
@@ -334,7 +334,7 @@ class DocumentAttachmentsApi
      *
      * Create Document Attachment
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\InvoiceAttachmentCreateRequest $invoice_attachment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentAttachment'] to see the possible values for this operation
      *
@@ -385,7 +385,7 @@ class DocumentAttachmentsApi
     /**
      * Create request for operation 'createDocumentAttachment'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\InvoiceAttachmentCreateRequest $invoice_attachment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentAttachment'] to see the possible values for this operation
      *
@@ -498,8 +498,8 @@ class DocumentAttachmentsApi
      *
      * Delete Document Attachment
      *
-     * @param  string $document_id document_id (required)
-     * @param  string $attachment_id attachment_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $attachment_id The attachment&#39;s &#x60;id&#x60;, from the document&#39;s attachment list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocumentAttachment'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -517,8 +517,8 @@ class DocumentAttachmentsApi
      *
      * Delete Document Attachment
      *
-     * @param  string $document_id (required)
-     * @param  string $attachment_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $attachment_id The attachment&#39;s &#x60;id&#x60;, from the document&#39;s attachment list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocumentAttachment'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -677,8 +677,8 @@ class DocumentAttachmentsApi
      *
      * Delete Document Attachment
      *
-     * @param  string $document_id (required)
-     * @param  string $attachment_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $attachment_id The attachment&#39;s &#x60;id&#x60;, from the document&#39;s attachment list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocumentAttachment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -699,8 +699,8 @@ class DocumentAttachmentsApi
      *
      * Delete Document Attachment
      *
-     * @param  string $document_id (required)
-     * @param  string $attachment_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $attachment_id The attachment&#39;s &#x60;id&#x60;, from the document&#39;s attachment list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocumentAttachment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -750,8 +750,8 @@ class DocumentAttachmentsApi
     /**
      * Create request for operation 'deleteDocumentAttachment'
      *
-     * @param  string $document_id (required)
-     * @param  string $attachment_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $attachment_id The attachment&#39;s &#x60;id&#x60;, from the document&#39;s attachment list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteDocumentAttachment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -864,7 +864,7 @@ class DocumentAttachmentsApi
      *
      * List Document Attachments
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentAttachments'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -882,7 +882,7 @@ class DocumentAttachmentsApi
      *
      * List Document Attachments
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentAttachments'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1041,7 +1041,7 @@ class DocumentAttachmentsApi
      *
      * List Document Attachments
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentAttachments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1062,7 +1062,7 @@ class DocumentAttachmentsApi
      *
      * List Document Attachments
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentAttachments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1112,7 +1112,7 @@ class DocumentAttachmentsApi
     /**
      * Create request for operation 'listDocumentAttachments'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentAttachments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

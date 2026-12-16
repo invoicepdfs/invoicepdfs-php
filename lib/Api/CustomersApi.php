@@ -140,7 +140,7 @@ class CustomersApi
      * Create Customer
      *
      * @param  \InvoicePDFs\Model\CustomerCreate $customer_create customer_create (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -159,7 +159,7 @@ class CustomersApi
      * Create Customer
      *
      * @param  \InvoicePDFs\Model\CustomerCreate $customer_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -319,7 +319,7 @@ class CustomersApi
      * Create Customer
      *
      * @param  \InvoicePDFs\Model\CustomerCreate $customer_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -341,7 +341,7 @@ class CustomersApi
      * Create Customer
      *
      * @param  \InvoicePDFs\Model\CustomerCreate $customer_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -392,7 +392,7 @@ class CustomersApi
      * Create request for operation 'createCustomer'
      *
      * @param  \InvoicePDFs\Model\CustomerCreate $customer_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -494,7 +494,7 @@ class CustomersApi
      *
      * Delete Customer
      *
-     * @param  string $customer_id customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -512,7 +512,7 @@ class CustomersApi
      *
      * Delete Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -706,7 +706,7 @@ class CustomersApi
      *
      * Delete Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -727,7 +727,7 @@ class CustomersApi
      *
      * Delete Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -777,7 +777,7 @@ class CustomersApi
     /**
      * Create request for operation 'deleteCustomer'
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -875,7 +875,7 @@ class CustomersApi
      *
      * Get Customer
      *
-     * @param  string $customer_id customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -893,7 +893,7 @@ class CustomersApi
      *
      * Get Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1052,7 +1052,7 @@ class CustomersApi
      *
      * Get Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1073,7 +1073,7 @@ class CustomersApi
      *
      * Get Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1123,7 +1123,7 @@ class CustomersApi
     /**
      * Create request for operation 'getCustomer'
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1221,8 +1221,8 @@ class CustomersApi
      *
      * List Customers
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1240,8 +1240,8 @@ class CustomersApi
      *
      * List Customers
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1400,8 +1400,8 @@ class CustomersApi
      *
      * List Customers
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1422,8 +1422,8 @@ class CustomersApi
      *
      * List Customers
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1473,8 +1473,8 @@ class CustomersApi
     /**
      * Create request for operation 'listCustomers'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1583,9 +1583,9 @@ class CustomersApi
      *
      * Update Customer
      *
-     * @param  string $customer_id customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\CustomerPatch $customer_patch customer_patch (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1603,9 +1603,9 @@ class CustomersApi
      *
      * Update Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\CustomerPatch $customer_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateCustomer'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1764,9 +1764,9 @@ class CustomersApi
      *
      * Update Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\CustomerPatch $customer_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1787,9 +1787,9 @@ class CustomersApi
      *
      * Update Customer
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\CustomerPatch $customer_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1839,9 +1839,9 @@ class CustomersApi
     /**
      * Create request for operation 'updateCustomer'
      *
-     * @param  string $customer_id (required)
+     * @param  string $customer_id The customer&#39;s &#x60;id&#x60; (starts &#x60;cus_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\CustomerPatch $customer_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateCustomer'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

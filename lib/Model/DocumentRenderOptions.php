@@ -367,7 +367,7 @@ class DocumentRenderOptions implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets template_id
      *
-     * @param string|null $template_id template_id
+     * @param string|null $template_id Which design to print with: a built-in template such as `tpl_modern` or `tpl_classic`, or the `id` of a custom template.
      *
      * @return self
      */
@@ -433,7 +433,7 @@ class DocumentRenderOptions implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets page_size
      *
-     * @param string|null $page_size page_size
+     * @param string|null $page_size `LETTER` or `A4`.
      *
      * @return self
      */

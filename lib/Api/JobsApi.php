@@ -136,7 +136,7 @@ class JobsApi
      *
      * Cancel Job
      *
-     * @param  string $job_id job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelJob'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -154,7 +154,7 @@ class JobsApi
      *
      * Cancel Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelJob'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -313,7 +313,7 @@ class JobsApi
      *
      * Cancel Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -334,7 +334,7 @@ class JobsApi
      *
      * Cancel Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -384,7 +384,7 @@ class JobsApi
     /**
      * Create request for operation 'cancelJob'
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -482,7 +482,7 @@ class JobsApi
      *
      * Get Job
      *
-     * @param  string $job_id job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getJob'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -500,7 +500,7 @@ class JobsApi
      *
      * Get Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getJob'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -659,7 +659,7 @@ class JobsApi
      *
      * Get Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -680,7 +680,7 @@ class JobsApi
      *
      * Get Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -730,7 +730,7 @@ class JobsApi
     /**
      * Create request for operation 'getJob'
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -828,8 +828,8 @@ class JobsApi
      *
      * List Jobs
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listJobs'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -847,8 +847,8 @@ class JobsApi
      *
      * List Jobs
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listJobs'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1007,8 +1007,8 @@ class JobsApi
      *
      * List Jobs
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listJobs'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1029,8 +1029,8 @@ class JobsApi
      *
      * List Jobs
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listJobs'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1080,8 +1080,8 @@ class JobsApi
     /**
      * Create request for operation 'listJobs'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listJobs'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1190,7 +1190,7 @@ class JobsApi
      *
      * Retry Job
      *
-     * @param  string $job_id job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryJob'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1208,7 +1208,7 @@ class JobsApi
      *
      * Retry Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryJob'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1367,7 +1367,7 @@ class JobsApi
      *
      * Retry Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1388,7 +1388,7 @@ class JobsApi
      *
      * Retry Job
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1438,7 +1438,7 @@ class JobsApi
     /**
      * Create request for operation 'retryJob'
      *
-     * @param  string $job_id (required)
+     * @param  string $job_id The job&#39;s &#x60;id&#x60;, as returned when the job was started. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryJob'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

@@ -98,7 +98,7 @@ $apiInstance = new InvoicePDFs\Api\TaxRatesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$tax_rate_id = 'tax_rate_id_example'; // string
+$tax_rate_id = 'tax_rate_id_example'; // string | The tax rate's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->deleteTaxRate($tax_rate_id);
@@ -112,7 +112,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **tax_rate_id** | **string**|  | |
+| **tax_rate_id** | **string**| The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -158,7 +158,7 @@ $apiInstance = new InvoicePDFs\Api\TaxRatesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$tax_rate_id = 'tax_rate_id_example'; // string
+$tax_rate_id = 'tax_rate_id_example'; // string | The tax rate's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->getTaxRate($tax_rate_id);
@@ -172,7 +172,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **tax_rate_id** | **string**|  | |
+| **tax_rate_id** | **string**| The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -218,8 +218,8 @@ $apiInstance = new InvoicePDFs\Api\TaxRatesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listTaxRates($limit, $cursor);
@@ -233,8 +233,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -280,7 +280,7 @@ $apiInstance = new InvoicePDFs\Api\TaxRatesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$tax_rate_id = 'tax_rate_id_example'; // string
+$tax_rate_id = 'tax_rate_id_example'; // string | The tax rate's `id`, as returned when it was created or listed.
 $tax_rate_patch_request = new \InvoicePDFs\Model\TaxRatePatchRequest(); // \InvoicePDFs\Model\TaxRatePatchRequest
 
 try {
@@ -295,7 +295,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **tax_rate_id** | **string**|  | |
+| **tax_rate_id** | **string**| The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **tax_rate_patch_request** | [**\InvoicePDFs\Model\TaxRatePatchRequest**](../Model/TaxRatePatchRequest.md)|  | |
 
 ### Return type

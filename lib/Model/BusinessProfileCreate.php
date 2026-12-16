@@ -396,7 +396,7 @@ class BusinessProfileCreate implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets legal_name
      *
-     * @param string $legal_name legal_name
+     * @param string $legal_name Your registered company name. Printed as the seller's legal name, and as the name too unless `display_name` is set.
      *
      * @return self
      */

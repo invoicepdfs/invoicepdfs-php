@@ -38,7 +38,7 @@ $apiInstance = new InvoicePDFs\Api\PaymentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$document_id = 'document_id_example'; // string
+$document_id = 'document_id_example'; // string | The document's `id`, as returned when it was created or listed.
 $payment_create_request = new \InvoicePDFs\Model\PaymentCreateRequest(); // \InvoicePDFs\Model\PaymentCreateRequest
 
 try {
@@ -53,7 +53,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **document_id** | **string**|  | |
+| **document_id** | **string**| The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **payment_create_request** | [**\InvoicePDFs\Model\PaymentCreateRequest**](../Model/PaymentCreateRequest.md)|  | |
 
 ### Return type
@@ -100,7 +100,7 @@ $apiInstance = new InvoicePDFs\Api\PaymentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$payment_id = 'payment_id_example'; // string
+$payment_id = 'payment_id_example'; // string | The payment's `id`, as returned when it was recorded.
 
 try {
     $result = $apiInstance->deletePayment($payment_id);
@@ -114,7 +114,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **payment_id** | **string**|  | |
+| **payment_id** | **string**| The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. | |
 
 ### Return type
 
@@ -160,7 +160,7 @@ $apiInstance = new InvoicePDFs\Api\PaymentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$payment_id = 'payment_id_example'; // string
+$payment_id = 'payment_id_example'; // string | The payment's `id`, as returned when it was recorded.
 
 try {
     $result = $apiInstance->getPayment($payment_id);
@@ -174,7 +174,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **payment_id** | **string**|  | |
+| **payment_id** | **string**| The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. | |
 
 ### Return type
 
@@ -220,9 +220,9 @@ $apiInstance = new InvoicePDFs\Api\PaymentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$document_id = 'document_id_example'; // string
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$document_id = 'document_id_example'; // string | The document's `id`, as returned when it was created or listed.
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listDocumentPayments($document_id, $limit, $cursor);
@@ -236,9 +236,9 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **document_id** | **string**|  | |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **document_id** | **string**| The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -284,7 +284,7 @@ $apiInstance = new InvoicePDFs\Api\PaymentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$payment_id = 'payment_id_example'; // string
+$payment_id = 'payment_id_example'; // string | The payment's `id`, as returned when it was recorded.
 $payment_patch_request = new \InvoicePDFs\Model\PaymentPatchRequest(); // \InvoicePDFs\Model\PaymentPatchRequest
 
 try {
@@ -299,7 +299,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **payment_id** | **string**|  | |
+| **payment_id** | **string**| The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. | |
 | **payment_patch_request** | [**\InvoicePDFs\Model\PaymentPatchRequest**](../Model/PaymentPatchRequest.md)|  | |
 
 ### Return type

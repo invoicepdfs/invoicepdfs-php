@@ -36,7 +36,7 @@ $apiInstance = new InvoicePDFs\Api\DocumentAttachmentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$document_id = 'document_id_example'; // string
+$document_id = 'document_id_example'; // string | The document's `id`, as returned when it was created or listed.
 $invoice_attachment_create_request = new \InvoicePDFs\Model\InvoiceAttachmentCreateRequest(); // \InvoicePDFs\Model\InvoiceAttachmentCreateRequest
 
 try {
@@ -51,7 +51,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **document_id** | **string**|  | |
+| **document_id** | **string**| The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **invoice_attachment_create_request** | [**\InvoicePDFs\Model\InvoiceAttachmentCreateRequest**](../Model/InvoiceAttachmentCreateRequest.md)|  | |
 
 ### Return type
@@ -98,8 +98,8 @@ $apiInstance = new InvoicePDFs\Api\DocumentAttachmentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$document_id = 'document_id_example'; // string
-$attachment_id = 'attachment_id_example'; // string
+$document_id = 'document_id_example'; // string | The document's `id`, as returned when it was created or listed.
+$attachment_id = 'attachment_id_example'; // string | The attachment's `id`, from the document's attachment list.
 
 try {
     $result = $apiInstance->deleteDocumentAttachment($document_id, $attachment_id);
@@ -113,8 +113,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **document_id** | **string**|  | |
-| **attachment_id** | **string**|  | |
+| **document_id** | **string**| The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
+| **attachment_id** | **string**| The attachment&#39;s &#x60;id&#x60;, from the document&#39;s attachment list. | |
 
 ### Return type
 
@@ -160,7 +160,7 @@ $apiInstance = new InvoicePDFs\Api\DocumentAttachmentsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$document_id = 'document_id_example'; // string
+$document_id = 'document_id_example'; // string | The document's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->listDocumentAttachments($document_id);
@@ -174,7 +174,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **document_id** | **string**|  | |
+| **document_id** | **string**| The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 

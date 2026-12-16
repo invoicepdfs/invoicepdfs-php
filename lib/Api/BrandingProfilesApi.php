@@ -493,7 +493,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Logo
      *
-     * @param  string $profile_id profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingLogo'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -511,7 +511,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Logo
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingLogo'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -670,7 +670,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Logo
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingLogo'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -691,7 +691,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Logo
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingLogo'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -741,7 +741,7 @@ class BrandingProfilesApi
     /**
      * Create request for operation 'deleteBrandingLogo'
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingLogo'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -839,7 +839,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Profile
      *
-     * @param  string $profile_id profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -857,7 +857,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1016,7 +1016,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1037,7 +1037,7 @@ class BrandingProfilesApi
      *
      * Delete Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1087,7 +1087,7 @@ class BrandingProfilesApi
     /**
      * Create request for operation 'deleteBrandingProfile'
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1185,7 +1185,7 @@ class BrandingProfilesApi
      *
      * Get Branding Profile
      *
-     * @param  string $profile_id profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1203,7 +1203,7 @@ class BrandingProfilesApi
      *
      * Get Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1362,7 +1362,7 @@ class BrandingProfilesApi
      *
      * Get Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1383,7 +1383,7 @@ class BrandingProfilesApi
      *
      * Get Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1433,7 +1433,7 @@ class BrandingProfilesApi
     /**
      * Create request for operation 'getBrandingProfile'
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1822,7 +1822,7 @@ class BrandingProfilesApi
      *
      * Set Default Branding Profile
      *
-     * @param  string $profile_id profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['setDefaultBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1840,7 +1840,7 @@ class BrandingProfilesApi
      *
      * Set Default Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['setDefaultBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1999,7 +1999,7 @@ class BrandingProfilesApi
      *
      * Set Default Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['setDefaultBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2020,7 +2020,7 @@ class BrandingProfilesApi
      *
      * Set Default Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['setDefaultBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2070,7 +2070,7 @@ class BrandingProfilesApi
     /**
      * Create request for operation 'setDefaultBrandingProfile'
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['setDefaultBrandingProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2168,7 +2168,7 @@ class BrandingProfilesApi
      *
      * Update Branding Profile
      *
-     * @param  string $profile_id profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BrandingProfilePatchRequest $branding_profile_patch_request branding_profile_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBrandingProfile'] to see the possible values for this operation
      *
@@ -2187,7 +2187,7 @@ class BrandingProfilesApi
      *
      * Update Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BrandingProfilePatchRequest $branding_profile_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBrandingProfile'] to see the possible values for this operation
      *
@@ -2347,7 +2347,7 @@ class BrandingProfilesApi
      *
      * Update Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BrandingProfilePatchRequest $branding_profile_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBrandingProfile'] to see the possible values for this operation
      *
@@ -2369,7 +2369,7 @@ class BrandingProfilesApi
      *
      * Update Branding Profile
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BrandingProfilePatchRequest $branding_profile_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBrandingProfile'] to see the possible values for this operation
      *
@@ -2420,7 +2420,7 @@ class BrandingProfilesApi
     /**
      * Create request for operation 'updateBrandingProfile'
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BrandingProfilePatchRequest $branding_profile_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBrandingProfile'] to see the possible values for this operation
      *
@@ -2533,7 +2533,7 @@ class BrandingProfilesApi
      *
      * Upload Branding Logo
      *
-     * @param  string $profile_id profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \SplFileObject $file file (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadBrandingLogo'] to see the possible values for this operation
      *
@@ -2552,7 +2552,7 @@ class BrandingProfilesApi
      *
      * Upload Branding Logo
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \SplFileObject $file (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadBrandingLogo'] to see the possible values for this operation
      *
@@ -2712,7 +2712,7 @@ class BrandingProfilesApi
      *
      * Upload Branding Logo
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \SplFileObject $file (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadBrandingLogo'] to see the possible values for this operation
      *
@@ -2734,7 +2734,7 @@ class BrandingProfilesApi
      *
      * Upload Branding Logo
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \SplFileObject $file (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadBrandingLogo'] to see the possible values for this operation
      *
@@ -2785,7 +2785,7 @@ class BrandingProfilesApi
     /**
      * Create request for operation 'uploadBrandingLogo'
      *
-     * @param  string $profile_id (required)
+     * @param  string $profile_id The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \SplFileObject $file (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadBrandingLogo'] to see the possible values for this operation
      *

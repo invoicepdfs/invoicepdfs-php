@@ -487,7 +487,7 @@ class ApiKeysApi
      *
      * Get Api Key
      *
-     * @param  string $api_key_id api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getApiKey'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -505,7 +505,7 @@ class ApiKeysApi
      *
      * Get Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getApiKey'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -664,7 +664,7 @@ class ApiKeysApi
      *
      * Get Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -685,7 +685,7 @@ class ApiKeysApi
      *
      * Get Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -735,7 +735,7 @@ class ApiKeysApi
     /**
      * Create request for operation 'getApiKey'
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1124,7 +1124,7 @@ class ApiKeysApi
      *
      * Revoke Api Key
      *
-     * @param  string $api_key_id api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['revokeApiKey'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1142,7 +1142,7 @@ class ApiKeysApi
      *
      * Revoke Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['revokeApiKey'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1301,7 +1301,7 @@ class ApiKeysApi
      *
      * Revoke Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['revokeApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1322,7 +1322,7 @@ class ApiKeysApi
      *
      * Revoke Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['revokeApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1372,7 +1372,7 @@ class ApiKeysApi
     /**
      * Create request for operation 'revokeApiKey'
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['revokeApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1470,7 +1470,7 @@ class ApiKeysApi
      *
      * Rotate Api Key
      *
-     * @param  string $api_key_id api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateApiKey'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1488,7 +1488,7 @@ class ApiKeysApi
      *
      * Rotate Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateApiKey'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1647,7 +1647,7 @@ class ApiKeysApi
      *
      * Rotate Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1668,7 +1668,7 @@ class ApiKeysApi
      *
      * Rotate Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1718,7 +1718,7 @@ class ApiKeysApi
     /**
      * Create request for operation 'rotateApiKey'
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['rotateApiKey'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1816,7 +1816,7 @@ class ApiKeysApi
      *
      * Update Api Key
      *
-     * @param  string $api_key_id api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\ApiKeyPatchRequest $api_key_patch_request api_key_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateApiKey'] to see the possible values for this operation
      *
@@ -1835,7 +1835,7 @@ class ApiKeysApi
      *
      * Update Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\ApiKeyPatchRequest $api_key_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateApiKey'] to see the possible values for this operation
      *
@@ -1995,7 +1995,7 @@ class ApiKeysApi
      *
      * Update Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\ApiKeyPatchRequest $api_key_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateApiKey'] to see the possible values for this operation
      *
@@ -2017,7 +2017,7 @@ class ApiKeysApi
      *
      * Update Api Key
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\ApiKeyPatchRequest $api_key_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateApiKey'] to see the possible values for this operation
      *
@@ -2068,7 +2068,7 @@ class ApiKeysApi
     /**
      * Create request for operation 'updateApiKey'
      *
-     * @param  string $api_key_id (required)
+     * @param  string $api_key_id The API key&#39;s &#x60;id&#x60; — not the secret key itself — as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\ApiKeyPatchRequest $api_key_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateApiKey'] to see the possible values for this operation
      *

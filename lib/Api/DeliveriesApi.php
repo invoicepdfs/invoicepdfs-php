@@ -130,7 +130,7 @@ class DeliveriesApi
      *
      * Get Delivery
      *
-     * @param  string $delivery_id delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -148,7 +148,7 @@ class DeliveriesApi
      *
      * Get Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -307,7 +307,7 @@ class DeliveriesApi
      *
      * Get Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -328,7 +328,7 @@ class DeliveriesApi
      *
      * Get Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -378,7 +378,7 @@ class DeliveriesApi
     /**
      * Create request for operation 'getDelivery'
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -476,7 +476,7 @@ class DeliveriesApi
      *
      * Retry Delivery
      *
-     * @param  string $delivery_id delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -494,7 +494,7 @@ class DeliveriesApi
      *
      * Retry Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryDelivery'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -653,7 +653,7 @@ class DeliveriesApi
      *
      * Retry Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -674,7 +674,7 @@ class DeliveriesApi
      *
      * Retry Delivery
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -724,7 +724,7 @@ class DeliveriesApi
     /**
      * Create request for operation 'retryDelivery'
      *
-     * @param  string $delivery_id (required)
+     * @param  string $delivery_id The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['retryDelivery'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

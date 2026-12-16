@@ -40,7 +40,7 @@ $apiInstance = new InvoicePDFs\Api\NumberingSequencesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$sequence_id = 'sequence_id_example'; // string
+$sequence_id = 'sequence_id_example'; // string | The numbering sequence's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->consumeSequenceNumber($sequence_id);
@@ -54,7 +54,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sequence_id** | **string**|  | |
+| **sequence_id** | **string**| The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -160,7 +160,7 @@ $apiInstance = new InvoicePDFs\Api\NumberingSequencesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$sequence_id = 'sequence_id_example'; // string
+$sequence_id = 'sequence_id_example'; // string | The numbering sequence's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->deleteSequence($sequence_id);
@@ -174,7 +174,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sequence_id** | **string**|  | |
+| **sequence_id** | **string**| The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -220,7 +220,7 @@ $apiInstance = new InvoicePDFs\Api\NumberingSequencesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$sequence_id = 'sequence_id_example'; // string
+$sequence_id = 'sequence_id_example'; // string | The numbering sequence's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->getSequence($sequence_id);
@@ -234,7 +234,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sequence_id** | **string**|  | |
+| **sequence_id** | **string**| The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -280,8 +280,8 @@ $apiInstance = new InvoicePDFs\Api\NumberingSequencesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listSequences($limit, $cursor);
@@ -295,8 +295,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -342,7 +342,7 @@ $apiInstance = new InvoicePDFs\Api\NumberingSequencesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$sequence_id = 'sequence_id_example'; // string
+$sequence_id = 'sequence_id_example'; // string | The numbering sequence's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->previewSequence($sequence_id);
@@ -356,7 +356,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sequence_id** | **string**|  | |
+| **sequence_id** | **string**| The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -402,7 +402,7 @@ $apiInstance = new InvoicePDFs\Api\NumberingSequencesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$sequence_id = 'sequence_id_example'; // string
+$sequence_id = 'sequence_id_example'; // string | The numbering sequence's `id`, as returned when it was created or listed.
 $numbering_sequence_patch_request = new \InvoicePDFs\Model\NumberingSequencePatchRequest(); // \InvoicePDFs\Model\NumberingSequencePatchRequest
 
 try {
@@ -417,7 +417,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sequence_id** | **string**|  | |
+| **sequence_id** | **string**| The numbering sequence&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **numbering_sequence_patch_request** | [**\InvoicePDFs\Model\NumberingSequencePatchRequest**](../Model/NumberingSequencePatchRequest.md)|  | |
 
 ### Return type

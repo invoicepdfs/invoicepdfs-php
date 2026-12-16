@@ -139,7 +139,7 @@ class PaymentsApi
      *
      * Create Document Payment
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\PaymentCreateRequest $payment_create_request payment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentPayment'] to see the possible values for this operation
      *
@@ -158,7 +158,7 @@ class PaymentsApi
      *
      * Create Document Payment
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\PaymentCreateRequest $payment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentPayment'] to see the possible values for this operation
      *
@@ -318,7 +318,7 @@ class PaymentsApi
      *
      * Create Document Payment
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\PaymentCreateRequest $payment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentPayment'] to see the possible values for this operation
      *
@@ -340,7 +340,7 @@ class PaymentsApi
      *
      * Create Document Payment
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\PaymentCreateRequest $payment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentPayment'] to see the possible values for this operation
      *
@@ -391,7 +391,7 @@ class PaymentsApi
     /**
      * Create request for operation 'createDocumentPayment'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\PaymentCreateRequest $payment_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createDocumentPayment'] to see the possible values for this operation
      *
@@ -504,7 +504,7 @@ class PaymentsApi
      *
      * Delete Payment
      *
-     * @param  string $payment_id payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deletePayment'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -522,7 +522,7 @@ class PaymentsApi
      *
      * Delete Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deletePayment'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -681,7 +681,7 @@ class PaymentsApi
      *
      * Delete Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deletePayment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -702,7 +702,7 @@ class PaymentsApi
      *
      * Delete Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deletePayment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -752,7 +752,7 @@ class PaymentsApi
     /**
      * Create request for operation 'deletePayment'
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deletePayment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -850,7 +850,7 @@ class PaymentsApi
      *
      * Get Payment
      *
-     * @param  string $payment_id payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getPayment'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -868,7 +868,7 @@ class PaymentsApi
      *
      * Get Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getPayment'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1027,7 +1027,7 @@ class PaymentsApi
      *
      * Get Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getPayment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1048,7 +1048,7 @@ class PaymentsApi
      *
      * Get Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getPayment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1098,7 +1098,7 @@ class PaymentsApi
     /**
      * Create request for operation 'getPayment'
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getPayment'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1196,9 +1196,9 @@ class PaymentsApi
      *
      * List Document Payments
      *
-     * @param  string $document_id document_id (required)
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentPayments'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1216,9 +1216,9 @@ class PaymentsApi
      *
      * List Document Payments
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentPayments'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1377,9 +1377,9 @@ class PaymentsApi
      *
      * List Document Payments
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentPayments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1400,9 +1400,9 @@ class PaymentsApi
      *
      * List Document Payments
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentPayments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1452,9 +1452,9 @@ class PaymentsApi
     /**
      * Create request for operation 'listDocumentPayments'
      *
-     * @param  string $document_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listDocumentPayments'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1578,7 +1578,7 @@ class PaymentsApi
      *
      * Update Payment
      *
-     * @param  string $payment_id payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  \InvoicePDFs\Model\PaymentPatchRequest $payment_patch_request payment_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updatePayment'] to see the possible values for this operation
      *
@@ -1597,7 +1597,7 @@ class PaymentsApi
      *
      * Update Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  \InvoicePDFs\Model\PaymentPatchRequest $payment_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updatePayment'] to see the possible values for this operation
      *
@@ -1757,7 +1757,7 @@ class PaymentsApi
      *
      * Update Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  \InvoicePDFs\Model\PaymentPatchRequest $payment_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updatePayment'] to see the possible values for this operation
      *
@@ -1779,7 +1779,7 @@ class PaymentsApi
      *
      * Update Payment
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  \InvoicePDFs\Model\PaymentPatchRequest $payment_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updatePayment'] to see the possible values for this operation
      *
@@ -1830,7 +1830,7 @@ class PaymentsApi
     /**
      * Create request for operation 'updatePayment'
      *
-     * @param  string $payment_id (required)
+     * @param  string $payment_id The payment&#39;s &#x60;id&#x60;, as returned when it was recorded. (required)
      * @param  \InvoicePDFs\Model\PaymentPatchRequest $payment_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updatePayment'] to see the possible values for this operation
      *

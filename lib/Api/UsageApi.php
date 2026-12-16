@@ -715,8 +715,8 @@ class UsageApi
      *
      * List Usage Events
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listUsageEvents'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -734,8 +734,8 @@ class UsageApi
      *
      * List Usage Events
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listUsageEvents'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -894,8 +894,8 @@ class UsageApi
      *
      * List Usage Events
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listUsageEvents'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -916,8 +916,8 @@ class UsageApi
      *
      * List Usage Events
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listUsageEvents'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -967,8 +967,8 @@ class UsageApi
     /**
      * Create request for operation 'listUsageEvents'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listUsageEvents'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

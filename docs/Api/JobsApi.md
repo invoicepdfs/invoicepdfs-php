@@ -37,7 +37,7 @@ $apiInstance = new InvoicePDFs\Api\JobsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$job_id = 'job_id_example'; // string
+$job_id = 'job_id_example'; // string | The job's `id`, as returned when the job was started.
 
 try {
     $result = $apiInstance->cancelJob($job_id);
@@ -51,7 +51,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **job_id** | **string**|  | |
+| **job_id** | **string**| The job&#39;s &#x60;id&#x60;, as returned when the job was started. | |
 
 ### Return type
 
@@ -97,7 +97,7 @@ $apiInstance = new InvoicePDFs\Api\JobsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$job_id = 'job_id_example'; // string
+$job_id = 'job_id_example'; // string | The job's `id`, as returned when the job was started.
 
 try {
     $result = $apiInstance->getJob($job_id);
@@ -111,7 +111,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **job_id** | **string**|  | |
+| **job_id** | **string**| The job&#39;s &#x60;id&#x60;, as returned when the job was started. | |
 
 ### Return type
 
@@ -157,8 +157,8 @@ $apiInstance = new InvoicePDFs\Api\JobsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listJobs($limit, $cursor);
@@ -172,8 +172,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -219,7 +219,7 @@ $apiInstance = new InvoicePDFs\Api\JobsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$job_id = 'job_id_example'; // string
+$job_id = 'job_id_example'; // string | The job's `id`, as returned when the job was started.
 
 try {
     $result = $apiInstance->retryJob($job_id);
@@ -233,7 +233,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **job_id** | **string**|  | |
+| **job_id** | **string**| The job&#39;s &#x60;id&#x60;, as returned when the job was started. | |
 
 ### Return type
 

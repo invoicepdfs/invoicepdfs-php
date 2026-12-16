@@ -19,7 +19,7 @@ createBusinessProfile($business_profile_create, $idempotency_key): \InvoicePDFs\
 
 Create Business Profile
 
-Create an identity to issue documents as: the seller side.  `legal_name`, `tax_id`, address and bank details are what appears as the issuer, and what an e-invoicing ruleset checks. Distinct from a branding profile, which sets colours and a logo and says nothing about who you are.
+Create an identity to issue documents as — the seller — and return it with its `id`.  Do this once, before the first stored document: creating a document or a recurring schedule needs a `business_profile_id`. Check `list_business_profiles` first; every call creates a new profile. Stateless rendering does not need one — it takes the seller inline.  Only `legal_name` is required. `legal_name`, `tax_id`, address and bank details are what prints as the issuer and what an e-invoicing ruleset checks. Every field can be changed later with `update_business_profile`. Send an `Idempotency-Key` to make a retry safe.  Returns `data`, the stored profile, whose `id` (starts `biz_`) is the `business_profile_id` to pass on.
 
 ### Example
 
@@ -39,7 +39,7 @@ $apiInstance = new InvoicePDFs\Api\BusinessProfilesApi(
     $config
 );
 $business_profile_create = new \InvoicePDFs\Model\BusinessProfileCreate(); // \InvoicePDFs\Model\BusinessProfileCreate
-$idempotency_key = 'idempotency_key_example'; // string
+$idempotency_key = 'idempotency_key_example'; // string | Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection.
 
 try {
     $result = $apiInstance->createBusinessProfile($business_profile_create, $idempotency_key);
@@ -54,7 +54,7 @@ try {
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **business_profile_create** | [**\InvoicePDFs\Model\BusinessProfileCreate**](../Model/BusinessProfileCreate.md)|  | |
-| **idempotency_key** | **string**|  | [optional] |
+| **idempotency_key** | **string**| Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. | [optional] |
 
 ### Return type
 
@@ -100,7 +100,7 @@ $apiInstance = new InvoicePDFs\Api\BusinessProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$business_profile_id = 'business_profile_id_example'; // string
+$business_profile_id = 'business_profile_id_example'; // string | The business profile's `id` (starts `biz_`), as returned when it was created or listed.
 
 try {
     $result = $apiInstance->deleteBusinessProfile($business_profile_id);
@@ -114,7 +114,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **business_profile_id** | **string**|  | |
+| **business_profile_id** | **string**| The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. | |
 
 ### Return type
 
@@ -160,7 +160,7 @@ $apiInstance = new InvoicePDFs\Api\BusinessProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$business_profile_id = 'business_profile_id_example'; // string
+$business_profile_id = 'business_profile_id_example'; // string | The business profile's `id` (starts `biz_`), as returned when it was created or listed.
 
 try {
     $result = $apiInstance->getBusinessProfile($business_profile_id);
@@ -174,7 +174,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **business_profile_id** | **string**|  | |
+| **business_profile_id** | **string**| The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. | |
 
 ### Return type
 
@@ -201,7 +201,7 @@ listBusinessProfiles($limit, $cursor): \InvoicePDFs\Model\BusinessProfilesListRe
 
 List Business Profiles
 
-The identities you issue documents *as*, newest first.  One per entity you bill from — a business with two trading names or two tax registrations needs two. For how documents *look* rather than who issues them, see the branding profiles.
+List the identities you issue documents as — the seller side — newest first.  Use it to find the `business_profile_id` that creating a document or a recurring schedule needs; create one with `create_business_profile` if the list is empty. One profile per entity you bill from: two trading names or two tax registrations need two. How documents look is a branding profile, not this.  Returns `data`, a page of full profiles (legal name, tax id, address, bank account, electronic address), and `pagination`; while `pagination.has_more` is true, pass `pagination.next_cursor` as `cursor` for the next page.
 
 ### Example
 
@@ -220,8 +220,8 @@ $apiInstance = new InvoicePDFs\Api\BusinessProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listBusinessProfiles($limit, $cursor);
@@ -235,8 +235,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -282,9 +282,9 @@ $apiInstance = new InvoicePDFs\Api\BusinessProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$business_profile_id = 'business_profile_id_example'; // string
+$business_profile_id = 'business_profile_id_example'; // string | The business profile's `id` (starts `biz_`), as returned when it was created or listed.
 $business_profile_patch = new \InvoicePDFs\Model\BusinessProfilePatch(); // \InvoicePDFs\Model\BusinessProfilePatch
-$idempotency_key = 'idempotency_key_example'; // string
+$idempotency_key = 'idempotency_key_example'; // string | Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection.
 
 try {
     $result = $apiInstance->updateBusinessProfile($business_profile_id, $business_profile_patch, $idempotency_key);
@@ -298,9 +298,9 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **business_profile_id** | **string**|  | |
+| **business_profile_id** | **string**| The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. | |
 | **business_profile_patch** | [**\InvoicePDFs\Model\BusinessProfilePatch**](../Model/BusinessProfilePatch.md)|  | |
-| **idempotency_key** | **string**|  | [optional] |
+| **idempotency_key** | **string**| Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. | [optional] |
 
 ### Return type
 

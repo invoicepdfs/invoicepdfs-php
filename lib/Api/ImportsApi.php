@@ -136,7 +136,7 @@ class ImportsApi
      *
      * Cancel Import
      *
-     * @param  string $import_id import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelImport'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -154,7 +154,7 @@ class ImportsApi
      *
      * Cancel Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelImport'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -313,7 +313,7 @@ class ImportsApi
      *
      * Cancel Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -334,7 +334,7 @@ class ImportsApi
      *
      * Cancel Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -384,7 +384,7 @@ class ImportsApi
     /**
      * Create request for operation 'cancelImport'
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -482,7 +482,7 @@ class ImportsApi
      *
      * Confirm Import
      *
-     * @param  string $import_id import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['confirmImport'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -500,7 +500,7 @@ class ImportsApi
      *
      * Confirm Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['confirmImport'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -659,7 +659,7 @@ class ImportsApi
      *
      * Confirm Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['confirmImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -680,7 +680,7 @@ class ImportsApi
      *
      * Confirm Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['confirmImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -730,7 +730,7 @@ class ImportsApi
     /**
      * Create request for operation 'confirmImport'
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['confirmImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1173,7 +1173,7 @@ class ImportsApi
      *
      * Get Import
      *
-     * @param  string $import_id import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getImport'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1191,7 +1191,7 @@ class ImportsApi
      *
      * Get Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getImport'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1350,7 +1350,7 @@ class ImportsApi
      *
      * Get Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1371,7 +1371,7 @@ class ImportsApi
      *
      * Get Import
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1421,7 +1421,7 @@ class ImportsApi
     /**
      * Create request for operation 'getImport'
      *
-     * @param  string $import_id (required)
+     * @param  string $import_id The import&#39;s &#x60;id&#x60;, as returned when the file was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getImport'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

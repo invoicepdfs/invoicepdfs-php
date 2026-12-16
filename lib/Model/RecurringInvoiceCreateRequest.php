@@ -388,7 +388,7 @@ class RecurringInvoiceCreateRequest implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets business_profile_id
      *
-     * @param string $business_profile_id business_profile_id
+     * @param string $business_profile_id The `id` of the business profile each invoice is issued as (starts `biz_`).
      *
      * @return self
      */
@@ -415,7 +415,7 @@ class RecurringInvoiceCreateRequest implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets customer_id
      *
-     * @param string $customer_id customer_id
+     * @param string $customer_id The `id` of the stored customer each invoice bills (starts `cus_`).
      *
      * @return self
      */

@@ -348,7 +348,7 @@ class DocumentValidateRequest implements ModelInterface, ArrayAccess, \JsonSeria
     /**
      * Sets document_type
      *
-     * @param string|null $document_type document_type
+     * @param string|null $document_type Which kind of document: `invoice`, `credit_note`, `debit_note`, `quote`, `receipt`, `proforma`, `purchase_order` or `delivery_note`. Types differ in title and labels, not in the shape of `data`.
      *
      * @return self
      */

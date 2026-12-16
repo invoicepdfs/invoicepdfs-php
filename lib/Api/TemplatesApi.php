@@ -502,7 +502,7 @@ class TemplatesApi
      *
      * Delete Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -519,7 +519,7 @@ class TemplatesApi
      *
      * Delete Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -587,7 +587,7 @@ class TemplatesApi
      *
      * Delete Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -608,7 +608,7 @@ class TemplatesApi
      *
      * Delete Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -645,7 +645,7 @@ class TemplatesApi
     /**
      * Create request for operation 'deleteTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -743,7 +743,7 @@ class TemplatesApi
      *
      * Duplicate Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -761,7 +761,7 @@ class TemplatesApi
      *
      * Duplicate Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -920,7 +920,7 @@ class TemplatesApi
      *
      * Duplicate Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -941,7 +941,7 @@ class TemplatesApi
      *
      * Duplicate Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -991,7 +991,7 @@ class TemplatesApi
     /**
      * Create request for operation 'duplicateTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['duplicateTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1089,7 +1089,7 @@ class TemplatesApi
      *
      * Get Builtin Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBuiltinTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1107,7 +1107,7 @@ class TemplatesApi
      *
      * Get Builtin Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBuiltinTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1266,7 +1266,7 @@ class TemplatesApi
      *
      * Get Builtin Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBuiltinTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1287,7 +1287,7 @@ class TemplatesApi
      *
      * Get Builtin Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBuiltinTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1337,7 +1337,7 @@ class TemplatesApi
     /**
      * Create request for operation 'getBuiltinTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBuiltinTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1435,7 +1435,7 @@ class TemplatesApi
      *
      * Get Custom Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1453,7 +1453,7 @@ class TemplatesApi
      *
      * Get Custom Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1612,7 +1612,7 @@ class TemplatesApi
      *
      * Get Custom Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1633,7 +1633,7 @@ class TemplatesApi
      *
      * Get Custom Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1683,7 +1683,7 @@ class TemplatesApi
     /**
      * Create request for operation 'getCustomTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getCustomTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1781,7 +1781,7 @@ class TemplatesApi
      *
      * Get Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1799,7 +1799,7 @@ class TemplatesApi
      *
      * Get Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1958,7 +1958,7 @@ class TemplatesApi
      *
      * Get Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1979,7 +1979,7 @@ class TemplatesApi
      *
      * Get Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2029,7 +2029,7 @@ class TemplatesApi
     /**
      * Create request for operation 'getTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2127,8 +2127,8 @@ class TemplatesApi
      *
      * List Custom Templates
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomTemplates'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2146,8 +2146,8 @@ class TemplatesApi
      *
      * List Custom Templates
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomTemplates'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2306,8 +2306,8 @@ class TemplatesApi
      *
      * List Custom Templates
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomTemplates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2328,8 +2328,8 @@ class TemplatesApi
      *
      * List Custom Templates
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomTemplates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2379,8 +2379,8 @@ class TemplatesApi
     /**
      * Create request for operation 'listCustomTemplates'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomTemplates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2780,10 +2780,10 @@ class TemplatesApi
      *
      * Preview Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request document_render_request (required)
      * @param  int $version Preview the config this version recorded rather than the template&#39;s current config. Only a custom (&#x60;ctpl_&#x60;) template has versions. (optional)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2801,10 +2801,10 @@ class TemplatesApi
      *
      * Preview Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
      * @param  int $version Preview the config this version recorded rather than the template&#39;s current config. Only a custom (&#x60;ctpl_&#x60;) template has versions. (optional)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2963,10 +2963,10 @@ class TemplatesApi
      *
      * Preview Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
      * @param  int $version Preview the config this version recorded rather than the template&#39;s current config. Only a custom (&#x60;ctpl_&#x60;) template has versions. (optional)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2987,10 +2987,10 @@ class TemplatesApi
      *
      * Preview Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
      * @param  int $version Preview the config this version recorded rather than the template&#39;s current config. Only a custom (&#x60;ctpl_&#x60;) template has versions. (optional)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3040,10 +3040,10 @@ class TemplatesApi
     /**
      * Create request for operation 'previewTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\DocumentRenderRequest $document_render_request (required)
      * @param  int $version Preview the config this version recorded rather than the template&#39;s current config. Only a custom (&#x60;ctpl_&#x60;) template has versions. (optional)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['previewTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3173,7 +3173,7 @@ class TemplatesApi
      *
      * Publish Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['publishTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3191,7 +3191,7 @@ class TemplatesApi
      *
      * Publish Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['publishTemplate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -3350,7 +3350,7 @@ class TemplatesApi
      *
      * Publish Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['publishTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3371,7 +3371,7 @@ class TemplatesApi
      *
      * Publish Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['publishTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3421,7 +3421,7 @@ class TemplatesApi
     /**
      * Create request for operation 'publishTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['publishTemplate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3519,7 +3519,7 @@ class TemplatesApi
      *
      * Update Template
      *
-     * @param  string $template_id template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplatePatchRequest $template_patch_request template_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTemplate'] to see the possible values for this operation
      *
@@ -3538,7 +3538,7 @@ class TemplatesApi
      *
      * Update Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplatePatchRequest $template_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTemplate'] to see the possible values for this operation
      *
@@ -3698,7 +3698,7 @@ class TemplatesApi
      *
      * Update Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplatePatchRequest $template_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTemplate'] to see the possible values for this operation
      *
@@ -3720,7 +3720,7 @@ class TemplatesApi
      *
      * Update Template
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplatePatchRequest $template_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTemplate'] to see the possible values for this operation
      *
@@ -3771,7 +3771,7 @@ class TemplatesApi
     /**
      * Create request for operation 'updateTemplate'
      *
-     * @param  string $template_id (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplatePatchRequest $template_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTemplate'] to see the possible values for this operation
      *

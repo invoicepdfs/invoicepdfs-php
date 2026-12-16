@@ -133,7 +133,7 @@ class ComplianceApi
      *
      * Download Document Xml
      *
-     * @param  string $document_id document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $profile Which ruleset to write this against. No default: a document valid under one can be rejected by another, so the choice is the request. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadDocumentXml'] to see the possible values for this operation
      *
@@ -152,7 +152,7 @@ class ComplianceApi
      *
      * Download Document Xml
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $profile Which ruleset to write this against. No default: a document valid under one can be rejected by another, so the choice is the request. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadDocumentXml'] to see the possible values for this operation
      *
@@ -312,7 +312,7 @@ class ComplianceApi
      *
      * Download Document Xml
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $profile Which ruleset to write this against. No default: a document valid under one can be rejected by another, so the choice is the request. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadDocumentXml'] to see the possible values for this operation
      *
@@ -334,7 +334,7 @@ class ComplianceApi
      *
      * Download Document Xml
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $profile Which ruleset to write this against. No default: a document valid under one can be rejected by another, so the choice is the request. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadDocumentXml'] to see the possible values for this operation
      *
@@ -385,7 +385,7 @@ class ComplianceApi
     /**
      * Create request for operation 'downloadDocumentXml'
      *
-     * @param  string $document_id (required)
+     * @param  string $document_id The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $profile Which ruleset to write this against. No default: a document valid under one can be rejected by another, so the choice is the request. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadDocumentXml'] to see the possible values for this operation
      *

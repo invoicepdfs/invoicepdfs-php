@@ -130,7 +130,7 @@ class RendersApi
      *
      * Download Render
      *
-     * @param  string $render_id render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $token The signature from this render&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadRender'] to see the possible values for this operation
      *
@@ -149,7 +149,7 @@ class RendersApi
      *
      * Download Render
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $token The signature from this render&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadRender'] to see the possible values for this operation
      *
@@ -309,7 +309,7 @@ class RendersApi
      *
      * Download Render
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $token The signature from this render&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadRender'] to see the possible values for this operation
      *
@@ -331,7 +331,7 @@ class RendersApi
      *
      * Download Render
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $token The signature from this render&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadRender'] to see the possible values for this operation
      *
@@ -382,7 +382,7 @@ class RendersApi
     /**
      * Create request for operation 'downloadRender'
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $token The signature from this render&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadRender'] to see the possible values for this operation
      *
@@ -491,7 +491,7 @@ class RendersApi
      *
      * Get Render
      *
-     * @param  string $render_id render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRender'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -509,7 +509,7 @@ class RendersApi
      *
      * Get Render
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRender'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -668,7 +668,7 @@ class RendersApi
      *
      * Get Render
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRender'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -689,7 +689,7 @@ class RendersApi
      *
      * Get Render
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRender'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -739,7 +739,7 @@ class RendersApi
     /**
      * Create request for operation 'getRender'
      *
-     * @param  string $render_id (required)
+     * @param  string $render_id The render&#39;s &#x60;id&#x60;, as returned when the render was requested. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRender'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

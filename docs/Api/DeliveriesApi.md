@@ -35,7 +35,7 @@ $apiInstance = new InvoicePDFs\Api\DeliveriesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$delivery_id = 'delivery_id_example'; // string
+$delivery_id = 'delivery_id_example'; // string | The delivery's `id`, from the list of deliveries.
 
 try {
     $result = $apiInstance->getDelivery($delivery_id);
@@ -49,7 +49,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **delivery_id** | **string**|  | |
+| **delivery_id** | **string**| The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. | |
 
 ### Return type
 
@@ -95,7 +95,7 @@ $apiInstance = new InvoicePDFs\Api\DeliveriesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$delivery_id = 'delivery_id_example'; // string
+$delivery_id = 'delivery_id_example'; // string | The delivery's `id`, from the list of deliveries.
 
 try {
     $result = $apiInstance->retryDelivery($delivery_id);
@@ -109,7 +109,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **delivery_id** | **string**|  | |
+| **delivery_id** | **string**| The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. | |
 
 ### Return type
 

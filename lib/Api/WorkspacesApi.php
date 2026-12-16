@@ -151,9 +151,9 @@ class WorkspacesApi
      *
      * Add Workspace Member
      *
-     * @param  string $workspace_id workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberCreateRequest $workspace_member_create_request workspace_member_create_request (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -171,9 +171,9 @@ class WorkspacesApi
      *
      * Add Workspace Member
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberCreateRequest $workspace_member_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -332,9 +332,9 @@ class WorkspacesApi
      *
      * Add Workspace Member
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberCreateRequest $workspace_member_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -355,9 +355,9 @@ class WorkspacesApi
      *
      * Add Workspace Member
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberCreateRequest $workspace_member_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -407,9 +407,9 @@ class WorkspacesApi
     /**
      * Create request for operation 'addWorkspaceMember'
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberCreateRequest $workspace_member_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -527,7 +527,7 @@ class WorkspacesApi
      * Create Workspace
      *
      * @param  \InvoicePDFs\Model\WorkspaceCreateRequest $workspace_create_request workspace_create_request (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -546,7 +546,7 @@ class WorkspacesApi
      * Create Workspace
      *
      * @param  \InvoicePDFs\Model\WorkspaceCreateRequest $workspace_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -706,7 +706,7 @@ class WorkspacesApi
      * Create Workspace
      *
      * @param  \InvoicePDFs\Model\WorkspaceCreateRequest $workspace_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -728,7 +728,7 @@ class WorkspacesApi
      * Create Workspace
      *
      * @param  \InvoicePDFs\Model\WorkspaceCreateRequest $workspace_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -779,7 +779,7 @@ class WorkspacesApi
      * Create request for operation 'createWorkspace'
      *
      * @param  \InvoicePDFs\Model\WorkspaceCreateRequest $workspace_create_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -881,7 +881,7 @@ class WorkspacesApi
      *
      * Delete Workspace
      *
-     * @param  string $workspace_id workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -899,7 +899,7 @@ class WorkspacesApi
      *
      * Delete Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1058,7 +1058,7 @@ class WorkspacesApi
      *
      * Delete Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1079,7 +1079,7 @@ class WorkspacesApi
      *
      * Delete Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1129,7 +1129,7 @@ class WorkspacesApi
     /**
      * Create request for operation 'deleteWorkspace'
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1227,7 +1227,7 @@ class WorkspacesApi
      *
      * Get Workspace
      *
-     * @param  string $workspace_id workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1245,7 +1245,7 @@ class WorkspacesApi
      *
      * Get Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1404,7 +1404,7 @@ class WorkspacesApi
      *
      * Get Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1425,7 +1425,7 @@ class WorkspacesApi
      *
      * Get Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1475,7 +1475,7 @@ class WorkspacesApi
     /**
      * Create request for operation 'getWorkspace'
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1573,7 +1573,7 @@ class WorkspacesApi
      *
      * List Workspace Members
      *
-     * @param  string $workspace_id workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaceMembers'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1591,7 +1591,7 @@ class WorkspacesApi
      *
      * List Workspace Members
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaceMembers'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1750,7 +1750,7 @@ class WorkspacesApi
      *
      * List Workspace Members
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaceMembers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1771,7 +1771,7 @@ class WorkspacesApi
      *
      * List Workspace Members
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaceMembers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1821,7 +1821,7 @@ class WorkspacesApi
     /**
      * Create request for operation 'listWorkspaceMembers'
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaceMembers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1919,8 +1919,8 @@ class WorkspacesApi
      *
      * List Workspaces
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaces'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1938,8 +1938,8 @@ class WorkspacesApi
      *
      * List Workspaces
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaces'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2098,8 +2098,8 @@ class WorkspacesApi
      *
      * List Workspaces
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaces'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2120,8 +2120,8 @@ class WorkspacesApi
      *
      * List Workspaces
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaces'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2171,8 +2171,8 @@ class WorkspacesApi
     /**
      * Create request for operation 'listWorkspaces'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listWorkspaces'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2281,8 +2281,8 @@ class WorkspacesApi
      *
      * Remove Workspace Member
      *
-     * @param  string $workspace_id workspace_id (required)
-     * @param  string $member_id member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['removeWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2300,8 +2300,8 @@ class WorkspacesApi
      *
      * Remove Workspace Member
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['removeWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2460,8 +2460,8 @@ class WorkspacesApi
      *
      * Remove Workspace Member
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['removeWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2482,8 +2482,8 @@ class WorkspacesApi
      *
      * Remove Workspace Member
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['removeWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2533,8 +2533,8 @@ class WorkspacesApi
     /**
      * Create request for operation 'removeWorkspaceMember'
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['removeWorkspaceMember'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2647,9 +2647,9 @@ class WorkspacesApi
      *
      * Update Workspace
      *
-     * @param  string $workspace_id workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspacePatchRequest $workspace_patch_request workspace_patch_request (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2667,9 +2667,9 @@ class WorkspacesApi
      *
      * Update Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspacePatchRequest $workspace_patch_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspace'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2828,9 +2828,9 @@ class WorkspacesApi
      *
      * Update Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspacePatchRequest $workspace_patch_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2851,9 +2851,9 @@ class WorkspacesApi
      *
      * Update Workspace
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspacePatchRequest $workspace_patch_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2903,9 +2903,9 @@ class WorkspacesApi
     /**
      * Create request for operation 'updateWorkspace'
      *
-     * @param  string $workspace_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\WorkspacePatchRequest $workspace_patch_request (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspace'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -3022,8 +3022,8 @@ class WorkspacesApi
      *
      * Update Workspace Member
      *
-     * @param  string $workspace_id workspace_id (required)
-     * @param  string $member_id member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberPatchRequest $workspace_member_patch_request workspace_member_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspaceMember'] to see the possible values for this operation
      *
@@ -3042,8 +3042,8 @@ class WorkspacesApi
      *
      * Update Workspace Member
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberPatchRequest $workspace_member_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspaceMember'] to see the possible values for this operation
      *
@@ -3203,8 +3203,8 @@ class WorkspacesApi
      *
      * Update Workspace Member
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberPatchRequest $workspace_member_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspaceMember'] to see the possible values for this operation
      *
@@ -3226,8 +3226,8 @@ class WorkspacesApi
      *
      * Update Workspace Member
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberPatchRequest $workspace_member_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspaceMember'] to see the possible values for this operation
      *
@@ -3278,8 +3278,8 @@ class WorkspacesApi
     /**
      * Create request for operation 'updateWorkspaceMember'
      *
-     * @param  string $workspace_id (required)
-     * @param  string $member_id (required)
+     * @param  string $workspace_id The workspace&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
+     * @param  string $member_id The workspace member&#39;s &#x60;id&#x60;, from the workspace&#39;s member list. (required)
      * @param  \InvoicePDFs\Model\WorkspaceMemberPatchRequest $workspace_member_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateWorkspaceMember'] to see the possible values for this operation
      *

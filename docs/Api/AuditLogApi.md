@@ -35,7 +35,7 @@ $apiInstance = new InvoicePDFs\Api\AuditLogApi(
     new GuzzleHttp\Client(),
     $config
 );
-$audit_event_id = 'audit_event_id_example'; // string
+$audit_event_id = 'audit_event_id_example'; // string | The audit event's `id`, from the audit event list.
 
 try {
     $result = $apiInstance->getAuditEvent($audit_event_id);
@@ -49,7 +49,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **audit_event_id** | **string**|  | |
+| **audit_event_id** | **string**| The audit event&#39;s &#x60;id&#x60;, from the audit event list. | |
 
 ### Return type
 
@@ -95,11 +95,11 @@ $apiInstance = new InvoicePDFs\Api\AuditLogApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
-$action = 'action_example'; // string
-$resource_type = 'resource_type_example'; // string
-$resource_id = 'resource_id_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
+$action = 'action_example'; // string | Only events with this action, such as `customer.created` or `api_key.revoked`.
+$resource_type = 'resource_type_example'; // string | Only events about this kind of object, such as `customer`.
+$resource_id = 'resource_id_example'; // string | Only events about the object with this `id`.
 
 try {
     $result = $apiInstance->listAuditEvents($limit, $cursor, $action, $resource_type, $resource_id);
@@ -113,11 +113,11 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
-| **action** | **string**|  | [optional] |
-| **resource_type** | **string**|  | [optional] |
-| **resource_id** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
+| **action** | **string**| Only events with this action, such as &#x60;customer.created&#x60; or &#x60;api_key.revoked&#x60;. | [optional] |
+| **resource_type** | **string**| Only events about this kind of object, such as &#x60;customer&#x60;. | [optional] |
+| **resource_id** | **string**| Only events about the object with this &#x60;id&#x60;. | [optional] |
 
 ### Return type
 

@@ -484,7 +484,7 @@ class TaxRatesApi
      *
      * Delete Tax Rate
      *
-     * @param  string $tax_rate_id tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTaxRate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -502,7 +502,7 @@ class TaxRatesApi
      *
      * Delete Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTaxRate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -661,7 +661,7 @@ class TaxRatesApi
      *
      * Delete Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTaxRate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -682,7 +682,7 @@ class TaxRatesApi
      *
      * Delete Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTaxRate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -732,7 +732,7 @@ class TaxRatesApi
     /**
      * Create request for operation 'deleteTaxRate'
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteTaxRate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -830,7 +830,7 @@ class TaxRatesApi
      *
      * Get Tax Rate
      *
-     * @param  string $tax_rate_id tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTaxRate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -848,7 +848,7 @@ class TaxRatesApi
      *
      * Get Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTaxRate'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1007,7 +1007,7 @@ class TaxRatesApi
      *
      * Get Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTaxRate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1028,7 +1028,7 @@ class TaxRatesApi
      *
      * Get Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTaxRate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1078,7 +1078,7 @@ class TaxRatesApi
     /**
      * Create request for operation 'getTaxRate'
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTaxRate'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1176,8 +1176,8 @@ class TaxRatesApi
      *
      * List Tax Rates
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1195,8 +1195,8 @@ class TaxRatesApi
      *
      * List Tax Rates
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1355,8 +1355,8 @@ class TaxRatesApi
      *
      * List Tax Rates
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1377,8 +1377,8 @@ class TaxRatesApi
      *
      * List Tax Rates
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1428,8 +1428,8 @@ class TaxRatesApi
     /**
      * Create request for operation 'listTaxRates'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1538,7 +1538,7 @@ class TaxRatesApi
      *
      * Update Tax Rate
      *
-     * @param  string $tax_rate_id tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\TaxRatePatchRequest $tax_rate_patch_request tax_rate_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTaxRate'] to see the possible values for this operation
      *
@@ -1557,7 +1557,7 @@ class TaxRatesApi
      *
      * Update Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\TaxRatePatchRequest $tax_rate_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTaxRate'] to see the possible values for this operation
      *
@@ -1717,7 +1717,7 @@ class TaxRatesApi
      *
      * Update Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\TaxRatePatchRequest $tax_rate_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTaxRate'] to see the possible values for this operation
      *
@@ -1739,7 +1739,7 @@ class TaxRatesApi
      *
      * Update Tax Rate
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\TaxRatePatchRequest $tax_rate_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTaxRate'] to see the possible values for this operation
      *
@@ -1790,7 +1790,7 @@ class TaxRatesApi
     /**
      * Create request for operation 'updateTaxRate'
      *
-     * @param  string $tax_rate_id (required)
+     * @param  string $tax_rate_id The tax rate&#39;s &#x60;id&#x60;, as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\TaxRatePatchRequest $tax_rate_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateTaxRate'] to see the possible values for this operation
      *

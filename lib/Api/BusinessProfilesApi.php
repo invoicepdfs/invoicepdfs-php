@@ -140,7 +140,7 @@ class BusinessProfilesApi
      * Create Business Profile
      *
      * @param  \InvoicePDFs\Model\BusinessProfileCreate $business_profile_create business_profile_create (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -159,7 +159,7 @@ class BusinessProfilesApi
      * Create Business Profile
      *
      * @param  \InvoicePDFs\Model\BusinessProfileCreate $business_profile_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -319,7 +319,7 @@ class BusinessProfilesApi
      * Create Business Profile
      *
      * @param  \InvoicePDFs\Model\BusinessProfileCreate $business_profile_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -341,7 +341,7 @@ class BusinessProfilesApi
      * Create Business Profile
      *
      * @param  \InvoicePDFs\Model\BusinessProfileCreate $business_profile_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -392,7 +392,7 @@ class BusinessProfilesApi
      * Create request for operation 'createBusinessProfile'
      *
      * @param  \InvoicePDFs\Model\BusinessProfileCreate $business_profile_create (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -494,7 +494,7 @@ class BusinessProfilesApi
      *
      * Delete Business Profile
      *
-     * @param  string $business_profile_id business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -512,7 +512,7 @@ class BusinessProfilesApi
      *
      * Delete Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -706,7 +706,7 @@ class BusinessProfilesApi
      *
      * Delete Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -727,7 +727,7 @@ class BusinessProfilesApi
      *
      * Delete Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -777,7 +777,7 @@ class BusinessProfilesApi
     /**
      * Create request for operation 'deleteBusinessProfile'
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -875,7 +875,7 @@ class BusinessProfilesApi
      *
      * Get Business Profile
      *
-     * @param  string $business_profile_id business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -893,7 +893,7 @@ class BusinessProfilesApi
      *
      * Get Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1052,7 +1052,7 @@ class BusinessProfilesApi
      *
      * Get Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1073,7 +1073,7 @@ class BusinessProfilesApi
      *
      * Get Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1123,7 +1123,7 @@ class BusinessProfilesApi
     /**
      * Create request for operation 'getBusinessProfile'
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1221,8 +1221,8 @@ class BusinessProfilesApi
      *
      * List Business Profiles
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1240,8 +1240,8 @@ class BusinessProfilesApi
      *
      * List Business Profiles
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1400,8 +1400,8 @@ class BusinessProfilesApi
      *
      * List Business Profiles
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1422,8 +1422,8 @@ class BusinessProfilesApi
      *
      * List Business Profiles
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1473,8 +1473,8 @@ class BusinessProfilesApi
     /**
      * Create request for operation 'listBusinessProfiles'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1583,9 +1583,9 @@ class BusinessProfilesApi
      *
      * Update Business Profile
      *
-     * @param  string $business_profile_id business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BusinessProfilePatch $business_profile_patch business_profile_patch (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1603,9 +1603,9 @@ class BusinessProfilesApi
      *
      * Update Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BusinessProfilePatch $business_profile_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1764,9 +1764,9 @@ class BusinessProfilesApi
      *
      * Update Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BusinessProfilePatch $business_profile_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1787,9 +1787,9 @@ class BusinessProfilesApi
      *
      * Update Business Profile
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BusinessProfilePatch $business_profile_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1839,9 +1839,9 @@ class BusinessProfilesApi
     /**
      * Create request for operation 'updateBusinessProfile'
      *
-     * @param  string $business_profile_id (required)
+     * @param  string $business_profile_id The business profile&#39;s &#x60;id&#x60; (starts &#x60;biz_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\BusinessProfilePatch $business_profile_patch (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateBusinessProfile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

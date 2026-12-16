@@ -130,7 +130,7 @@ class AuditLogApi
      *
      * Get Audit Event
      *
-     * @param  string $audit_event_id audit_event_id (required)
+     * @param  string $audit_event_id The audit event&#39;s &#x60;id&#x60;, from the audit event list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getAuditEvent'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -148,7 +148,7 @@ class AuditLogApi
      *
      * Get Audit Event
      *
-     * @param  string $audit_event_id (required)
+     * @param  string $audit_event_id The audit event&#39;s &#x60;id&#x60;, from the audit event list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getAuditEvent'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -307,7 +307,7 @@ class AuditLogApi
      *
      * Get Audit Event
      *
-     * @param  string $audit_event_id (required)
+     * @param  string $audit_event_id The audit event&#39;s &#x60;id&#x60;, from the audit event list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getAuditEvent'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -328,7 +328,7 @@ class AuditLogApi
      *
      * Get Audit Event
      *
-     * @param  string $audit_event_id (required)
+     * @param  string $audit_event_id The audit event&#39;s &#x60;id&#x60;, from the audit event list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getAuditEvent'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -378,7 +378,7 @@ class AuditLogApi
     /**
      * Create request for operation 'getAuditEvent'
      *
-     * @param  string $audit_event_id (required)
+     * @param  string $audit_event_id The audit event&#39;s &#x60;id&#x60;, from the audit event list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getAuditEvent'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -476,11 +476,11 @@ class AuditLogApi
      *
      * List Audit Events
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
-     * @param  string $action action (optional)
-     * @param  string $resource_type resource_type (optional)
-     * @param  string $resource_id resource_id (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $action Only events with this action, such as &#x60;customer.created&#x60; or &#x60;api_key.revoked&#x60;. (optional)
+     * @param  string $resource_type Only events about this kind of object, such as &#x60;customer&#x60;. (optional)
+     * @param  string $resource_id Only events about the object with this &#x60;id&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listAuditEvents'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -498,11 +498,11 @@ class AuditLogApi
      *
      * List Audit Events
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $action (optional)
-     * @param  string $resource_type (optional)
-     * @param  string $resource_id (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $action Only events with this action, such as &#x60;customer.created&#x60; or &#x60;api_key.revoked&#x60;. (optional)
+     * @param  string $resource_type Only events about this kind of object, such as &#x60;customer&#x60;. (optional)
+     * @param  string $resource_id Only events about the object with this &#x60;id&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listAuditEvents'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -661,11 +661,11 @@ class AuditLogApi
      *
      * List Audit Events
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $action (optional)
-     * @param  string $resource_type (optional)
-     * @param  string $resource_id (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $action Only events with this action, such as &#x60;customer.created&#x60; or &#x60;api_key.revoked&#x60;. (optional)
+     * @param  string $resource_type Only events about this kind of object, such as &#x60;customer&#x60;. (optional)
+     * @param  string $resource_id Only events about the object with this &#x60;id&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listAuditEvents'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -686,11 +686,11 @@ class AuditLogApi
      *
      * List Audit Events
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $action (optional)
-     * @param  string $resource_type (optional)
-     * @param  string $resource_id (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $action Only events with this action, such as &#x60;customer.created&#x60; or &#x60;api_key.revoked&#x60;. (optional)
+     * @param  string $resource_type Only events about this kind of object, such as &#x60;customer&#x60;. (optional)
+     * @param  string $resource_id Only events about the object with this &#x60;id&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listAuditEvents'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -740,11 +740,11 @@ class AuditLogApi
     /**
      * Create request for operation 'listAuditEvents'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $action (optional)
-     * @param  string $resource_type (optional)
-     * @param  string $resource_id (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $action Only events with this action, such as &#x60;customer.created&#x60; or &#x60;api_key.revoked&#x60;. (optional)
+     * @param  string $resource_type Only events about this kind of object, such as &#x60;customer&#x60;. (optional)
+     * @param  string $resource_id Only events about the object with this &#x60;id&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listAuditEvents'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

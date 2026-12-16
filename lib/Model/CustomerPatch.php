@@ -358,7 +358,7 @@ class CustomerPatch implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets name
      *
-     * @param string|null $name name
+     * @param string|null $name The customer's name as it prints on documents: a person or a company.
      *
      * @return self
      */

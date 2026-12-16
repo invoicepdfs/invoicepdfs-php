@@ -133,7 +133,7 @@ class FilesApi
      *
      * Delete File
      *
-     * @param  string $file_id file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteFile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -151,7 +151,7 @@ class FilesApi
      *
      * Delete File
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteFile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -310,7 +310,7 @@ class FilesApi
      *
      * Delete File
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -331,7 +331,7 @@ class FilesApi
      *
      * Delete File
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -381,7 +381,7 @@ class FilesApi
     /**
      * Create request for operation 'deleteFile'
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -479,7 +479,7 @@ class FilesApi
      *
      * Get File
      *
-     * @param  string $file_id file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getFile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -497,7 +497,7 @@ class FilesApi
      *
      * Get File
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getFile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -656,7 +656,7 @@ class FilesApi
      *
      * Get File
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -677,7 +677,7 @@ class FilesApi
      *
      * Get File
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -727,7 +727,7 @@ class FilesApi
     /**
      * Create request for operation 'getFile'
      *
-     * @param  string $file_id (required)
+     * @param  string $file_id The file&#39;s &#x60;id&#x60;, as returned when it was uploaded. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -826,7 +826,7 @@ class FilesApi
      * Upload File
      *
      * @param  \SplFileObject $file file (required)
-     * @param  string $idempotency_key idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadFile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -845,7 +845,7 @@ class FilesApi
      * Upload File
      *
      * @param  \SplFileObject $file (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadFile'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1005,7 +1005,7 @@ class FilesApi
      * Upload File
      *
      * @param  \SplFileObject $file (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1027,7 +1027,7 @@ class FilesApi
      * Upload File
      *
      * @param  \SplFileObject $file (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1078,7 +1078,7 @@ class FilesApi
      * Create request for operation 'uploadFile'
      *
      * @param  \SplFileObject $file (required)
-     * @param  string $idempotency_key (optional)
+     * @param  string $idempotency_key Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['uploadFile'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

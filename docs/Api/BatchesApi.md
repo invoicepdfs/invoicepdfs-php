@@ -39,7 +39,7 @@ $apiInstance = new InvoicePDFs\Api\BatchesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$batch_id = 'batch_id_example'; // string
+$batch_id = 'batch_id_example'; // string | The batch's `id`, as returned when the batch was submitted.
 
 try {
     $result = $apiInstance->cancelBatch($batch_id);
@@ -53,7 +53,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **batch_id** | **string**|  | |
+| **batch_id** | **string**| The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. | |
 
 ### Return type
 
@@ -159,7 +159,7 @@ $apiInstance = new InvoicePDFs\Api\BatchesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$batch_id = 'batch_id_example'; // string
+$batch_id = 'batch_id_example'; // string | The batch's `id`, as returned when the batch was submitted.
 
 try {
     $result = $apiInstance->downloadBatch($batch_id);
@@ -173,7 +173,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **batch_id** | **string**|  | |
+| **batch_id** | **string**| The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. | |
 
 ### Return type
 
@@ -219,7 +219,7 @@ $apiInstance = new InvoicePDFs\Api\BatchesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$batch_id = 'batch_id_example'; // string
+$batch_id = 'batch_id_example'; // string | The batch's `id`, as returned when the batch was submitted.
 
 try {
     $result = $apiInstance->getBatch($batch_id);
@@ -233,7 +233,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **batch_id** | **string**|  | |
+| **batch_id** | **string**| The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. | |
 
 ### Return type
 
@@ -279,9 +279,9 @@ $apiInstance = new InvoicePDFs\Api\BatchesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$batch_id = 'batch_id_example'; // string
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$batch_id = 'batch_id_example'; // string | The batch's `id`, as returned when the batch was submitted.
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listBatchItems($batch_id, $limit, $cursor);
@@ -295,9 +295,9 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **batch_id** | **string**|  | |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **batch_id** | **string**| The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. | |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -343,8 +343,8 @@ $apiInstance = new InvoicePDFs\Api\BatchesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listBatches($limit, $cursor);
@@ -358,8 +358,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 

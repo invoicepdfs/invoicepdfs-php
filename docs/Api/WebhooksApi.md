@@ -103,7 +103,7 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$endpoint_id = 'endpoint_id_example'; // string
+$endpoint_id = 'endpoint_id_example'; // string | The webhook endpoint's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->deleteWebhookEndpoint($endpoint_id);
@@ -117,7 +117,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **endpoint_id** | **string**|  | |
+| **endpoint_id** | **string**| The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -163,7 +163,7 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$delivery_id = 'delivery_id_example'; // string
+$delivery_id = 'delivery_id_example'; // string | The delivery's `id`, from the list of deliveries.
 
 try {
     $result = $apiInstance->getWebhookDelivery($delivery_id);
@@ -177,7 +177,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **delivery_id** | **string**|  | |
+| **delivery_id** | **string**| The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. | |
 
 ### Return type
 
@@ -223,7 +223,7 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$endpoint_id = 'endpoint_id_example'; // string
+$endpoint_id = 'endpoint_id_example'; // string | The webhook endpoint's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->getWebhookEndpoint($endpoint_id);
@@ -237,7 +237,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **endpoint_id** | **string**|  | |
+| **endpoint_id** | **string**| The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -283,8 +283,8 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listWebhookDeliveries($limit, $cursor);
@@ -298,8 +298,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -345,8 +345,8 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$limit = 50; // int
-$cursor = 'cursor_example'; // string
+$limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
+$cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
 
 try {
     $result = $apiInstance->listWebhookEndpoints($limit, $cursor);
@@ -360,8 +360,8 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **int**|  | [optional] [default to 50] |
-| **cursor** | **string**|  | [optional] |
+| **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
+| **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
 
 ### Return type
 
@@ -407,7 +407,7 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$delivery_id = 'delivery_id_example'; // string
+$delivery_id = 'delivery_id_example'; // string | The delivery's `id`, from the list of deliveries.
 
 try {
     $result = $apiInstance->retryWebhookDelivery($delivery_id);
@@ -421,7 +421,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **delivery_id** | **string**|  | |
+| **delivery_id** | **string**| The delivery&#39;s &#x60;id&#x60;, from the list of deliveries. | |
 
 ### Return type
 
@@ -467,7 +467,7 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$endpoint_id = 'endpoint_id_example'; // string
+$endpoint_id = 'endpoint_id_example'; // string | The webhook endpoint's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->rotateWebhookSecret($endpoint_id);
@@ -481,7 +481,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **endpoint_id** | **string**|  | |
+| **endpoint_id** | **string**| The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -527,7 +527,7 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$endpoint_id = 'endpoint_id_example'; // string
+$endpoint_id = 'endpoint_id_example'; // string | The webhook endpoint's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->testWebhookEndpoint($endpoint_id);
@@ -541,7 +541,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **endpoint_id** | **string**|  | |
+| **endpoint_id** | **string**| The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -587,7 +587,7 @@ $apiInstance = new InvoicePDFs\Api\WebhooksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$endpoint_id = 'endpoint_id_example'; // string
+$endpoint_id = 'endpoint_id_example'; // string | The webhook endpoint's `id`, as returned when it was created or listed.
 $webhook_endpoint_patch_request = new \InvoicePDFs\Model\WebhookEndpointPatchRequest(); // \InvoicePDFs\Model\WebhookEndpointPatchRequest
 
 try {
@@ -602,7 +602,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **endpoint_id** | **string**|  | |
+| **endpoint_id** | **string**| The webhook endpoint&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **webhook_endpoint_patch_request** | [**\InvoicePDFs\Model\WebhookEndpointPatchRequest**](../Model/WebhookEndpointPatchRequest.md)|  | |
 
 ### Return type

@@ -518,7 +518,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets document_type
      *
-     * @param string|null $document_type document_type
+     * @param string|null $document_type Which kind of document: `invoice`, `credit_note`, `debit_note`, `quote`, `receipt`, `proforma`, `purchase_order` or `delivery_note`. Types differ in title, numbering and lifecycle, not in the shape of the data.
      *
      * @return self
      */
@@ -555,7 +555,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets number
      *
-     * @param string $number number
+     * @param string $number The document number as printed, such as `INV-2026-001`. Unique within your account: a number another document already holds is refused with 409.
      *
      * @return self
      */
@@ -582,7 +582,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets issue_date
      *
-     * @param \DateTime $issue_date issue_date
+     * @param \DateTime $issue_date The date the document is issued, `YYYY-MM-DD`.
      *
      * @return self
      */
@@ -643,7 +643,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets currency
      *
-     * @param string $currency currency
+     * @param string $currency Three-letter ISO 4217 code, such as `USD` or `EUR`. Every amount on the document is in this currency.
      *
      * @return self
      */
@@ -711,7 +711,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets business_profile_id
      *
-     * @param string $business_profile_id business_profile_id
+     * @param string $business_profile_id The `id` of the business profile to issue as (starts `biz_`): the seller printed on the document. An id not on your account is refused with 404.
      *
      * @return self
      */
@@ -738,7 +738,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets customer_id
      *
-     * @param string $customer_id customer_id
+     * @param string $customer_id The `id` of the stored customer to bill (starts `cus_`): the buyer printed on the document, with their billing address. An id not on your account is refused with 404.
      *
      * @return self
      */
@@ -969,7 +969,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets line_items
      *
-     * @param \InvoicePDFs\Model\StandardLineItemInput[] $line_items line_items
+     * @param \InvoicePDFs\Model\StandardLineItemInput[] $line_items What is being billed, one entry per line: `name`, `quantity` and `unit_price` as decimal strings, with optional per-line taxes and discounts. Send prices only — every total is computed from these.
      *
      * @return self
      */
@@ -996,7 +996,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets discounts
      *
-     * @param \InvoicePDFs\Model\LineItemDiscountInput[]|null $discounts discounts
+     * @param \InvoicePDFs\Model\LineItemDiscountInput[]|null $discounts Discounts on the whole document, each `percentage` or a `fixed` amount. They reduce the taxable value, spread across the lines in proportion, before tax. A discount on one line goes on that line item instead.
      *
      * @return self
      */
@@ -1057,7 +1057,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets notes
      *
-     * @param \InvoicePDFs\Model\InvoiceNoteInput[]|null $notes notes
+     * @param \InvoicePDFs\Model\InvoiceNoteInput[]|null $notes Free-text notes printed on the document, such as a thank-you.
      *
      * @return self
      */
@@ -1084,7 +1084,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets terms
      *
-     * @param \InvoicePDFs\Model\InvoiceTermInput[]|null $terms terms
+     * @param \InvoicePDFs\Model\InvoiceTermInput[]|null $terms Terms printed on the document, such as payment terms.
      *
      * @return self
      */
@@ -1111,7 +1111,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets custom_fields
      *
-     * @param \InvoicePDFs\Model\InvoiceCustomFieldInput[]|null $custom_fields custom_fields
+     * @param \InvoicePDFs\Model\InvoiceCustomFieldInput[]|null $custom_fields Extra labelled values printed on the document, such as a PO number.
      *
      * @return self
      */

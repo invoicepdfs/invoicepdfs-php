@@ -148,7 +148,7 @@ class RecurringInvoicesApi
      *
      * Cancel Recurring Invoice
      *
-     * @param  string $recurring_id recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -166,7 +166,7 @@ class RecurringInvoicesApi
      *
      * Cancel Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -325,7 +325,7 @@ class RecurringInvoicesApi
      *
      * Cancel Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -346,7 +346,7 @@ class RecurringInvoicesApi
      *
      * Cancel Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -396,7 +396,7 @@ class RecurringInvoicesApi
     /**
      * Create request for operation 'cancelRecurringInvoice'
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -839,7 +839,7 @@ class RecurringInvoicesApi
      *
      * Get Recurring Invoice
      *
-     * @param  string $recurring_id recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -857,7 +857,7 @@ class RecurringInvoicesApi
      *
      * Get Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1016,7 +1016,7 @@ class RecurringInvoicesApi
      *
      * Get Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1037,7 +1037,7 @@ class RecurringInvoicesApi
      *
      * Get Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1087,7 +1087,7 @@ class RecurringInvoicesApi
     /**
      * Create request for operation 'getRecurringInvoice'
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1185,9 +1185,9 @@ class RecurringInvoicesApi
      *
      * List Generated Invoices
      *
-     * @param  string $recurring_id recurring_id (required)
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listGeneratedInvoices'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1205,9 +1205,9 @@ class RecurringInvoicesApi
      *
      * List Generated Invoices
      *
-     * @param  string $recurring_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listGeneratedInvoices'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1366,9 +1366,9 @@ class RecurringInvoicesApi
      *
      * List Generated Invoices
      *
-     * @param  string $recurring_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listGeneratedInvoices'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1389,9 +1389,9 @@ class RecurringInvoicesApi
      *
      * List Generated Invoices
      *
-     * @param  string $recurring_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listGeneratedInvoices'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1441,9 +1441,9 @@ class RecurringInvoicesApi
     /**
      * Create request for operation 'listGeneratedInvoices'
      *
-     * @param  string $recurring_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listGeneratedInvoices'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1567,9 +1567,9 @@ class RecurringInvoicesApi
      *
      * List Recurring Invoices
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
-     * @param  string $status status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $status Only schedules in this state: &#x60;active&#x60;, &#x60;paused&#x60;, &#x60;cancelled&#x60; or &#x60;completed&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listRecurringInvoices'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1587,9 +1587,9 @@ class RecurringInvoicesApi
      *
      * List Recurring Invoices
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $status Only schedules in this state: &#x60;active&#x60;, &#x60;paused&#x60;, &#x60;cancelled&#x60; or &#x60;completed&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listRecurringInvoices'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1748,9 +1748,9 @@ class RecurringInvoicesApi
      *
      * List Recurring Invoices
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $status Only schedules in this state: &#x60;active&#x60;, &#x60;paused&#x60;, &#x60;cancelled&#x60; or &#x60;completed&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listRecurringInvoices'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1771,9 +1771,9 @@ class RecurringInvoicesApi
      *
      * List Recurring Invoices
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $status Only schedules in this state: &#x60;active&#x60;, &#x60;paused&#x60;, &#x60;cancelled&#x60; or &#x60;completed&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listRecurringInvoices'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1823,9 +1823,9 @@ class RecurringInvoicesApi
     /**
      * Create request for operation 'listRecurringInvoices'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
-     * @param  string $status (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $status Only schedules in this state: &#x60;active&#x60;, &#x60;paused&#x60;, &#x60;cancelled&#x60; or &#x60;completed&#x60;. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listRecurringInvoices'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1944,7 +1944,7 @@ class RecurringInvoicesApi
      *
      * Pause Recurring Invoice
      *
-     * @param  string $recurring_id recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['pauseRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1962,7 +1962,7 @@ class RecurringInvoicesApi
      *
      * Pause Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['pauseRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2121,7 +2121,7 @@ class RecurringInvoicesApi
      *
      * Pause Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['pauseRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2142,7 +2142,7 @@ class RecurringInvoicesApi
      *
      * Pause Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['pauseRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2192,7 +2192,7 @@ class RecurringInvoicesApi
     /**
      * Create request for operation 'pauseRecurringInvoice'
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['pauseRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2290,7 +2290,7 @@ class RecurringInvoicesApi
      *
      * Resume Recurring Invoice
      *
-     * @param  string $recurring_id recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['resumeRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2308,7 +2308,7 @@ class RecurringInvoicesApi
      *
      * Resume Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['resumeRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2467,7 +2467,7 @@ class RecurringInvoicesApi
      *
      * Resume Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['resumeRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2488,7 +2488,7 @@ class RecurringInvoicesApi
      *
      * Resume Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['resumeRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2538,7 +2538,7 @@ class RecurringInvoicesApi
     /**
      * Create request for operation 'resumeRecurringInvoice'
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['resumeRecurringInvoice'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2636,7 +2636,7 @@ class RecurringInvoicesApi
      *
      * Update Recurring Invoice
      *
-     * @param  string $recurring_id recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\RecurringInvoicePatchRequest $recurring_invoice_patch_request recurring_invoice_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateRecurringInvoice'] to see the possible values for this operation
      *
@@ -2655,7 +2655,7 @@ class RecurringInvoicesApi
      *
      * Update Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\RecurringInvoicePatchRequest $recurring_invoice_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateRecurringInvoice'] to see the possible values for this operation
      *
@@ -2815,7 +2815,7 @@ class RecurringInvoicesApi
      *
      * Update Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\RecurringInvoicePatchRequest $recurring_invoice_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateRecurringInvoice'] to see the possible values for this operation
      *
@@ -2837,7 +2837,7 @@ class RecurringInvoicesApi
      *
      * Update Recurring Invoice
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\RecurringInvoicePatchRequest $recurring_invoice_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateRecurringInvoice'] to see the possible values for this operation
      *
@@ -2888,7 +2888,7 @@ class RecurringInvoicesApi
     /**
      * Create request for operation 'updateRecurringInvoice'
      *
-     * @param  string $recurring_id (required)
+     * @param  string $recurring_id The recurring schedule&#39;s &#x60;id&#x60; (starts &#x60;rinv_&#x60;), as returned when it was created or listed. (required)
      * @param  \InvoicePDFs\Model\RecurringInvoicePatchRequest $recurring_invoice_patch_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateRecurringInvoice'] to see the possible values for this operation
      *

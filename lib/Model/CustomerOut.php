@@ -391,7 +391,7 @@ class CustomerOut implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets name
      *
-     * @param string $name name
+     * @param string $name The customer's name as it prints on documents: a person or a company.
      *
      * @return self
      */

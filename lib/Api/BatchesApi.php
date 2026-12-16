@@ -142,7 +142,7 @@ class BatchesApi
      *
      * Cancel Batch
      *
-     * @param  string $batch_id batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -160,7 +160,7 @@ class BatchesApi
      *
      * Cancel Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -319,7 +319,7 @@ class BatchesApi
      *
      * Cancel Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -340,7 +340,7 @@ class BatchesApi
      *
      * Cancel Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -390,7 +390,7 @@ class BatchesApi
     /**
      * Create request for operation 'cancelBatch'
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['cancelBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -833,7 +833,7 @@ class BatchesApi
      *
      * Download Batch
      *
-     * @param  string $batch_id batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -851,7 +851,7 @@ class BatchesApi
      *
      * Download Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1010,7 +1010,7 @@ class BatchesApi
      *
      * Download Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1031,7 +1031,7 @@ class BatchesApi
      *
      * Download Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1081,7 +1081,7 @@ class BatchesApi
     /**
      * Create request for operation 'downloadBatch'
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1179,7 +1179,7 @@ class BatchesApi
      *
      * Get Batch
      *
-     * @param  string $batch_id batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1197,7 +1197,7 @@ class BatchesApi
      *
      * Get Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1356,7 +1356,7 @@ class BatchesApi
      *
      * Get Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1377,7 +1377,7 @@ class BatchesApi
      *
      * Get Batch
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1427,7 +1427,7 @@ class BatchesApi
     /**
      * Create request for operation 'getBatch'
      *
-     * @param  string $batch_id (required)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1525,9 +1525,9 @@ class BatchesApi
      *
      * List Batch Items
      *
-     * @param  string $batch_id batch_id (required)
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatchItems'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1545,9 +1545,9 @@ class BatchesApi
      *
      * List Batch Items
      *
-     * @param  string $batch_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatchItems'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1706,9 +1706,9 @@ class BatchesApi
      *
      * List Batch Items
      *
-     * @param  string $batch_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatchItems'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1729,9 +1729,9 @@ class BatchesApi
      *
      * List Batch Items
      *
-     * @param  string $batch_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatchItems'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1781,9 +1781,9 @@ class BatchesApi
     /**
      * Create request for operation 'listBatchItems'
      *
-     * @param  string $batch_id (required)
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatchItems'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1907,8 +1907,8 @@ class BatchesApi
      *
      * List Batches
      *
-     * @param  int $limit limit (optional, default to 50)
-     * @param  string $cursor cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatches'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1926,8 +1926,8 @@ class BatchesApi
      *
      * List Batches
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatches'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -2086,8 +2086,8 @@ class BatchesApi
      *
      * List Batches
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatches'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2108,8 +2108,8 @@ class BatchesApi
      *
      * List Batches
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatches'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -2159,8 +2159,8 @@ class BatchesApi
     /**
      * Create request for operation 'listBatches'
      *
-     * @param  int $limit (optional, default to 50)
-     * @param  string $cursor (optional)
+     * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
+     * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBatches'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

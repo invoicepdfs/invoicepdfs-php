@@ -340,7 +340,7 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets to
      *
-     * @param string[] $to to
+     * @param string[] $to Recipient email addresses. Not taken from the customer record, so pass the customer's email here.
      *
      * @return self
      */
@@ -367,7 +367,7 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets cc
      *
-     * @param string[]|null $cc cc
+     * @param string[]|null $cc Addresses to copy.
      *
      * @return self
      */
@@ -394,7 +394,7 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets bcc
      *
-     * @param string[]|null $bcc bcc
+     * @param string[]|null $bcc Addresses to copy unseen.
      *
      * @return self
      */
@@ -489,7 +489,7 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets attach_pdf
      *
-     * @param bool|null $attach_pdf attach_pdf
+     * @param bool|null $attach_pdf Attach the document's most recent render as a PDF. True needs a render to exist already; false sends the email without one.
      *
      * @return self
      */

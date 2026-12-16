@@ -101,7 +101,7 @@ $apiInstance = new InvoicePDFs\Api\BrandingProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$profile_id = 'profile_id_example'; // string
+$profile_id = 'profile_id_example'; // string | The branding profile's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->deleteBrandingLogo($profile_id);
@@ -115,7 +115,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **profile_id** | **string**|  | |
+| **profile_id** | **string**| The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -161,7 +161,7 @@ $apiInstance = new InvoicePDFs\Api\BrandingProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$profile_id = 'profile_id_example'; // string
+$profile_id = 'profile_id_example'; // string | The branding profile's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->deleteBrandingProfile($profile_id);
@@ -175,7 +175,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **profile_id** | **string**|  | |
+| **profile_id** | **string**| The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -221,7 +221,7 @@ $apiInstance = new InvoicePDFs\Api\BrandingProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$profile_id = 'profile_id_example'; // string
+$profile_id = 'profile_id_example'; // string | The branding profile's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->getBrandingProfile($profile_id);
@@ -235,7 +235,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **profile_id** | **string**|  | |
+| **profile_id** | **string**| The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -338,7 +338,7 @@ $apiInstance = new InvoicePDFs\Api\BrandingProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$profile_id = 'profile_id_example'; // string
+$profile_id = 'profile_id_example'; // string | The branding profile's `id`, as returned when it was created or listed.
 
 try {
     $result = $apiInstance->setDefaultBrandingProfile($profile_id);
@@ -352,7 +352,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **profile_id** | **string**|  | |
+| **profile_id** | **string**| The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 
 ### Return type
 
@@ -398,7 +398,7 @@ $apiInstance = new InvoicePDFs\Api\BrandingProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$profile_id = 'profile_id_example'; // string
+$profile_id = 'profile_id_example'; // string | The branding profile's `id`, as returned when it was created or listed.
 $branding_profile_patch_request = new \InvoicePDFs\Model\BrandingProfilePatchRequest(); // \InvoicePDFs\Model\BrandingProfilePatchRequest
 
 try {
@@ -413,7 +413,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **profile_id** | **string**|  | |
+| **profile_id** | **string**| The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **branding_profile_patch_request** | [**\InvoicePDFs\Model\BrandingProfilePatchRequest**](../Model/BrandingProfilePatchRequest.md)|  | |
 
 ### Return type
@@ -460,7 +460,7 @@ $apiInstance = new InvoicePDFs\Api\BrandingProfilesApi(
     new GuzzleHttp\Client(),
     $config
 );
-$profile_id = 'profile_id_example'; // string
+$profile_id = 'profile_id_example'; // string | The branding profile's `id`, as returned when it was created or listed.
 $file = "/path/to/file.txt"; // \SplFileObject
 
 try {
@@ -475,7 +475,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **profile_id** | **string**|  | |
+| **profile_id** | **string**| The branding profile&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
 | **file** | **\SplFileObject****\SplFileObject**|  | |
 
 ### Return type
