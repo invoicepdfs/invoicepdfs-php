@@ -197,7 +197,7 @@ try {
 ## `listGeneratedInvoices()`
 
 ```php
-listGeneratedInvoices($recurring_id, $limit, $cursor): \InvoicePDFs\Model\InvoicesListResponse
+listGeneratedInvoices($recurring_id, $limit, $cursor): \InvoicePDFs\Model\DocumentsListResponse
 ```
 
 List Generated Invoices
@@ -243,7 +243,7 @@ try {
 
 ### Return type
 
-[**\InvoicePDFs\Model\InvoicesListResponse**](../Model/InvoicesListResponse.md)
+[**\InvoicePDFs\Model\DocumentsListResponse**](../Model/DocumentsListResponse.md)
 
 ### Authorization
 

@@ -1192,7 +1192,7 @@ class RecurringInvoicesApi
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \InvoicePDFs\Model\InvoicesListResponse|\InvoicePDFs\Model\ApiErrorResponse
+     * @return \InvoicePDFs\Model\DocumentsListResponse|\InvoicePDFs\Model\ApiErrorResponse
      */
     public function listGeneratedInvoices($recurring_id, $limit = 50, $cursor = null, string $contentType = self::contentTypes['listGeneratedInvoices'][0])
     {
@@ -1212,7 +1212,7 @@ class RecurringInvoicesApi
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \InvoicePDFs\Model\InvoicesListResponse|\InvoicePDFs\Model\ApiErrorResponse, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \InvoicePDFs\Model\DocumentsListResponse|\InvoicePDFs\Model\ApiErrorResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function listGeneratedInvoicesWithHttpInfo($recurring_id, $limit = 50, $cursor = null, string $contentType = self::contentTypes['listGeneratedInvoices'][0])
     {
@@ -1255,11 +1255,11 @@ class RecurringInvoicesApi
 
             switch($statusCode) {
                 case 200:
-                    if ('\InvoicePDFs\Model\InvoicesListResponse' === '\SplFileObject') {
+                    if ('\InvoicePDFs\Model\DocumentsListResponse' === '\SplFileObject') {
                         $content = $response->getBody(); //stream goes to serializer
                     } else {
                         $content = (string) $response->getBody();
-                        if ('\InvoicePDFs\Model\InvoicesListResponse' !== 'string') {
+                        if ('\InvoicePDFs\Model\DocumentsListResponse' !== 'string') {
                             try {
                                 $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
                             } catch (\JsonException $exception) {
@@ -1277,7 +1277,7 @@ class RecurringInvoicesApi
                     }
 
                     return [
-                        ObjectSerializer::deserialize($content, '\InvoicePDFs\Model\InvoicesListResponse', []),
+                        ObjectSerializer::deserialize($content, '\InvoicePDFs\Model\DocumentsListResponse', []),
                         $response->getStatusCode(),
                         $response->getHeaders()
                     ];
@@ -1310,7 +1310,7 @@ class RecurringInvoicesApi
                     ];
             }
 
-            $returnType = '\InvoicePDFs\Model\InvoicesListResponse';
+            $returnType = '\InvoicePDFs\Model\DocumentsListResponse';
             if ($returnType === '\SplFileObject') {
                 $content = $response->getBody(); //stream goes to serializer
             } else {
@@ -1343,7 +1343,7 @@ class RecurringInvoicesApi
                 case 200:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
-                        '\InvoicePDFs\Model\InvoicesListResponse',
+                        '\InvoicePDFs\Model\DocumentsListResponse',
                         $e->getResponseHeaders()
                     );
                     $e->setResponseObject($data);
@@ -1399,7 +1399,7 @@ class RecurringInvoicesApi
      */
     public function listGeneratedInvoicesAsyncWithHttpInfo($recurring_id, $limit = 50, $cursor = null, string $contentType = self::contentTypes['listGeneratedInvoices'][0])
     {
-        $returnType = '\InvoicePDFs\Model\InvoicesListResponse';
+        $returnType = '\InvoicePDFs\Model\DocumentsListResponse';
         $request = $this->listGeneratedInvoicesRequest($recurring_id, $limit, $cursor, $contentType);
 
         return $this->client
