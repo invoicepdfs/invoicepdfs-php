@@ -322,7 +322,7 @@ class WebhookEndpointCreateRequest implements ModelInterface, ArrayAccess, \Json
     /**
      * Sets url
      *
-     * @param string $url url
+     * @param string $url A public https:// URL. Private and local addresses are refused.
      *
      * @return self
      */

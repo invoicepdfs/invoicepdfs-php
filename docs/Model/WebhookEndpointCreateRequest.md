@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**url** | **string** |  |
+**url** | **string** | A public https:// URL. Private and local addresses are refused. |
 **description** | **string** |  | [optional]
 **events** | **string[]** |  |
 
