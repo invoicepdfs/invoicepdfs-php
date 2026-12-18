@@ -312,6 +312,18 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         if ($this->container['to'] === null) {
             $invalidProperties[] = "'to' can't be null";
         }
+        if ((count($this->container['to']) < 1)) {
+            $invalidProperties[] = "invalid value for 'to', number of items must be greater than or equal to 1.";
+        }
+
+        if (!is_null($this->container['subject']) && (mb_strlen($this->container['subject']) > 200)) {
+            $invalidProperties[] = "invalid value for 'subject', the character length must be smaller than or equal to 200.";
+        }
+
+        if (!is_null($this->container['message']) && (mb_strlen($this->container['message']) > 5000)) {
+            $invalidProperties[] = "invalid value for 'message', the character length must be smaller than or equal to 5000.";
+        }
+
         return $invalidProperties;
     }
 
@@ -340,7 +352,7 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets to
      *
-     * @param string[] $to Recipient email addresses. Not taken from the customer record, so pass the customer's email here.
+     * @param string[] $to Recipient email addresses. Not taken from the customer record, so pass the customer's email here. `to`, `cc` and `bcc` together hold at most 10 addresses.
      *
      * @return self
      */
@@ -348,6 +360,11 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     {
         if (is_null($to)) {
             throw new \InvalidArgumentException('non-nullable to cannot be null');
+        }
+
+
+        if ((count($to) < 1)) {
+            throw new \InvalidArgumentException('invalid length for $to when calling DeliverySendRequest., number of items must be greater than or equal to 1.');
         }
         $this->container['to'] = $to;
 
@@ -437,6 +454,10 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
                 $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
             }
         }
+        if (!is_null($subject) && (mb_strlen($subject) > 200)) {
+            throw new \InvalidArgumentException('invalid length for $subject when calling DeliverySendRequest., must be smaller than or equal to 200.');
+        }
+
         $this->container['subject'] = $subject;
 
         return $this;
@@ -471,6 +492,10 @@ class DeliverySendRequest implements ModelInterface, ArrayAccess, \JsonSerializa
                 $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
             }
         }
+        if (!is_null($message) && (mb_strlen($message) > 5000)) {
+            throw new \InvalidArgumentException('invalid length for $message when calling DeliverySendRequest., must be smaller than or equal to 5000.');
+        }
+
         $this->container['message'] = $message;
 
         return $this;
