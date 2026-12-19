@@ -330,7 +330,7 @@ class PaymentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets amount
      *
-     * @param string|null $amount amount
+     * @param string|null $amount The amount received, as a decimal string in major units such as `53.10`. Its currency is always the invoice's, so none is sent.
      *
      * @return self
      */
@@ -357,7 +357,7 @@ class PaymentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets paid_at
      *
-     * @param \DateTime|null $paid_at paid_at
+     * @param \DateTime|null $paid_at When the payment was received, as an ISO 8601 date-time. Send it in UTC: a UTC offset is dropped rather than converted.
      *
      * @return self
      */

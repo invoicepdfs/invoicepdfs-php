@@ -309,7 +309,7 @@ class ApiKeyPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets name
      *
-     * @param string $name name
+     * @param string $name The key's new label, up to 128 characters. The key itself is unchanged and keeps working.
      *
      * @return self
      */

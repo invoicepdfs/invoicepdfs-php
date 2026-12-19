@@ -324,7 +324,7 @@ class TemplatePatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets name
      *
-     * @param string|null $name name
+     * @param string|null $name A name for the template, shown when templates are listed; it is not printed on documents.
      *
      * @return self
      */

@@ -312,7 +312,7 @@ class InvoiceAttachmentCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets file_id
      *
-     * @param string $file_id file_id
+     * @param string $file_id The `id` of a file already uploaded to this account (starts `fil_`). The attachment is a record kept with the document; the file is not added to its PDF or to emails.
      *
      * @return self
      */

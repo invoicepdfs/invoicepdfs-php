@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**name** | **string** |  | [optional]
+**name** | **string** | A name for the template, shown when templates are listed; it is not printed on documents. | [optional]
 **description** | **string** |  | [optional]
 **config** | [**\InvoicePDFs\Model\TemplateConfig**](TemplateConfig.md) |  | [optional]
 

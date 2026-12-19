@@ -323,7 +323,7 @@ class WebhookEndpointPatchRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets url
      *
-     * @param string|null $url url
+     * @param string|null $url A public https:// URL to deliver to. Private and local addresses are refused.
      *
      * @return self
      */
@@ -384,7 +384,7 @@ class WebhookEndpointPatchRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets events
      *
-     * @param string[]|null $events events
+     * @param string[]|null $events Event types to deliver here, each matched exactly against an event's `type`, or `*` for every event. Names are not checked; the types sent are `document.created`, `document.finalize`, `document.sent`, `document.paid`, `document.unpaid`, `document.void`, `document.archive`, `document.restore`, `render.queued`, `render.completed`, `render.failed`, `delivery.sent`, `delivery.failed`, `batch.completed`, `batch.failed` and `recurring_invoice.invoice_generated`. Replaces the stored list whole.
      *
      * @return self
      */
@@ -411,7 +411,7 @@ class WebhookEndpointPatchRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets is_active
      *
-     * @param bool|null $is_active is_active
+     * @param bool|null $is_active false stops new events being delivered here while keeping the endpoint and its history; true resumes.
      *
      * @return self
      */

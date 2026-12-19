@@ -337,7 +337,7 @@ class TaxRatePatchRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets name
      *
-     * @param string|null $name name
+     * @param string|null $name The tax name a document line takes from this rate unless the line gives its own, such as `UK VAT 20%`.
      *
      * @return self
      */
@@ -364,7 +364,7 @@ class TaxRatePatchRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets rate
      *
-     * @param string|null $rate rate
+     * @param string|null $rate The rate as a percent in a decimal string: `20` is 20% and `8.375` is 8.375%, never `0.2`. A line that states its own rate uses that instead.
      *
      * @return self
      */
@@ -391,7 +391,7 @@ class TaxRatePatchRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets inclusive
      *
-     * @param bool|null $inclusive inclusive
+     * @param bool|null $inclusive Whether the rate is already inside the unit price (true) or added on top of it (false). A line that states its own rate decides this itself.
      *
      * @return self
      */
@@ -452,7 +452,7 @@ class TaxRatePatchRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets is_active
      *
-     * @param bool|null $is_active is_active
+     * @param bool|null $is_active false retires the rate: a document line that references it is then refused with 409. Documents already stored are unaffected.
      *
      * @return self
      */

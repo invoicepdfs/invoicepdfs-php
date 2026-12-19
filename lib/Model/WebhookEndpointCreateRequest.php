@@ -383,7 +383,7 @@ class WebhookEndpointCreateRequest implements ModelInterface, ArrayAccess, \Json
     /**
      * Sets events
      *
-     * @param string[] $events events
+     * @param string[] $events Event types to deliver here, each matched exactly against an event's `type`, or `*` for every event. Names are not checked; the types sent are `document.created`, `document.finalize`, `document.sent`, `document.paid`, `document.unpaid`, `document.void`, `document.archive`, `document.restore`, `render.queued`, `render.completed`, `render.failed`, `delivery.sent`, `delivery.failed`, `batch.completed`, `batch.failed` and `recurring_invoice.invoice_generated`.
      *
      * @return self
      */

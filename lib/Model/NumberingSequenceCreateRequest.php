@@ -421,7 +421,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets name
      *
-     * @param string $name name
+     * @param string $name A label for the sequence, shown when sequences are listed; it is not part of the numbers.
      *
      * @return self
      */
@@ -485,7 +485,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets prefix
      *
-     * @param string|null $prefix prefix
+     * @param string|null $prefix Text at the start of every number, before the date part and counter, such as `INV-`.
      *
      * @return self
      */
@@ -512,7 +512,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets date_pattern
      *
-     * @param string|null $date_pattern date_pattern
+     * @param string|null $date_pattern Text between the prefix and the counter, in which `{YYYY}`, `{YY}` and `{MM}` (braces optional) become the UTC year or month the number is issued in; empty for no date part.
      *
      * @return self
      */
@@ -539,7 +539,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets padding
      *
-     * @param int|null $padding padding
+     * @param int|null $padding The counter's minimum number of digits, padded with leading zeros: 5 prints 13 as `00013`.
      *
      * @return self
      */
@@ -574,7 +574,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets next_number
      *
-     * @param int|null $next_number next_number
+     * @param int|null $next_number The counter the next number uses. A `yearly` or `monthly` sequence restarts at 1 at its first number in each new period, and that includes its very first number, so a start other than 1 holds only with `reset` set to `never`.
      *
      * @return self
      */
@@ -606,7 +606,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets reset
      *
-     * @param string|null $reset reset
+     * @param string|null $reset When the counter restarts at 1: `never`, `yearly` at the first number of each UTC calendar year, or `monthly` at the first number of each UTC month.
      *
      * @return self
      */

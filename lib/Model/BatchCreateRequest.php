@@ -367,7 +367,7 @@ class BatchCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets operation
      *
-     * @param string|null $operation operation
+     * @param string|null $operation What to do with each item: `render`, the only value, makes one PDF per item.
      *
      * @return self
      */
@@ -404,7 +404,7 @@ class BatchCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets items
      *
-     * @param \InvoicePDFs\Model\BatchItemInput[] $items items
+     * @param \InvoicePDFs\Model\BatchItemInput[] $items The documents to render, 1 to 500. Each one that renders becomes one PDF in the batch's ZIP, named after its `external_id`, or its item id when it has none.
      *
      * @return self
      */
@@ -438,7 +438,7 @@ class BatchCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets template_id
      *
-     * @param string|null $template_id template_id
+     * @param string|null $template_id The template every item renders with: a built-in id such as `tpl_modern` (the default) or one of your `ctpl_` templates. An unknown id refuses the whole batch.
      *
      * @return self
      */

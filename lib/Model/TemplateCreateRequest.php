@@ -334,7 +334,7 @@ class TemplateCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets name
      *
-     * @param string $name name
+     * @param string $name A name for the template, shown when templates are listed; it is not printed on documents.
      *
      * @return self
      */
@@ -402,7 +402,7 @@ class TemplateCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets base_template_id
      *
-     * @param string|null $base_template_id base_template_id
+     * @param string|null $base_template_id The built-in design this template adjusts: `tpl_modern` (the default), `tpl_classic`, `tpl_minimal`, `tpl_bold`, `tpl_compact` or `tpl_refined`. Any other id is refused, and it cannot be changed later.
      *
      * @return self
      */

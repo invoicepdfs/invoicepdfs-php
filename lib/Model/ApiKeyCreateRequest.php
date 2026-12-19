@@ -306,7 +306,7 @@ class ApiKeyCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets name
      *
-     * @param string|null $name name
+     * @param string|null $name A label to tell keys apart in lists, up to 128 characters; it grants nothing. Defaults to `default`.
      *
      * @return self
      */

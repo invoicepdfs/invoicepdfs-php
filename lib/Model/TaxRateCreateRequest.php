@@ -336,7 +336,7 @@ class TaxRateCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets name
      *
-     * @param string $name name
+     * @param string $name The tax name a document line takes from this rate unless the line gives its own, such as `UK VAT 20%`.
      *
      * @return self
      */
@@ -363,7 +363,7 @@ class TaxRateCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets rate
      *
-     * @param string $rate rate
+     * @param string $rate The rate as a percent in a decimal string: `20` is 20% and `8.375` is 8.375%, never `0.2`. A line that states its own rate uses that instead.
      *
      * @return self
      */
@@ -390,7 +390,7 @@ class TaxRateCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets inclusive
      *
-     * @param bool|null $inclusive inclusive
+     * @param bool|null $inclusive Whether the rate is already inside the unit price (true) or added on top of it (false). A line that states its own rate decides this itself.
      *
      * @return self
      */
