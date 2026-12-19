@@ -491,7 +491,7 @@ class NumberingSequencePatchRequest implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets next_number
      *
-     * @param int|null $next_number The counter the next number uses; moving it backwards can reissue a number already used. A `yearly` or `monthly` sequence that has not yet issued a number in the current period still restarts at 1 when it does.
+     * @param int|null $next_number The counter value the next number is built from. The first number a sequence issues uses it as given, whatever `reset` is, so a sequence can continue another system's numbering (`1001`). Moving it backwards can reissue a number already used.
      *
      * @return self
      */
@@ -523,7 +523,7 @@ class NumberingSequencePatchRequest implements ModelInterface, ArrayAccess, \Jso
     /**
      * Sets reset
      *
-     * @param string|null $reset When the counter restarts at 1: `never`, `yearly` at the first number of each UTC calendar year, or `monthly` at the first number of each UTC month.
+     * @param string|null $reset When the counter returns to 1: `never`, `yearly` or `monthly`. A reset happens on the first number of a new year or month after a number was issued in an earlier one; it never overrides the `next_number` a sequence starts from.
      *
      * @return self
      */

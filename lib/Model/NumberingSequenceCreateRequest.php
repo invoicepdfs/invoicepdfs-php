@@ -574,7 +574,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets next_number
      *
-     * @param int|null $next_number The counter the next number uses. A `yearly` or `monthly` sequence restarts at 1 at its first number in each new period, and that includes its very first number, so a start other than 1 holds only with `reset` set to `never`.
+     * @param int|null $next_number The counter value the next number is built from. The first number a sequence issues uses it as given, whatever `reset` is, so a sequence can continue another system's numbering (`1001`).
      *
      * @return self
      */
@@ -606,7 +606,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets reset
      *
-     * @param string|null $reset When the counter restarts at 1: `never`, `yearly` at the first number of each UTC calendar year, or `monthly` at the first number of each UTC month.
+     * @param string|null $reset When the counter returns to 1: `never`, `yearly` or `monthly`. A reset happens on the first number of a new year or month after a number was issued in an earlier one; it never overrides the `next_number` a sequence starts from.
      *
      * @return self
      */
