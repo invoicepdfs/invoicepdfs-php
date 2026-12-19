@@ -295,6 +295,10 @@ class WebhookEndpointPatchRequest implements ModelInterface, ArrayAccess, \JsonS
     {
         $invalidProperties = [];
 
+        if (!is_null($this->container['events']) && (count($this->container['events']) < 1)) {
+            $invalidProperties[] = "invalid value for 'events', number of items must be greater than or equal to 1.";
+        }
+
         return $invalidProperties;
     }
 
@@ -384,7 +388,7 @@ class WebhookEndpointPatchRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets events
      *
-     * @param string[]|null $events Event types this endpoint receives, or `*` for all of them. Valid names: `document.created`, `document.finalized`, `document.sent`, `document.paid`, `document.unpaid`, `document.voided`, `document.archived`, `document.restored`, `render.queued`, `render.completed`, `render.failed`, `batch.completed`, `batch.failed`, `delivery.sent`, `delivery.failed`, `recurring_invoice.invoice_generated`. An unknown name is refused with 422. Names from before the current list are accepted and stored as their current form (`invoice.paid` becomes `document.paid`, `document.void` becomes `document.voided`). Replaces the stored list whole.
+     * @param string[]|null $events Event types this endpoint receives, or `*` for all of them. Valid names: `document.created`, `document.finalized`, `document.sent`, `document.paid`, `document.unpaid`, `document.voided`, `document.archived`, `document.restored`, `render.queued`, `render.completed`, `render.failed`, `batch.completed`, `batch.failed`, `delivery.sent`, `delivery.failed`, `recurring_invoice.invoice_generated`. At least one is required: an empty list, an endpoint that would never receive anything, is refused with 422, as is an unknown name. To stop deliveries for a while, set `is_active` to false. Names from before the current list are accepted and stored as their current form (`invoice.paid` becomes `document.paid`, `document.void` becomes `document.voided`). Replaces the stored list whole.
      *
      * @return self
      */
@@ -392,6 +396,11 @@ class WebhookEndpointPatchRequest implements ModelInterface, ArrayAccess, \JsonS
     {
         if (is_null($events)) {
             throw new \InvalidArgumentException('non-nullable events cannot be null');
+        }
+
+
+        if ((count($events) < 1)) {
+            throw new \InvalidArgumentException('invalid length for $events when calling WebhookEndpointPatchRequest., number of items must be greater than or equal to 1.');
         }
         $this->container['events'] = $events;
 

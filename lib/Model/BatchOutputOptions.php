@@ -397,7 +397,7 @@ class BatchOutputOptions implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets combine
      *
-     * @param bool|null $combine combine
+     * @param bool|null $combine Must be false: combining the PDFs into one file is not supported, and true is refused with 422. Each item is its own PDF in the batch's ZIP.
      *
      * @return self
      */

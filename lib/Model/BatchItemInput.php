@@ -412,7 +412,7 @@ class BatchItemInput implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets data
      *
-     * @param array<string,mixed> $data Document data payload
+     * @param array<string,mixed> $data The whole document inline, the same object `data` is when rendering one document: `invoice_number`, `issue_date`, `currency`, the `seller` and `buyer`, and `line_items`. Checked when the batch is submitted; an invalid item refuses the whole batch with 422.
      *
      * @return self
      */

@@ -59,6 +59,7 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $openAPITypes = [
         'id' => 'string',
         'status' => '\InvoicePDFs\Model\RecurringInvoiceStatus',
+        'status_reason' => 'string',
         'business_profile_id' => 'string',
         'customer_id' => 'string',
         'frequency' => 'string',
@@ -83,6 +84,7 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $openAPIFormats = [
         'id' => null,
         'status' => null,
+        'status_reason' => null,
         'business_profile_id' => null,
         'customer_id' => null,
         'frequency' => null,
@@ -105,6 +107,7 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static array $openAPINullables = [
         'id' => false,
         'status' => false,
+        'status_reason' => true,
         'business_profile_id' => false,
         'customer_id' => false,
         'frequency' => false,
@@ -207,6 +210,7 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $attributeMap = [
         'id' => 'id',
         'status' => 'status',
+        'status_reason' => 'status_reason',
         'business_profile_id' => 'business_profile_id',
         'customer_id' => 'customer_id',
         'frequency' => 'frequency',
@@ -229,6 +233,7 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $setters = [
         'id' => 'setId',
         'status' => 'setStatus',
+        'status_reason' => 'setStatusReason',
         'business_profile_id' => 'setBusinessProfileId',
         'customer_id' => 'setCustomerId',
         'frequency' => 'setFrequency',
@@ -251,6 +256,7 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $getters = [
         'id' => 'getId',
         'status' => 'getStatus',
+        'status_reason' => 'getStatusReason',
         'business_profile_id' => 'getBusinessProfileId',
         'customer_id' => 'getCustomerId',
         'frequency' => 'getFrequency',
@@ -324,6 +330,7 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
     {
         $this->setIfExists('id', $data ?? [], null);
         $this->setIfExists('status', $data ?? [], null);
+        $this->setIfExists('status_reason', $data ?? [], null);
         $this->setIfExists('business_profile_id', $data ?? [], null);
         $this->setIfExists('customer_id', $data ?? [], null);
         $this->setIfExists('frequency', $data ?? [], null);
@@ -472,6 +479,40 @@ class RecurringInvoiceOut implements ModelInterface, ArrayAccess, \JsonSerializa
             throw new \InvalidArgumentException('non-nullable status cannot be null');
         }
         $this->container['status'] = $status;
+
+        return $this;
+    }
+
+    /**
+     * Gets status_reason
+     *
+     * @return string|null
+     */
+    public function getStatusReason()
+    {
+        return $this->container['status_reason'];
+    }
+
+    /**
+     * Sets status_reason
+     *
+     * @param string|null $status_reason status_reason
+     *
+     * @return self
+     */
+    public function setStatusReason($status_reason)
+    {
+        if (is_null($status_reason)) {
+            array_push($this->openAPINullablesSetToNull, 'status_reason');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('status_reason', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['status_reason'] = $status_reason;
 
         return $this;
     }

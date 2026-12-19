@@ -17,7 +17,7 @@ createDocumentAttachment($document_id, $invoice_attachment_create_request): \Inv
 
 Create Document Attachment
 
-Attach an already-uploaded file to a document.  Takes the `file_id` from `upload_file` rather than the bytes, so one upload can be attached to several documents.
+Attach an already-uploaded file to a document.  Takes the `file_id` from `upload_file` rather than the bytes, so one upload can be attached to several documents. The file goes out with every email the document is sent in (`send_document`, `issue_document`), after its PDF; it is not merged into the PDF. Up to 20 MB of attachments per document can be emailed.
 
 ### Example
 

@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **string** |  |
 **status** | [**\InvoicePDFs\Model\RecurringInvoiceStatus**](RecurringInvoiceStatus.md) |  |
+**status_reason** | **string** |  | [optional]
 **business_profile_id** | **string** |  |
 **customer_id** | **string** |  |
 **frequency** | **string** |  |

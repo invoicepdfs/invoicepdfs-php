@@ -98,6 +98,15 @@ class RecurringInvoiceOutTest extends TestCase
     }
 
     /**
+     * Test attribute "status_reason"
+     */
+    public function testPropertyStatusReason()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test attribute "business_profile_id"
      */
     public function testPropertyBusinessProfileId()
