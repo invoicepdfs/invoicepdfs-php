@@ -57,7 +57,7 @@ class WebhookSecretResponse implements ModelInterface, ArrayAccess, \JsonSeriali
       * @var string[]
       */
     protected static $openAPITypes = [
-        'data' => 'array<string,mixed>'
+        'data' => '\InvoicePDFs\Model\WebhookSecretOut'
     ];
 
     /**
@@ -295,7 +295,7 @@ class WebhookSecretResponse implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Gets data
      *
-     * @return array<string,mixed>
+     * @return \InvoicePDFs\Model\WebhookSecretOut
      */
     public function getData()
     {
@@ -305,7 +305,7 @@ class WebhookSecretResponse implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets data
      *
-     * @param array<string,mixed> $data data
+     * @param \InvoicePDFs\Model\WebhookSecretOut $data data
      *
      * @return self
      */

@@ -266,6 +266,12 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
 
     public const DOCUMENT_TYPE_INVOICE = 'invoice';
     public const DOCUMENT_TYPE_CREDIT_NOTE = 'credit_note';
+    public const DOCUMENT_TYPE_DEBIT_NOTE = 'debit_note';
+    public const DOCUMENT_TYPE_QUOTE = 'quote';
+    public const DOCUMENT_TYPE_RECEIPT = 'receipt';
+    public const DOCUMENT_TYPE_PROFORMA = 'proforma';
+    public const DOCUMENT_TYPE_PURCHASE_ORDER = 'purchase_order';
+    public const DOCUMENT_TYPE_DELIVERY_NOTE = 'delivery_note';
     public const RESET_NEVER = 'never';
     public const RESET_YEARLY = 'yearly';
     public const RESET_MONTHLY = 'monthly';
@@ -280,6 +286,12 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
         return [
             self::DOCUMENT_TYPE_INVOICE,
             self::DOCUMENT_TYPE_CREDIT_NOTE,
+            self::DOCUMENT_TYPE_DEBIT_NOTE,
+            self::DOCUMENT_TYPE_QUOTE,
+            self::DOCUMENT_TYPE_RECEIPT,
+            self::DOCUMENT_TYPE_PROFORMA,
+            self::DOCUMENT_TYPE_PURCHASE_ORDER,
+            self::DOCUMENT_TYPE_DELIVERY_NOTE,
         ];
     }
 
@@ -436,7 +448,7 @@ class NumberingSequenceCreateRequest implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets document_type
      *
-     * @param string|null $document_type document_type
+     * @param string|null $document_type The document type this sequence numbers. A document created without a `number` takes its number from the oldest sequence of its type.
      *
      * @return self
      */

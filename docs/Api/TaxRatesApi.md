@@ -194,7 +194,7 @@ try {
 ## `listTaxRates()`
 
 ```php
-listTaxRates($limit, $cursor): \InvoicePDFs\Model\TaxRatesListResponse
+listTaxRates($limit, $cursor, $search): \InvoicePDFs\Model\TaxRatesListResponse
 ```
 
 List Tax Rates
@@ -220,9 +220,10 @@ $apiInstance = new InvoicePDFs\Api\TaxRatesApi(
 );
 $limit = 50; // int | How many items to return in this page. Fewer come back on the last page.
 $cursor = 'cursor_example'; // string | Where the page starts: the `pagination.next_cursor` from the previous page's response. Omit it for the first page; when `pagination.has_more` is false there are no more pages.
+$search = 'search_example'; // string | Only tax rates whose name or jurisdiction contains this text, ignoring case — `vat` finds `UK VAT 20%`. Omit it to list every rate.
 
 try {
-    $result = $apiInstance->listTaxRates($limit, $cursor);
+    $result = $apiInstance->listTaxRates($limit, $cursor, $search);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling TaxRatesApi->listTaxRates: ', $e->getMessage(), PHP_EOL;
@@ -235,6 +236,7 @@ try {
 | ------------- | ------------- | ------------- | ------------- |
 | **limit** | **int**| How many items to return in this page. Fewer come back on the last page. | [optional] [default to 50] |
 | **cursor** | **string**| Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. | [optional] |
+| **search** | **string**| Only tax rates whose name or jurisdiction contains this text, ignoring case — &#x60;vat&#x60; finds &#x60;UK VAT 20%&#x60;. Omit it to list every rate. | [optional] |
 
 ### Return type
 

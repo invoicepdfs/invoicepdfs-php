@@ -122,7 +122,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
       */
     protected static array $openAPINullables = [
         'document_type' => false,
-        'number' => false,
+        'number' => true,
         'issue_date' => false,
         'due_date' => true,
         'currency' => false,
@@ -464,9 +464,6 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
             );
         }
 
-        if ($this->container['number'] === null) {
-            $invalidProperties[] = "'number' can't be null";
-        }
         if ($this->container['issue_date'] === null) {
             $invalidProperties[] = "'issue_date' can't be null";
         }
@@ -545,7 +542,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Gets number
      *
-     * @return string
+     * @return string|null
      */
     public function getNumber()
     {
@@ -555,14 +552,21 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets number
      *
-     * @param string $number The document number as printed, such as `INV-2026-001`. Unique within your account: a number another document already holds is refused with 409.
+     * @param string|null $number number
      *
      * @return self
      */
     public function setNumber($number)
     {
         if (is_null($number)) {
-            throw new \InvalidArgumentException('non-nullable number cannot be null');
+            array_push($this->openAPINullablesSetToNull, 'number');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('number', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
         }
         $this->container['number'] = $number;
 

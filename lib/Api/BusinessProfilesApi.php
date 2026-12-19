@@ -1223,15 +1223,16 @@ class BusinessProfilesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only profiles whose name, legal name, email or tax id contains this text, ignoring case. Use it to check whether a profile exists before creating one. Omit it to list every profile. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return \InvoicePDFs\Model\BusinessProfilesListResponse|\InvoicePDFs\Model\ApiErrorResponse
      */
-    public function listBusinessProfiles($limit = 50, $cursor = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
+    public function listBusinessProfiles($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
     {
-        list($response) = $this->listBusinessProfilesWithHttpInfo($limit, $cursor, $contentType);
+        list($response) = $this->listBusinessProfilesWithHttpInfo($limit, $cursor, $search, $contentType);
         return $response;
     }
 
@@ -1242,15 +1243,16 @@ class BusinessProfilesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only profiles whose name, legal name, email or tax id contains this text, ignoring case. Use it to check whether a profile exists before creating one. Omit it to list every profile. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return array of \InvoicePDFs\Model\BusinessProfilesListResponse|\InvoicePDFs\Model\ApiErrorResponse, HTTP status code, HTTP response headers (array of strings)
      */
-    public function listBusinessProfilesWithHttpInfo($limit = 50, $cursor = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
+    public function listBusinessProfilesWithHttpInfo($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
     {
-        $request = $this->listBusinessProfilesRequest($limit, $cursor, $contentType);
+        $request = $this->listBusinessProfilesRequest($limit, $cursor, $search, $contentType);
 
         try {
             $options = $this->createHttpClientOption();
@@ -1402,14 +1404,15 @@ class BusinessProfilesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only profiles whose name, legal name, email or tax id contains this text, ignoring case. Use it to check whether a profile exists before creating one. Omit it to list every profile. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function listBusinessProfilesAsync($limit = 50, $cursor = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
+    public function listBusinessProfilesAsync($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
     {
-        return $this->listBusinessProfilesAsyncWithHttpInfo($limit, $cursor, $contentType)
+        return $this->listBusinessProfilesAsyncWithHttpInfo($limit, $cursor, $search, $contentType)
             ->then(
                 function ($response) {
                     return $response[0];
@@ -1424,15 +1427,16 @@ class BusinessProfilesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only profiles whose name, legal name, email or tax id contains this text, ignoring case. Use it to check whether a profile exists before creating one. Omit it to list every profile. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function listBusinessProfilesAsyncWithHttpInfo($limit = 50, $cursor = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
+    public function listBusinessProfilesAsyncWithHttpInfo($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
     {
         $returnType = '\InvoicePDFs\Model\BusinessProfilesListResponse';
-        $request = $this->listBusinessProfilesRequest($limit, $cursor, $contentType);
+        $request = $this->listBusinessProfilesRequest($limit, $cursor, $search, $contentType);
 
         return $this->client
             ->sendAsync($request, $this->createHttpClientOption())
@@ -1475,12 +1479,13 @@ class BusinessProfilesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only profiles whose name, legal name, email or tax id contains this text, ignoring case. Use it to check whether a profile exists before creating one. Omit it to list every profile. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listBusinessProfiles'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
      */
-    public function listBusinessProfilesRequest($limit = 50, $cursor = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
+    public function listBusinessProfilesRequest($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listBusinessProfiles'][0])
     {
 
         if ($limit !== null && $limit > 100) {
@@ -1491,6 +1496,10 @@ class BusinessProfilesApi
         }
         
 
+        if ($search !== null && strlen($search) > 200) {
+            throw new \InvalidArgumentException('invalid length for "$search" when calling BusinessProfilesApi.listBusinessProfiles, must be smaller than or equal to 200.');
+        }
+        
 
         $resourcePath = '/api/v1/business-profiles';
         $formParams = [];
@@ -1512,6 +1521,15 @@ class BusinessProfilesApi
         $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
             $cursor,
             'cursor', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $search,
+            'search', // param base name
             'string', // openApiType
             'form', // style
             true, // explode

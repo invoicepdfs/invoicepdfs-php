@@ -262,6 +262,7 @@ docs/Model/WebhookEndpointOut.md
 docs/Model/WebhookEndpointPatchRequest.md
 docs/Model/WebhookEndpointResponse.md
 docs/Model/WebhookEndpointsListResponse.md
+docs/Model/WebhookSecretOut.md
 docs/Model/WebhookSecretResponse.md
 docs/Model/WorkspaceCreateRequest.md
 docs/Model/WorkspaceMemberCreateRequest.md
@@ -537,6 +538,7 @@ lib/Model/WebhookEndpointOut.php
 lib/Model/WebhookEndpointPatchRequest.php
 lib/Model/WebhookEndpointResponse.php
 lib/Model/WebhookEndpointsListResponse.php
+lib/Model/WebhookSecretOut.php
 lib/Model/WebhookSecretResponse.php
 lib/Model/WorkspaceCreateRequest.php
 lib/Model/WorkspaceMemberCreateRequest.php
@@ -809,6 +811,7 @@ test/Model/WebhookEndpointOutTest.php
 test/Model/WebhookEndpointPatchRequestTest.php
 test/Model/WebhookEndpointResponseTest.php
 test/Model/WebhookEndpointsListResponseTest.php
+test/Model/WebhookSecretOutTest.php
 test/Model/WebhookSecretResponseTest.php
 test/Model/WorkspaceCreateRequestTest.php
 test/Model/WorkspaceMemberCreateRequestTest.php

@@ -67,7 +67,9 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'failed_items' => 'int',
         'created_at' => 'string',
         'updated_at' => 'string',
-        'completed_at' => 'string'
+        'completed_at' => 'string',
+        'download_url' => 'string',
+        'expires_at' => 'string'
     ];
 
     /**
@@ -88,7 +90,9 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'failed_items' => null,
         'created_at' => null,
         'updated_at' => null,
-        'completed_at' => null
+        'completed_at' => null,
+        'download_url' => null,
+        'expires_at' => null
     ];
 
     /**
@@ -107,7 +111,9 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'failed_items' => false,
         'created_at' => false,
         'updated_at' => false,
-        'completed_at' => true
+        'completed_at' => true,
+        'download_url' => true,
+        'expires_at' => true
     ];
 
     /**
@@ -206,7 +212,9 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'failed_items' => 'failed_items',
         'created_at' => 'created_at',
         'updated_at' => 'updated_at',
-        'completed_at' => 'completed_at'
+        'completed_at' => 'completed_at',
+        'download_url' => 'download_url',
+        'expires_at' => 'expires_at'
     ];
 
     /**
@@ -225,7 +233,9 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'failed_items' => 'setFailedItems',
         'created_at' => 'setCreatedAt',
         'updated_at' => 'setUpdatedAt',
-        'completed_at' => 'setCompletedAt'
+        'completed_at' => 'setCompletedAt',
+        'download_url' => 'setDownloadUrl',
+        'expires_at' => 'setExpiresAt'
     ];
 
     /**
@@ -244,7 +254,9 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'failed_items' => 'getFailedItems',
         'created_at' => 'getCreatedAt',
         'updated_at' => 'getUpdatedAt',
-        'completed_at' => 'getCompletedAt'
+        'completed_at' => 'getCompletedAt',
+        'download_url' => 'getDownloadUrl',
+        'expires_at' => 'getExpiresAt'
     ];
 
     /**
@@ -315,6 +327,8 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
         $this->setIfExists('created_at', $data ?? [], null);
         $this->setIfExists('updated_at', $data ?? [], null);
         $this->setIfExists('completed_at', $data ?? [], null);
+        $this->setIfExists('download_url', $data ?? [], null);
+        $this->setIfExists('expires_at', $data ?? [], null);
     }
 
     /**
@@ -693,6 +707,74 @@ class BatchOut implements ModelInterface, ArrayAccess, \JsonSerializable
             }
         }
         $this->container['completed_at'] = $completed_at;
+
+        return $this;
+    }
+
+    /**
+     * Gets download_url
+     *
+     * @return string|null
+     */
+    public function getDownloadUrl()
+    {
+        return $this->container['download_url'];
+    }
+
+    /**
+     * Sets download_url
+     *
+     * @param string|null $download_url download_url
+     *
+     * @return self
+     */
+    public function setDownloadUrl($download_url)
+    {
+        if (is_null($download_url)) {
+            array_push($this->openAPINullablesSetToNull, 'download_url');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('download_url', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['download_url'] = $download_url;
+
+        return $this;
+    }
+
+    /**
+     * Gets expires_at
+     *
+     * @return string|null
+     */
+    public function getExpiresAt()
+    {
+        return $this->container['expires_at'];
+    }
+
+    /**
+     * Sets expires_at
+     *
+     * @param string|null $expires_at expires_at
+     *
+     * @return self
+     */
+    public function setExpiresAt($expires_at)
+    {
+        if (is_null($expires_at)) {
+            array_push($this->openAPINullablesSetToNull, 'expires_at');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('expires_at', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['expires_at'] = $expires_at;
 
         return $this;
     }

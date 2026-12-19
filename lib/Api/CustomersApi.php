@@ -1223,15 +1223,16 @@ class CustomersApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only customers whose name, contact name, email or tax id contains this text, ignoring case — &#x60;acme&#x60; finds &#x60;Acme Corp&#x60; and &#x60;billing@acme.com&#x60;. Use it to check whether a customer exists before creating one. Omit it to list every customer. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return \InvoicePDFs\Model\CustomersListResponse|\InvoicePDFs\Model\ApiErrorResponse
      */
-    public function listCustomers($limit = 50, $cursor = null, string $contentType = self::contentTypes['listCustomers'][0])
+    public function listCustomers($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listCustomers'][0])
     {
-        list($response) = $this->listCustomersWithHttpInfo($limit, $cursor, $contentType);
+        list($response) = $this->listCustomersWithHttpInfo($limit, $cursor, $search, $contentType);
         return $response;
     }
 
@@ -1242,15 +1243,16 @@ class CustomersApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only customers whose name, contact name, email or tax id contains this text, ignoring case — &#x60;acme&#x60; finds &#x60;Acme Corp&#x60; and &#x60;billing@acme.com&#x60;. Use it to check whether a customer exists before creating one. Omit it to list every customer. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return array of \InvoicePDFs\Model\CustomersListResponse|\InvoicePDFs\Model\ApiErrorResponse, HTTP status code, HTTP response headers (array of strings)
      */
-    public function listCustomersWithHttpInfo($limit = 50, $cursor = null, string $contentType = self::contentTypes['listCustomers'][0])
+    public function listCustomersWithHttpInfo($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listCustomers'][0])
     {
-        $request = $this->listCustomersRequest($limit, $cursor, $contentType);
+        $request = $this->listCustomersRequest($limit, $cursor, $search, $contentType);
 
         try {
             $options = $this->createHttpClientOption();
@@ -1402,14 +1404,15 @@ class CustomersApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only customers whose name, contact name, email or tax id contains this text, ignoring case — &#x60;acme&#x60; finds &#x60;Acme Corp&#x60; and &#x60;billing@acme.com&#x60;. Use it to check whether a customer exists before creating one. Omit it to list every customer. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function listCustomersAsync($limit = 50, $cursor = null, string $contentType = self::contentTypes['listCustomers'][0])
+    public function listCustomersAsync($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listCustomers'][0])
     {
-        return $this->listCustomersAsyncWithHttpInfo($limit, $cursor, $contentType)
+        return $this->listCustomersAsyncWithHttpInfo($limit, $cursor, $search, $contentType)
             ->then(
                 function ($response) {
                     return $response[0];
@@ -1424,15 +1427,16 @@ class CustomersApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only customers whose name, contact name, email or tax id contains this text, ignoring case — &#x60;acme&#x60; finds &#x60;Acme Corp&#x60; and &#x60;billing@acme.com&#x60;. Use it to check whether a customer exists before creating one. Omit it to list every customer. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function listCustomersAsyncWithHttpInfo($limit = 50, $cursor = null, string $contentType = self::contentTypes['listCustomers'][0])
+    public function listCustomersAsyncWithHttpInfo($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listCustomers'][0])
     {
         $returnType = '\InvoicePDFs\Model\CustomersListResponse';
-        $request = $this->listCustomersRequest($limit, $cursor, $contentType);
+        $request = $this->listCustomersRequest($limit, $cursor, $search, $contentType);
 
         return $this->client
             ->sendAsync($request, $this->createHttpClientOption())
@@ -1475,12 +1479,13 @@ class CustomersApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only customers whose name, contact name, email or tax id contains this text, ignoring case — &#x60;acme&#x60; finds &#x60;Acme Corp&#x60; and &#x60;billing@acme.com&#x60;. Use it to check whether a customer exists before creating one. Omit it to list every customer. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listCustomers'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
      */
-    public function listCustomersRequest($limit = 50, $cursor = null, string $contentType = self::contentTypes['listCustomers'][0])
+    public function listCustomersRequest($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listCustomers'][0])
     {
 
         if ($limit !== null && $limit > 100) {
@@ -1491,6 +1496,10 @@ class CustomersApi
         }
         
 
+        if ($search !== null && strlen($search) > 200) {
+            throw new \InvalidArgumentException('invalid length for "$search" when calling CustomersApi.listCustomers, must be smaller than or equal to 200.');
+        }
+        
 
         $resourcePath = '/api/v1/customers';
         $formParams = [];
@@ -1512,6 +1521,15 @@ class CustomersApi
         $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
             $cursor,
             'cursor', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $search,
+            'search', // param base name
             'string', // openApiType
             'form', // style
             true, // explode

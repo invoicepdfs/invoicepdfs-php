@@ -65,7 +65,9 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         'is_active' => 'bool',
         'created_at' => 'string',
         'updated_at' => 'string',
-        'secret' => 'string'
+        'secret' => 'string',
+        'secret_delivery' => 'string',
+        'secret_note' => 'string'
     ];
 
     /**
@@ -83,7 +85,9 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         'is_active' => null,
         'created_at' => null,
         'updated_at' => null,
-        'secret' => null
+        'secret' => null,
+        'secret_delivery' => null,
+        'secret_note' => null
     ];
 
     /**
@@ -99,7 +103,9 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         'is_active' => false,
         'created_at' => false,
         'updated_at' => false,
-        'secret' => false
+        'secret' => true,
+        'secret_delivery' => false,
+        'secret_note' => true
     ];
 
     /**
@@ -195,7 +201,9 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         'is_active' => 'is_active',
         'created_at' => 'created_at',
         'updated_at' => 'updated_at',
-        'secret' => 'secret'
+        'secret' => 'secret',
+        'secret_delivery' => 'secret_delivery',
+        'secret_note' => 'secret_note'
     ];
 
     /**
@@ -211,7 +219,9 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         'is_active' => 'setIsActive',
         'created_at' => 'setCreatedAt',
         'updated_at' => 'setUpdatedAt',
-        'secret' => 'setSecret'
+        'secret' => 'setSecret',
+        'secret_delivery' => 'setSecretDelivery',
+        'secret_note' => 'setSecretNote'
     ];
 
     /**
@@ -227,7 +237,9 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         'is_active' => 'getIsActive',
         'created_at' => 'getCreatedAt',
         'updated_at' => 'getUpdatedAt',
-        'secret' => 'getSecret'
+        'secret' => 'getSecret',
+        'secret_delivery' => 'getSecretDelivery',
+        'secret_note' => 'getSecretNote'
     ];
 
     /**
@@ -271,6 +283,23 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         return self::$openAPIModelName;
     }
 
+    public const SECRET_DELIVERY_RESPONSE = 'response';
+    public const SECRET_DELIVERY_DASHBOARD = 'dashboard';
+    public const SECRET_DELIVERY_API_KEY = 'api_key';
+
+    /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public function getSecretDeliveryAllowableValues()
+    {
+        return [
+            self::SECRET_DELIVERY_RESPONSE,
+            self::SECRET_DELIVERY_DASHBOARD,
+            self::SECRET_DELIVERY_API_KEY,
+        ];
+    }
 
     /**
      * Associative array for storing property values
@@ -295,6 +324,8 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         $this->setIfExists('created_at', $data ?? [], null);
         $this->setIfExists('updated_at', $data ?? [], null);
         $this->setIfExists('secret', $data ?? [], null);
+        $this->setIfExists('secret_delivery', $data ?? [], 'response');
+        $this->setIfExists('secret_note', $data ?? [], null);
     }
 
     /**
@@ -345,6 +376,15 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
         if ($this->container['secret'] === null) {
             $invalidProperties[] = "'secret' can't be null";
         }
+        $allowedValues = $this->getSecretDeliveryAllowableValues();
+        if (!is_null($this->container['secret_delivery']) && !in_array($this->container['secret_delivery'], $allowedValues, true)) {
+            $invalidProperties[] = sprintf(
+                "invalid value '%s' for 'secret_delivery', must be one of '%s'",
+                $this->container['secret_delivery'],
+                implode("', '", $allowedValues)
+            );
+        }
+
         return $invalidProperties;
     }
 
@@ -576,9 +616,87 @@ class WebhookEndpointCreatedOut implements ModelInterface, ArrayAccess, \JsonSer
     public function setSecret($secret)
     {
         if (is_null($secret)) {
-            throw new \InvalidArgumentException('non-nullable secret cannot be null');
+            array_push($this->openAPINullablesSetToNull, 'secret');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('secret', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
         }
         $this->container['secret'] = $secret;
+
+        return $this;
+    }
+
+    /**
+     * Gets secret_delivery
+     *
+     * @return string|null
+     */
+    public function getSecretDelivery()
+    {
+        return $this->container['secret_delivery'];
+    }
+
+    /**
+     * Sets secret_delivery
+     *
+     * @param string|null $secret_delivery Where the signing secret is: `response` — in `secret`, above; `dashboard` — withheld from a connector sign-in, and shown by rotating the secret on the dashboard's Webhooks page; `api_key` — withheld, and obtained by rotating it with an API key.
+     *
+     * @return self
+     */
+    public function setSecretDelivery($secret_delivery)
+    {
+        if (is_null($secret_delivery)) {
+            throw new \InvalidArgumentException('non-nullable secret_delivery cannot be null');
+        }
+        $allowedValues = $this->getSecretDeliveryAllowableValues();
+        if (!in_array($secret_delivery, $allowedValues, true)) {
+            throw new \InvalidArgumentException(
+                sprintf(
+                    "Invalid value '%s' for 'secret_delivery', must be one of '%s'",
+                    $secret_delivery,
+                    implode("', '", $allowedValues)
+                )
+            );
+        }
+        $this->container['secret_delivery'] = $secret_delivery;
+
+        return $this;
+    }
+
+    /**
+     * Gets secret_note
+     *
+     * @return string|null
+     */
+    public function getSecretNote()
+    {
+        return $this->container['secret_note'];
+    }
+
+    /**
+     * Sets secret_note
+     *
+     * @param string|null $secret_note secret_note
+     *
+     * @return self
+     */
+    public function setSecretNote($secret_note)
+    {
+        if (is_null($secret_note)) {
+            array_push($this->openAPINullablesSetToNull, 'secret_note');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('secret_note', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['secret_note'] = $secret_note;
 
         return $this;
     }

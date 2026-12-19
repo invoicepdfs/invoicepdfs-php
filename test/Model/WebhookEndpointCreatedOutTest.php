@@ -150,4 +150,22 @@ class WebhookEndpointCreatedOutTest extends TestCase
         // TODO: implement
         self::markTestIncomplete('Not implemented');
     }
+
+    /**
+     * Test attribute "secret_delivery"
+     */
+    public function testPropertySecretDelivery()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "secret_note"
+     */
+    public function testPropertySecretNote()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
 }

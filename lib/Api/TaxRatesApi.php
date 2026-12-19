@@ -1178,15 +1178,16 @@ class TaxRatesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only tax rates whose name or jurisdiction contains this text, ignoring case — &#x60;vat&#x60; finds &#x60;UK VAT 20%&#x60;. Omit it to list every rate. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return \InvoicePDFs\Model\TaxRatesListResponse|\InvoicePDFs\Model\ApiErrorResponse
      */
-    public function listTaxRates($limit = 50, $cursor = null, string $contentType = self::contentTypes['listTaxRates'][0])
+    public function listTaxRates($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listTaxRates'][0])
     {
-        list($response) = $this->listTaxRatesWithHttpInfo($limit, $cursor, $contentType);
+        list($response) = $this->listTaxRatesWithHttpInfo($limit, $cursor, $search, $contentType);
         return $response;
     }
 
@@ -1197,15 +1198,16 @@ class TaxRatesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only tax rates whose name or jurisdiction contains this text, ignoring case — &#x60;vat&#x60; finds &#x60;UK VAT 20%&#x60;. Omit it to list every rate. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return array of \InvoicePDFs\Model\TaxRatesListResponse|\InvoicePDFs\Model\ApiErrorResponse, HTTP status code, HTTP response headers (array of strings)
      */
-    public function listTaxRatesWithHttpInfo($limit = 50, $cursor = null, string $contentType = self::contentTypes['listTaxRates'][0])
+    public function listTaxRatesWithHttpInfo($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listTaxRates'][0])
     {
-        $request = $this->listTaxRatesRequest($limit, $cursor, $contentType);
+        $request = $this->listTaxRatesRequest($limit, $cursor, $search, $contentType);
 
         try {
             $options = $this->createHttpClientOption();
@@ -1357,14 +1359,15 @@ class TaxRatesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only tax rates whose name or jurisdiction contains this text, ignoring case — &#x60;vat&#x60; finds &#x60;UK VAT 20%&#x60;. Omit it to list every rate. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function listTaxRatesAsync($limit = 50, $cursor = null, string $contentType = self::contentTypes['listTaxRates'][0])
+    public function listTaxRatesAsync($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listTaxRates'][0])
     {
-        return $this->listTaxRatesAsyncWithHttpInfo($limit, $cursor, $contentType)
+        return $this->listTaxRatesAsyncWithHttpInfo($limit, $cursor, $search, $contentType)
             ->then(
                 function ($response) {
                     return $response[0];
@@ -1379,15 +1382,16 @@ class TaxRatesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only tax rates whose name or jurisdiction contains this text, ignoring case — &#x60;vat&#x60; finds &#x60;UK VAT 20%&#x60;. Omit it to list every rate. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function listTaxRatesAsyncWithHttpInfo($limit = 50, $cursor = null, string $contentType = self::contentTypes['listTaxRates'][0])
+    public function listTaxRatesAsyncWithHttpInfo($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listTaxRates'][0])
     {
         $returnType = '\InvoicePDFs\Model\TaxRatesListResponse';
-        $request = $this->listTaxRatesRequest($limit, $cursor, $contentType);
+        $request = $this->listTaxRatesRequest($limit, $cursor, $search, $contentType);
 
         return $this->client
             ->sendAsync($request, $this->createHttpClientOption())
@@ -1430,12 +1434,13 @@ class TaxRatesApi
      *
      * @param  int $limit How many items to return in this page. Fewer come back on the last page. (optional, default to 50)
      * @param  string $cursor Where the page starts: the &#x60;pagination.next_cursor&#x60; from the previous page&#39;s response. Omit it for the first page; when &#x60;pagination.has_more&#x60; is false there are no more pages. (optional)
+     * @param  string $search Only tax rates whose name or jurisdiction contains this text, ignoring case — &#x60;vat&#x60; finds &#x60;UK VAT 20%&#x60;. Omit it to list every rate. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTaxRates'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
      */
-    public function listTaxRatesRequest($limit = 50, $cursor = null, string $contentType = self::contentTypes['listTaxRates'][0])
+    public function listTaxRatesRequest($limit = 50, $cursor = null, $search = null, string $contentType = self::contentTypes['listTaxRates'][0])
     {
 
         if ($limit !== null && $limit > 100) {
@@ -1446,6 +1451,10 @@ class TaxRatesApi
         }
         
 
+        if ($search !== null && strlen($search) > 200) {
+            throw new \InvalidArgumentException('invalid length for "$search" when calling TaxRatesApi.listTaxRates, must be smaller than or equal to 200.');
+        }
+        
 
         $resourcePath = '/api/v1/tax-rates';
         $formParams = [];
@@ -1467,6 +1476,15 @@ class TaxRatesApi
         $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
             $cursor,
             'cursor', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $search,
+            'search', // param base name
             'string', // openApiType
             'form', // style
             true, // explode

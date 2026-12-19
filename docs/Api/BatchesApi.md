@@ -135,12 +135,12 @@ try {
 ## `downloadBatch()`
 
 ```php
-downloadBatch($batch_id): \SplFileObject
+downloadBatch($batch_id, $token): \SplFileObject
 ```
 
 Download Batch
 
-Every completed render in the batch, as a ZIP.  `409` until the batch is `completed`. Items that failed are simply absent, so check `failed_items` rather than counting files.
+Every completed render in the batch, as a ZIP, by signature or by API key.  `409` until the batch is `completed`. Items that failed are simply absent, so check `failed_items` rather than counting files. The signed `download_url` on a completed batch reaches this without an API key; as with a render, the signature is checked before the batch is looked up, so a forged link cannot tell a real batch id from an invented one.
 
 ### Example
 
@@ -160,9 +160,10 @@ $apiInstance = new InvoicePDFs\Api\BatchesApi(
     $config
 );
 $batch_id = 'batch_id_example'; // string | The batch's `id`, as returned when the batch was submitted.
+$token = 'token_example'; // string | The signature from this batch's `download_url`. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally.
 
 try {
-    $result = $apiInstance->downloadBatch($batch_id);
+    $result = $apiInstance->downloadBatch($batch_id, $token);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling BatchesApi->downloadBatch: ', $e->getMessage(), PHP_EOL;
@@ -174,6 +175,7 @@ try {
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **batch_id** | **string**| The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. | |
+| **token** | **string**| The signature from this batch&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. | [optional] |
 
 ### Return type
 
@@ -200,7 +202,7 @@ getBatch($batch_id): \InvoicePDFs\Model\BatchResponse
 
 Get Batch
 
-A batch's status and its per-item counts.  The poll surface: `total_items`, `completed_items` and `failed_items` say how far it has got without listing every item.
+A batch's status and its per-item counts.  The poll surface: `total_items`, `completed_items` and `failed_items` say how far it has got without listing every item. Once `completed`, `download_url` is a signed link to the ZIP of its PDFs that needs no API key — something to hand to a person — valid until `expires_at`.
 
 ### Example
 

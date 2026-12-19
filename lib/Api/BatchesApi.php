@@ -834,15 +834,16 @@ class BatchesApi
      * Download Batch
      *
      * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  string $token The signature from this batch&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return \SplFileObject|\InvoicePDFs\Model\ApiErrorResponse
      */
-    public function downloadBatch($batch_id, string $contentType = self::contentTypes['downloadBatch'][0])
+    public function downloadBatch($batch_id, $token = null, string $contentType = self::contentTypes['downloadBatch'][0])
     {
-        list($response) = $this->downloadBatchWithHttpInfo($batch_id, $contentType);
+        list($response) = $this->downloadBatchWithHttpInfo($batch_id, $token, $contentType);
         return $response;
     }
 
@@ -852,15 +853,16 @@ class BatchesApi
      * Download Batch
      *
      * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  string $token The signature from this batch&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return array of \SplFileObject|\InvoicePDFs\Model\ApiErrorResponse, HTTP status code, HTTP response headers (array of strings)
      */
-    public function downloadBatchWithHttpInfo($batch_id, string $contentType = self::contentTypes['downloadBatch'][0])
+    public function downloadBatchWithHttpInfo($batch_id, $token = null, string $contentType = self::contentTypes['downloadBatch'][0])
     {
-        $request = $this->downloadBatchRequest($batch_id, $contentType);
+        $request = $this->downloadBatchRequest($batch_id, $token, $contentType);
 
         try {
             $options = $this->createHttpClientOption();
@@ -1011,14 +1013,15 @@ class BatchesApi
      * Download Batch
      *
      * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  string $token The signature from this batch&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function downloadBatchAsync($batch_id, string $contentType = self::contentTypes['downloadBatch'][0])
+    public function downloadBatchAsync($batch_id, $token = null, string $contentType = self::contentTypes['downloadBatch'][0])
     {
-        return $this->downloadBatchAsyncWithHttpInfo($batch_id, $contentType)
+        return $this->downloadBatchAsyncWithHttpInfo($batch_id, $token, $contentType)
             ->then(
                 function ($response) {
                     return $response[0];
@@ -1032,15 +1035,16 @@ class BatchesApi
      * Download Batch
      *
      * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  string $token The signature from this batch&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function downloadBatchAsyncWithHttpInfo($batch_id, string $contentType = self::contentTypes['downloadBatch'][0])
+    public function downloadBatchAsyncWithHttpInfo($batch_id, $token = null, string $contentType = self::contentTypes['downloadBatch'][0])
     {
         $returnType = '\SplFileObject';
-        $request = $this->downloadBatchRequest($batch_id, $contentType);
+        $request = $this->downloadBatchRequest($batch_id, $token, $contentType);
 
         return $this->client
             ->sendAsync($request, $this->createHttpClientOption())
@@ -1082,12 +1086,13 @@ class BatchesApi
      * Create request for operation 'downloadBatch'
      *
      * @param  string $batch_id The batch&#39;s &#x60;id&#x60;, as returned when the batch was submitted. (required)
+     * @param  string $token The signature from this batch&#39;s &#x60;download_url&#x60;. Present it and no API key is needed — that is what makes the URL a link. Omit it and the request authenticates normally. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['downloadBatch'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
      */
-    public function downloadBatchRequest($batch_id, string $contentType = self::contentTypes['downloadBatch'][0])
+    public function downloadBatchRequest($batch_id, $token = null, string $contentType = self::contentTypes['downloadBatch'][0])
     {
 
         // verify the required parameter 'batch_id' is set
@@ -1098,6 +1103,7 @@ class BatchesApi
         }
 
 
+
         $resourcePath = '/api/v1/batches/{batch_id}/download';
         $formParams = [];
         $queryParams = [];
@@ -1105,6 +1111,15 @@ class BatchesApi
         $httpBody = '';
         $multipart = false;
 
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $token,
+            'token', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
 
 
         // path params
