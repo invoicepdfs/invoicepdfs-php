@@ -12,6 +12,7 @@ All URIs are relative to http://localhost, except if the operation defines anoth
 | [**duplicateDocument()**](DocumentsApi.md#duplicateDocument) | **POST** /api/v1/documents/{document_id}/duplicate | Duplicate Document |
 | [**finalizeDocument()**](DocumentsApi.md#finalizeDocument) | **POST** /api/v1/documents/{document_id}/finalize | Finalize Document |
 | [**getDocument()**](DocumentsApi.md#getDocument) | **GET** /api/v1/documents/{document_id} | Get Document |
+| [**issueDocument()**](DocumentsApi.md#issueDocument) | **POST** /api/v1/documents/{document_id}/issue | Issue Document |
 | [**listDocumentDeliveries()**](DocumentsApi.md#listDocumentDeliveries) | **GET** /api/v1/documents/{document_id}/deliveries | List Document Deliveries |
 | [**listDocuments()**](DocumentsApi.md#listDocuments) | **GET** /api/v1/documents | List Documents |
 | [**markPaid()**](DocumentsApi.md#markPaid) | **POST** /api/v1/documents/{document_id}/mark-paid | Mark Paid |
@@ -511,6 +512,70 @@ try {
 [[Back to Model list]](../../README.md#models)
 [[Back to README]](../../README.md)
 
+## `issueDocument()`
+
+```php
+issueDocument($document_id, $document_issue_request, $idempotency_key): \InvoicePDFs\Model\DocumentIssueResponse
+```
+
+Issue Document
+
+Finalize, render and email a document in one call, and mark it sent.  The one-step way to issue an invoice; the separate steps are `finalize_document`, `create_document_render`, `send_document` and `mark_sent`. Takes a `draft` or `finalized` document. `email` is required: pass the recipients (`to`, optional `cc`, `bcc`, `subject`, `message`) to email it, or `null` to finalize and render only. Recipients are not looked up from the customer. Emailing reaches a real person and cannot be recalled.  All of it happens or none of it does: if the render fails (a Factur-X that breaks the e-invoicing rules, say) the document stays as it was. A fresh PDF is rendered every time and counts one render against the monthly quota, and the email attaches exactly that PDF. Document types with no sent state (credit note, quote, receipt, purchase order, delivery note) are emailed but not marked sent; `steps` says what was done and what was skipped.  Refused with 409 for a document already sent (use `send_document` to email it again), already emailed, paid, void or archived, one whose number is a copy's placeholder (`-COPY`), or one another request is issuing right now. Send an `Idempotency-Key` to retry safely: the same key replays the first answer rather than emailing twice.  Returns `data`: the `document` as it now stands, the `render` with its signed `download_url`, the queued `delivery` (or null), `emailed`, the `payee` the PDF tells the customer to pay, and `steps`. Read `payee` and the recipients back to whoever asked for this before relying on it.
+
+### Example
+
+```php
+<?php
+require_once(__DIR__ . '/vendor/autoload.php');
+
+
+// Configure Bearer authorization: HTTPBearer
+$config = InvoicePDFs\Configuration::getDefaultConfiguration()->setAccessToken('YOUR_ACCESS_TOKEN');
+
+
+$apiInstance = new InvoicePDFs\Api\DocumentsApi(
+    // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
+    // This is optional, `GuzzleHttp\Client` will be used as default.
+    new GuzzleHttp\Client(),
+    $config
+);
+$document_id = 'document_id_example'; // string | The document's `id`, as returned when it was created or listed.
+$document_issue_request = new \InvoicePDFs\Model\DocumentIssueRequest(); // \InvoicePDFs\Model\DocumentIssueRequest
+$idempotency_key = 'idempotency_key_example'; // string | Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection.
+
+try {
+    $result = $apiInstance->issueDocument($document_id, $document_issue_request, $idempotency_key);
+    print_r($result);
+} catch (Exception $e) {
+    echo 'Exception when calling DocumentsApi->issueDocument: ', $e->getMessage(), PHP_EOL;
+}
+```
+
+### Parameters
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **document_id** | **string**| The document&#39;s &#x60;id&#x60;, as returned when it was created or listed. | |
+| **document_issue_request** | [**\InvoicePDFs\Model\DocumentIssueRequest**](../Model/DocumentIssueRequest.md)|  | |
+| **idempotency_key** | **string**| Any unique string you choose, such as a UUID. Retrying with the same key and the same body within 24 hours returns the first response instead of doing the work again; the same key with a different body is refused with 409. Omit it to send without that protection. | [optional] |
+
+### Return type
+
+[**\InvoicePDFs\Model\DocumentIssueResponse**](../Model/DocumentIssueResponse.md)
+
+### Authorization
+
+[HTTPBearer](../../README.md#HTTPBearer)
+
+### HTTP request headers
+
+- **Content-Type**: `application/json`
+- **Accept**: `application/json`
+
+[[Back to top]](#) [[Back to API list]](../../README.md#endpoints)
+[[Back to Model list]](../../README.md#models)
+[[Back to README]](../../README.md)
+
 ## `listDocumentDeliveries()`
 
 ```php
@@ -951,7 +1016,7 @@ sendDocument($document_id, $delivery_send_request): \InvoicePDFs\Model\DeliveryR
 
 Send Document
 
-Email a finalized document to its recipients, with its PDF attached.  Use it once a document is finalized and rendered: the sequence is create, finalize (`finalize_document`), render (`create_document_render`), send. A `draft` is refused with 409. With `attach_pdf` true (the default) the most recent render is attached, and with no render yet the call is refused with 409 `No render exists for this document`; send `attach_pdf: false` to email without one. Recipients are the `to` addresses you pass, not looked up from the customer. This emails a real person and cannot be recalled.  Returns 202 with `data`, the delivery in `queued`: the mail goes out in the background and is retried on a transient failure. Check the outcome later with `get_delivery`.
+Email a finalized document to its recipients, with its PDF attached.  Use it once a document is finalized and rendered: the sequence is create, finalize (`finalize_document`), render (`create_document_render`), send. To do all of that in one call, use `issue_document`. A `draft`, `void` or `archived` document is refused with 409. With `attach_pdf` true (the default) the most recent render at the time of this call is attached, and with no render yet the call is refused with 409 `No render exists for this document`; send `attach_pdf: false` to email without one. Recipients are the `to` addresses you pass, not looked up from the customer. This emails a real person and cannot be recalled.  Returns 202 with `data`, the delivery in `queued`: the mail goes out in the background and is retried on a transient failure. Check the outcome later with `get_delivery`.
 
 ### Example
 

@@ -114,6 +114,7 @@ docs/Model/CustomerPatch.md
 docs/Model/CustomerResponse.md
 docs/Model/CustomersListResponse.md
 docs/Model/DeliveriesListResponse.md
+docs/Model/DeliveryEmail.md
 docs/Model/DeliveryOut.md
 docs/Model/DeliveryResponse.md
 docs/Model/DeliverySendRequest.md
@@ -127,6 +128,11 @@ docs/Model/DocumentCreateRequest.md
 docs/Model/DocumentCustomFieldInput.md
 docs/Model/DocumentDiscountInput.md
 docs/Model/DocumentInvoiceDataInput.md
+docs/Model/DocumentIssueOut.md
+docs/Model/DocumentIssuePayee.md
+docs/Model/DocumentIssueRequest.md
+docs/Model/DocumentIssueResponse.md
+docs/Model/DocumentIssueStep.md
 docs/Model/DocumentLineItemInput.md
 docs/Model/DocumentLineItemTaxInput.md
 docs/Model/DocumentOut.md
@@ -382,6 +388,7 @@ lib/Model/CustomerPatch.php
 lib/Model/CustomerResponse.php
 lib/Model/CustomersListResponse.php
 lib/Model/DeliveriesListResponse.php
+lib/Model/DeliveryEmail.php
 lib/Model/DeliveryOut.php
 lib/Model/DeliveryResponse.php
 lib/Model/DeliverySendRequest.php
@@ -395,6 +402,11 @@ lib/Model/DocumentCreateRequest.php
 lib/Model/DocumentCustomFieldInput.php
 lib/Model/DocumentDiscountInput.php
 lib/Model/DocumentInvoiceDataInput.php
+lib/Model/DocumentIssueOut.php
+lib/Model/DocumentIssuePayee.php
+lib/Model/DocumentIssueRequest.php
+lib/Model/DocumentIssueResponse.php
+lib/Model/DocumentIssueStep.php
 lib/Model/DocumentLineItemInput.php
 lib/Model/DocumentLineItemTaxInput.php
 lib/Model/DocumentOut.php
@@ -649,6 +661,7 @@ test/Model/CustomerPatchTest.php
 test/Model/CustomerResponseTest.php
 test/Model/CustomersListResponseTest.php
 test/Model/DeliveriesListResponseTest.php
+test/Model/DeliveryEmailTest.php
 test/Model/DeliveryOutTest.php
 test/Model/DeliveryResponseTest.php
 test/Model/DeliverySendRequestTest.php
@@ -662,6 +675,11 @@ test/Model/DocumentCreateRequestTest.php
 test/Model/DocumentCustomFieldInputTest.php
 test/Model/DocumentDiscountInputTest.php
 test/Model/DocumentInvoiceDataInputTest.php
+test/Model/DocumentIssueOutTest.php
+test/Model/DocumentIssuePayeeTest.php
+test/Model/DocumentIssueRequestTest.php
+test/Model/DocumentIssueResponseTest.php
+test/Model/DocumentIssueStepTest.php
 test/Model/DocumentLineItemInputTest.php
 test/Model/DocumentLineItemTaxInputTest.php
 test/Model/DocumentOutTest.php

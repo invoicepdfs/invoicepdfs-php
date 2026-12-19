@@ -168,6 +168,18 @@ class DocumentsApiTest extends TestCase
     }
 
     /**
+     * Test case for issueDocument
+     *
+     * Issue Document.
+     *
+     */
+    public function testIssueDocument()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test case for listDocumentDeliveries
      *
      * List Document Deliveries.
