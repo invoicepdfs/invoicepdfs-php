@@ -67,7 +67,8 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'attach_pdf' => 'bool',
         'status' => '\InvoicePDFs\Model\DeliveryStatus',
         'created_at' => 'string',
-        'sent_at' => 'string'
+        'sent_at' => 'string',
+        'error_message' => 'string'
     ];
 
     /**
@@ -88,7 +89,8 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'attach_pdf' => null,
         'status' => null,
         'created_at' => null,
-        'sent_at' => null
+        'sent_at' => null,
+        'error_message' => null
     ];
 
     /**
@@ -107,7 +109,8 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'attach_pdf' => false,
         'status' => false,
         'created_at' => false,
-        'sent_at' => true
+        'sent_at' => true,
+        'error_message' => true
     ];
 
     /**
@@ -206,7 +209,8 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'attach_pdf' => 'attach_pdf',
         'status' => 'status',
         'created_at' => 'created_at',
-        'sent_at' => 'sent_at'
+        'sent_at' => 'sent_at',
+        'error_message' => 'error_message'
     ];
 
     /**
@@ -225,7 +229,8 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'attach_pdf' => 'setAttachPdf',
         'status' => 'setStatus',
         'created_at' => 'setCreatedAt',
-        'sent_at' => 'setSentAt'
+        'sent_at' => 'setSentAt',
+        'error_message' => 'setErrorMessage'
     ];
 
     /**
@@ -244,7 +249,8 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'attach_pdf' => 'getAttachPdf',
         'status' => 'getStatus',
         'created_at' => 'getCreatedAt',
-        'sent_at' => 'getSentAt'
+        'sent_at' => 'getSentAt',
+        'error_message' => 'getErrorMessage'
     ];
 
     /**
@@ -315,6 +321,7 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
         $this->setIfExists('status', $data ?? [], null);
         $this->setIfExists('created_at', $data ?? [], null);
         $this->setIfExists('sent_at', $data ?? [], null);
+        $this->setIfExists('error_message', $data ?? [], null);
     }
 
     /**
@@ -693,6 +700,40 @@ class DeliveryOut implements ModelInterface, ArrayAccess, \JsonSerializable
             }
         }
         $this->container['sent_at'] = $sent_at;
+
+        return $this;
+    }
+
+    /**
+     * Gets error_message
+     *
+     * @return string|null
+     */
+    public function getErrorMessage()
+    {
+        return $this->container['error_message'];
+    }
+
+    /**
+     * Sets error_message
+     *
+     * @param string|null $error_message error_message
+     *
+     * @return self
+     */
+    public function setErrorMessage($error_message)
+    {
+        if (is_null($error_message)) {
+            array_push($this->openAPINullablesSetToNull, 'error_message');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('error_message', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['error_message'] = $error_message;
 
         return $this;
     }

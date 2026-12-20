@@ -245,6 +245,7 @@ class DocumentIssueStep implements ModelInterface, ArrayAccess, \JsonSerializabl
     public const STEP_EMAIL = 'email';
     public const STEP_MARK_SENT = 'mark_sent';
     public const OUTCOME_DONE = 'done';
+    public const OUTCOME_PENDING = 'pending';
     public const OUTCOME_SKIPPED = 'skipped';
 
     /**
@@ -271,6 +272,7 @@ class DocumentIssueStep implements ModelInterface, ArrayAccess, \JsonSerializabl
     {
         return [
             self::OUTCOME_DONE,
+            self::OUTCOME_PENDING,
             self::OUTCOME_SKIPPED,
         ];
     }

@@ -16,7 +16,6 @@ docs/Api/DocumentAttachmentsApi.md
 docs/Api/DocumentsApi.md
 docs/Api/FilesApi.md
 docs/Api/HealthApi.md
-docs/Api/ImportsApi.md
 docs/Api/JobsApi.md
 docs/Api/LogsApi.md
 docs/Api/NumberingSequencesApi.md
@@ -30,7 +29,6 @@ docs/Api/TemplateVersionsApi.md
 docs/Api/TemplatesApi.md
 docs/Api/UsageApi.md
 docs/Api/WebhooksApi.md
-docs/Api/WorkspacesApi.md
 docs/Model/ApiErrorResponse.md
 docs/Model/ApiErrorResponseError.md
 docs/Model/ApiKeyCreateRequest.md
@@ -155,10 +153,6 @@ docs/Model/ElectronicAddress.md
 docs/Model/FileOut.md
 docs/Model/FileResponse.md
 docs/Model/HealthResponse.md
-docs/Model/ImportCreateRequest.md
-docs/Model/ImportOut.md
-docs/Model/ImportResponse.md
-docs/Model/ImportStatus.md
 docs/Model/InvoiceAttachmentCreateRequest.md
 docs/Model/InvoiceAttachmentOut.md
 docs/Model/InvoiceAttachmentResponse.md
@@ -264,15 +258,6 @@ docs/Model/WebhookEndpointResponse.md
 docs/Model/WebhookEndpointsListResponse.md
 docs/Model/WebhookSecretOut.md
 docs/Model/WebhookSecretResponse.md
-docs/Model/WorkspaceCreateRequest.md
-docs/Model/WorkspaceMemberCreateRequest.md
-docs/Model/WorkspaceMemberOut.md
-docs/Model/WorkspaceMemberPatchRequest.md
-docs/Model/WorkspaceMembersListResponse.md
-docs/Model/WorkspaceOut.md
-docs/Model/WorkspacePatchRequest.md
-docs/Model/WorkspaceResponse.md
-docs/Model/WorkspacesListResponse.md
 git_push.sh
 lib/Api/ApiKeysApi.php
 lib/Api/AuditLogApi.php
@@ -288,7 +273,6 @@ lib/Api/DocumentAttachmentsApi.php
 lib/Api/DocumentsApi.php
 lib/Api/FilesApi.php
 lib/Api/HealthApi.php
-lib/Api/ImportsApi.php
 lib/Api/JobsApi.php
 lib/Api/LogsApi.php
 lib/Api/NumberingSequencesApi.php
@@ -302,7 +286,6 @@ lib/Api/TemplateVersionsApi.php
 lib/Api/TemplatesApi.php
 lib/Api/UsageApi.php
 lib/Api/WebhooksApi.php
-lib/Api/WorkspacesApi.php
 lib/ApiException.php
 lib/Configuration.php
 lib/HeaderSelector.php
@@ -430,10 +413,6 @@ lib/Model/ElectronicAddress.php
 lib/Model/FileOut.php
 lib/Model/FileResponse.php
 lib/Model/HealthResponse.php
-lib/Model/ImportCreateRequest.php
-lib/Model/ImportOut.php
-lib/Model/ImportResponse.php
-lib/Model/ImportStatus.php
 lib/Model/InvoiceAttachmentCreateRequest.php
 lib/Model/InvoiceAttachmentOut.php
 lib/Model/InvoiceAttachmentResponse.php
@@ -540,15 +519,6 @@ lib/Model/WebhookEndpointResponse.php
 lib/Model/WebhookEndpointsListResponse.php
 lib/Model/WebhookSecretOut.php
 lib/Model/WebhookSecretResponse.php
-lib/Model/WorkspaceCreateRequest.php
-lib/Model/WorkspaceMemberCreateRequest.php
-lib/Model/WorkspaceMemberOut.php
-lib/Model/WorkspaceMemberPatchRequest.php
-lib/Model/WorkspaceMembersListResponse.php
-lib/Model/WorkspaceOut.php
-lib/Model/WorkspacePatchRequest.php
-lib/Model/WorkspaceResponse.php
-lib/Model/WorkspacesListResponse.php
 lib/ObjectSerializer.php
 phpunit.xml.dist
 test/Api/ApiKeysApiTest.php
@@ -565,7 +535,6 @@ test/Api/DocumentAttachmentsApiTest.php
 test/Api/DocumentsApiTest.php
 test/Api/FilesApiTest.php
 test/Api/HealthApiTest.php
-test/Api/ImportsApiTest.php
 test/Api/JobsApiTest.php
 test/Api/LogsApiTest.php
 test/Api/NumberingSequencesApiTest.php
@@ -579,7 +548,6 @@ test/Api/TemplateVersionsApiTest.php
 test/Api/TemplatesApiTest.php
 test/Api/UsageApiTest.php
 test/Api/WebhooksApiTest.php
-test/Api/WorkspacesApiTest.php
 test/Model/ApiErrorResponseErrorTest.php
 test/Model/ApiErrorResponseTest.php
 test/Model/ApiKeyCreateRequestTest.php
@@ -704,10 +672,6 @@ test/Model/ElectronicAddressTest.php
 test/Model/FileOutTest.php
 test/Model/FileResponseTest.php
 test/Model/HealthResponseTest.php
-test/Model/ImportCreateRequestTest.php
-test/Model/ImportOutTest.php
-test/Model/ImportResponseTest.php
-test/Model/ImportStatusTest.php
 test/Model/InvoiceAttachmentCreateRequestTest.php
 test/Model/InvoiceAttachmentOutTest.php
 test/Model/InvoiceAttachmentResponseTest.php
@@ -813,12 +777,3 @@ test/Model/WebhookEndpointResponseTest.php
 test/Model/WebhookEndpointsListResponseTest.php
 test/Model/WebhookSecretOutTest.php
 test/Model/WebhookSecretResponseTest.php
-test/Model/WorkspaceCreateRequestTest.php
-test/Model/WorkspaceMemberCreateRequestTest.php
-test/Model/WorkspaceMemberOutTest.php
-test/Model/WorkspaceMemberPatchRequestTest.php
-test/Model/WorkspaceMembersListResponseTest.php
-test/Model/WorkspaceOutTest.php
-test/Model/WorkspacePatchRequestTest.php
-test/Model/WorkspaceResponseTest.php
-test/Model/WorkspacesListResponseTest.php
