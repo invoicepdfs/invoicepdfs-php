@@ -159,4 +159,31 @@ class InvoiceTotalsOutTest extends TestCase
         // TODO: implement
         self::markTestIncomplete('Not implemented');
     }
+
+    /**
+     * Test attribute "printed_discount_total"
+     */
+    public function testPropertyPrintedDiscountTotal()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "exclusive_tax_total"
+     */
+    public function testPropertyExclusiveTaxTotal()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "inclusive_tax_total"
+     */
+    public function testPropertyInclusiveTaxTotal()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
 }

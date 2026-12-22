@@ -65,7 +65,10 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'shipping_total' => '\InvoicePDFs\Model\MoneyOut',
         'total' => '\InvoicePDFs\Model\MoneyOut',
         'recomputed_total' => '\InvoicePDFs\Model\MoneyOut',
-        'totals_drift' => '\InvoicePDFs\Model\MoneyOut'
+        'totals_drift' => '\InvoicePDFs\Model\MoneyOut',
+        'printed_discount_total' => '\InvoicePDFs\Model\MoneyOut',
+        'exclusive_tax_total' => '\InvoicePDFs\Model\MoneyOut',
+        'inclusive_tax_total' => '\InvoicePDFs\Model\MoneyOut'
     ];
 
     /**
@@ -84,7 +87,10 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'shipping_total' => null,
         'total' => null,
         'recomputed_total' => null,
-        'totals_drift' => null
+        'totals_drift' => null,
+        'printed_discount_total' => null,
+        'exclusive_tax_total' => null,
+        'inclusive_tax_total' => null
     ];
 
     /**
@@ -101,7 +107,10 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'shipping_total' => false,
         'total' => false,
         'recomputed_total' => true,
-        'totals_drift' => true
+        'totals_drift' => true,
+        'printed_discount_total' => true,
+        'exclusive_tax_total' => true,
+        'inclusive_tax_total' => true
     ];
 
     /**
@@ -198,7 +207,10 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'shipping_total' => 'shipping_total',
         'total' => 'total',
         'recomputed_total' => 'recomputed_total',
-        'totals_drift' => 'totals_drift'
+        'totals_drift' => 'totals_drift',
+        'printed_discount_total' => 'printed_discount_total',
+        'exclusive_tax_total' => 'exclusive_tax_total',
+        'inclusive_tax_total' => 'inclusive_tax_total'
     ];
 
     /**
@@ -215,7 +227,10 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'shipping_total' => 'setShippingTotal',
         'total' => 'setTotal',
         'recomputed_total' => 'setRecomputedTotal',
-        'totals_drift' => 'setTotalsDrift'
+        'totals_drift' => 'setTotalsDrift',
+        'printed_discount_total' => 'setPrintedDiscountTotal',
+        'exclusive_tax_total' => 'setExclusiveTaxTotal',
+        'inclusive_tax_total' => 'setInclusiveTaxTotal'
     ];
 
     /**
@@ -232,7 +247,10 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'shipping_total' => 'getShippingTotal',
         'total' => 'getTotal',
         'recomputed_total' => 'getRecomputedTotal',
-        'totals_drift' => 'getTotalsDrift'
+        'totals_drift' => 'getTotalsDrift',
+        'printed_discount_total' => 'getPrintedDiscountTotal',
+        'exclusive_tax_total' => 'getExclusiveTaxTotal',
+        'inclusive_tax_total' => 'getInclusiveTaxTotal'
     ];
 
     /**
@@ -301,6 +319,9 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
         $this->setIfExists('total', $data ?? [], null);
         $this->setIfExists('recomputed_total', $data ?? [], null);
         $this->setIfExists('totals_drift', $data ?? [], null);
+        $this->setIfExists('printed_discount_total', $data ?? [], null);
+        $this->setIfExists('exclusive_tax_total', $data ?? [], null);
+        $this->setIfExists('inclusive_tax_total', $data ?? [], null);
     }
 
     /**
@@ -613,6 +634,108 @@ class InvoiceTotalsOut implements ModelInterface, ArrayAccess, \JsonSerializable
             }
         }
         $this->container['totals_drift'] = $totals_drift;
+
+        return $this;
+    }
+
+    /**
+     * Gets printed_discount_total
+     *
+     * @return \InvoicePDFs\Model\MoneyOut|null
+     */
+    public function getPrintedDiscountTotal()
+    {
+        return $this->container['printed_discount_total'];
+    }
+
+    /**
+     * Sets printed_discount_total
+     *
+     * @param \InvoicePDFs\Model\MoneyOut|null $printed_discount_total printed_discount_total
+     *
+     * @return self
+     */
+    public function setPrintedDiscountTotal($printed_discount_total)
+    {
+        if (is_null($printed_discount_total)) {
+            array_push($this->openAPINullablesSetToNull, 'printed_discount_total');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('printed_discount_total', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['printed_discount_total'] = $printed_discount_total;
+
+        return $this;
+    }
+
+    /**
+     * Gets exclusive_tax_total
+     *
+     * @return \InvoicePDFs\Model\MoneyOut|null
+     */
+    public function getExclusiveTaxTotal()
+    {
+        return $this->container['exclusive_tax_total'];
+    }
+
+    /**
+     * Sets exclusive_tax_total
+     *
+     * @param \InvoicePDFs\Model\MoneyOut|null $exclusive_tax_total exclusive_tax_total
+     *
+     * @return self
+     */
+    public function setExclusiveTaxTotal($exclusive_tax_total)
+    {
+        if (is_null($exclusive_tax_total)) {
+            array_push($this->openAPINullablesSetToNull, 'exclusive_tax_total');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('exclusive_tax_total', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['exclusive_tax_total'] = $exclusive_tax_total;
+
+        return $this;
+    }
+
+    /**
+     * Gets inclusive_tax_total
+     *
+     * @return \InvoicePDFs\Model\MoneyOut|null
+     */
+    public function getInclusiveTaxTotal()
+    {
+        return $this->container['inclusive_tax_total'];
+    }
+
+    /**
+     * Sets inclusive_tax_total
+     *
+     * @param \InvoicePDFs\Model\MoneyOut|null $inclusive_tax_total inclusive_tax_total
+     *
+     * @return self
+     */
+    public function setInclusiveTaxTotal($inclusive_tax_total)
+    {
+        if (is_null($inclusive_tax_total)) {
+            array_push($this->openAPINullablesSetToNull, 'inclusive_tax_total');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('inclusive_tax_total', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['inclusive_tax_total'] = $inclusive_tax_total;
 
         return $this;
     }

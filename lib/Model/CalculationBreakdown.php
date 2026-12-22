@@ -62,7 +62,11 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
         'document_discount_total' => '\InvoicePDFs\Model\Money',
         'tax_total' => '\InvoicePDFs\Model\Money',
         'shipping_total' => '\InvoicePDFs\Model\Money',
-        'total' => '\InvoicePDFs\Model\Money'
+        'total' => '\InvoicePDFs\Model\Money',
+        'gross_subtotal' => '\InvoicePDFs\Model\Money',
+        'printed_discount_total' => '\InvoicePDFs\Model\Money',
+        'exclusive_tax_total' => '\InvoicePDFs\Model\Money',
+        'inclusive_tax_total' => '\InvoicePDFs\Model\Money'
     ];
 
     /**
@@ -78,7 +82,11 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
         'document_discount_total' => null,
         'tax_total' => null,
         'shipping_total' => null,
-        'total' => null
+        'total' => null,
+        'gross_subtotal' => null,
+        'printed_discount_total' => null,
+        'exclusive_tax_total' => null,
+        'inclusive_tax_total' => null
     ];
 
     /**
@@ -92,7 +100,11 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
         'document_discount_total' => false,
         'tax_total' => false,
         'shipping_total' => false,
-        'total' => false
+        'total' => false,
+        'gross_subtotal' => true,
+        'printed_discount_total' => true,
+        'exclusive_tax_total' => true,
+        'inclusive_tax_total' => true
     ];
 
     /**
@@ -186,7 +198,11 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
         'document_discount_total' => 'document_discount_total',
         'tax_total' => 'tax_total',
         'shipping_total' => 'shipping_total',
-        'total' => 'total'
+        'total' => 'total',
+        'gross_subtotal' => 'gross_subtotal',
+        'printed_discount_total' => 'printed_discount_total',
+        'exclusive_tax_total' => 'exclusive_tax_total',
+        'inclusive_tax_total' => 'inclusive_tax_total'
     ];
 
     /**
@@ -200,7 +216,11 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
         'document_discount_total' => 'setDocumentDiscountTotal',
         'tax_total' => 'setTaxTotal',
         'shipping_total' => 'setShippingTotal',
-        'total' => 'setTotal'
+        'total' => 'setTotal',
+        'gross_subtotal' => 'setGrossSubtotal',
+        'printed_discount_total' => 'setPrintedDiscountTotal',
+        'exclusive_tax_total' => 'setExclusiveTaxTotal',
+        'inclusive_tax_total' => 'setInclusiveTaxTotal'
     ];
 
     /**
@@ -214,7 +234,11 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
         'document_discount_total' => 'getDocumentDiscountTotal',
         'tax_total' => 'getTaxTotal',
         'shipping_total' => 'getShippingTotal',
-        'total' => 'getTotal'
+        'total' => 'getTotal',
+        'gross_subtotal' => 'getGrossSubtotal',
+        'printed_discount_total' => 'getPrintedDiscountTotal',
+        'exclusive_tax_total' => 'getExclusiveTaxTotal',
+        'inclusive_tax_total' => 'getInclusiveTaxTotal'
     ];
 
     /**
@@ -280,6 +304,10 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
         $this->setIfExists('tax_total', $data ?? [], null);
         $this->setIfExists('shipping_total', $data ?? [], null);
         $this->setIfExists('total', $data ?? [], null);
+        $this->setIfExists('gross_subtotal', $data ?? [], null);
+        $this->setIfExists('printed_discount_total', $data ?? [], null);
+        $this->setIfExists('exclusive_tax_total', $data ?? [], null);
+        $this->setIfExists('inclusive_tax_total', $data ?? [], null);
     }
 
     /**
@@ -497,6 +525,142 @@ class CalculationBreakdown implements ModelInterface, ArrayAccess, \JsonSerializ
             throw new \InvalidArgumentException('non-nullable total cannot be null');
         }
         $this->container['total'] = $total;
+
+        return $this;
+    }
+
+    /**
+     * Gets gross_subtotal
+     *
+     * @return \InvoicePDFs\Model\Money|null
+     */
+    public function getGrossSubtotal()
+    {
+        return $this->container['gross_subtotal'];
+    }
+
+    /**
+     * Sets gross_subtotal
+     *
+     * @param \InvoicePDFs\Model\Money|null $gross_subtotal gross_subtotal
+     *
+     * @return self
+     */
+    public function setGrossSubtotal($gross_subtotal)
+    {
+        if (is_null($gross_subtotal)) {
+            array_push($this->openAPINullablesSetToNull, 'gross_subtotal');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('gross_subtotal', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['gross_subtotal'] = $gross_subtotal;
+
+        return $this;
+    }
+
+    /**
+     * Gets printed_discount_total
+     *
+     * @return \InvoicePDFs\Model\Money|null
+     */
+    public function getPrintedDiscountTotal()
+    {
+        return $this->container['printed_discount_total'];
+    }
+
+    /**
+     * Sets printed_discount_total
+     *
+     * @param \InvoicePDFs\Model\Money|null $printed_discount_total printed_discount_total
+     *
+     * @return self
+     */
+    public function setPrintedDiscountTotal($printed_discount_total)
+    {
+        if (is_null($printed_discount_total)) {
+            array_push($this->openAPINullablesSetToNull, 'printed_discount_total');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('printed_discount_total', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['printed_discount_total'] = $printed_discount_total;
+
+        return $this;
+    }
+
+    /**
+     * Gets exclusive_tax_total
+     *
+     * @return \InvoicePDFs\Model\Money|null
+     */
+    public function getExclusiveTaxTotal()
+    {
+        return $this->container['exclusive_tax_total'];
+    }
+
+    /**
+     * Sets exclusive_tax_total
+     *
+     * @param \InvoicePDFs\Model\Money|null $exclusive_tax_total exclusive_tax_total
+     *
+     * @return self
+     */
+    public function setExclusiveTaxTotal($exclusive_tax_total)
+    {
+        if (is_null($exclusive_tax_total)) {
+            array_push($this->openAPINullablesSetToNull, 'exclusive_tax_total');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('exclusive_tax_total', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['exclusive_tax_total'] = $exclusive_tax_total;
+
+        return $this;
+    }
+
+    /**
+     * Gets inclusive_tax_total
+     *
+     * @return \InvoicePDFs\Model\Money|null
+     */
+    public function getInclusiveTaxTotal()
+    {
+        return $this->container['inclusive_tax_total'];
+    }
+
+    /**
+     * Sets inclusive_tax_total
+     *
+     * @param \InvoicePDFs\Model\Money|null $inclusive_tax_total inclusive_tax_total
+     *
+     * @return self
+     */
+    public function setInclusiveTaxTotal($inclusive_tax_total)
+    {
+        if (is_null($inclusive_tax_total)) {
+            array_push($this->openAPINullablesSetToNull, 'inclusive_tax_total');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('inclusive_tax_total', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['inclusive_tax_total'] = $inclusive_tax_total;
 
         return $this;
     }
