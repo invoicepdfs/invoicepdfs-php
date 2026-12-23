@@ -64,7 +64,7 @@ class BusinessProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         'phone' => 'string',
         'website' => 'string',
         'tax_id' => 'string',
-        'address' => '\InvoicePDFs\Model\PostalAddress',
+        'address' => '\InvoicePDFs\Model\StoredPostalAddress',
         'bank_account' => '\InvoicePDFs\Model\InvoiceBankAccountInput',
         'electronic_address' => '\InvoicePDFs\Model\ElectronicAddress',
         'default_currency' => 'string',
@@ -647,7 +647,7 @@ class BusinessProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Gets address
      *
-     * @return \InvoicePDFs\Model\PostalAddress|null
+     * @return \InvoicePDFs\Model\StoredPostalAddress|null
      */
     public function getAddress()
     {
@@ -657,7 +657,7 @@ class BusinessProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets address
      *
-     * @param \InvoicePDFs\Model\PostalAddress|null $address address
+     * @param \InvoicePDFs\Model\StoredPostalAddress|null $address address
      *
      * @return self
      */

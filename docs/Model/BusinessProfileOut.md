@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 **phone** | **string** |  | [optional]
 **website** | **string** |  | [optional]
 **tax_id** | **string** |  | [optional]
-**address** | [**\InvoicePDFs\Model\PostalAddress**](PostalAddress.md) |  | [optional]
+**address** | [**\InvoicePDFs\Model\StoredPostalAddress**](StoredPostalAddress.md) |  | [optional]
 **bank_account** | [**\InvoicePDFs\Model\InvoiceBankAccountInput**](InvoiceBankAccountInput.md) |  | [optional]
 **electronic_address** | [**\InvoicePDFs\Model\ElectronicAddress**](ElectronicAddress.md) |  | [optional]
 **default_currency** | **string** |  | [optional]

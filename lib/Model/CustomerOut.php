@@ -62,8 +62,8 @@ class CustomerOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'email' => 'string',
         'phone' => 'string',
         'tax_id' => 'string',
-        'billing_address' => '\InvoicePDFs\Model\PostalAddress',
-        'shipping_address' => '\InvoicePDFs\Model\PostalAddress',
+        'billing_address' => '\InvoicePDFs\Model\StoredPostalAddress',
+        'shipping_address' => '\InvoicePDFs\Model\StoredPostalAddress',
         'electronic_address' => '\InvoicePDFs\Model\ElectronicAddress',
         'metadata' => 'array<string,mixed>',
         'id' => 'string',
@@ -544,7 +544,7 @@ class CustomerOut implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Gets billing_address
      *
-     * @return \InvoicePDFs\Model\PostalAddress|null
+     * @return \InvoicePDFs\Model\StoredPostalAddress|null
      */
     public function getBillingAddress()
     {
@@ -554,7 +554,7 @@ class CustomerOut implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets billing_address
      *
-     * @param \InvoicePDFs\Model\PostalAddress|null $billing_address billing_address
+     * @param \InvoicePDFs\Model\StoredPostalAddress|null $billing_address billing_address
      *
      * @return self
      */
@@ -578,7 +578,7 @@ class CustomerOut implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Gets shipping_address
      *
-     * @return \InvoicePDFs\Model\PostalAddress|null
+     * @return \InvoicePDFs\Model\StoredPostalAddress|null
      */
     public function getShippingAddress()
     {
@@ -588,7 +588,7 @@ class CustomerOut implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets shipping_address
      *
-     * @param \InvoicePDFs\Model\PostalAddress|null $shipping_address shipping_address
+     * @param \InvoicePDFs\Model\StoredPostalAddress|null $shipping_address shipping_address
      *
      * @return self
      */
