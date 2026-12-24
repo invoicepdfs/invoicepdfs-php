@@ -59,6 +59,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $openAPITypes = [
         'id' => 'string',
         'name' => 'string',
+        'email' => 'string',
+        'email_verified' => 'bool',
+        'created_at' => 'string',
         'plan_id' => 'string',
         'plan_name' => 'string'
     ];
@@ -73,6 +76,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $openAPIFormats = [
         'id' => null,
         'name' => null,
+        'email' => null,
+        'email_verified' => null,
+        'created_at' => null,
         'plan_id' => null,
         'plan_name' => null
     ];
@@ -85,6 +91,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static array $openAPINullables = [
         'id' => false,
         'name' => false,
+        'email' => true,
+        'email_verified' => false,
+        'created_at' => false,
         'plan_id' => false,
         'plan_name' => false
     ];
@@ -177,6 +186,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $attributeMap = [
         'id' => 'id',
         'name' => 'name',
+        'email' => 'email',
+        'email_verified' => 'email_verified',
+        'created_at' => 'created_at',
         'plan_id' => 'plan_id',
         'plan_name' => 'plan_name'
     ];
@@ -189,6 +201,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $setters = [
         'id' => 'setId',
         'name' => 'setName',
+        'email' => 'setEmail',
+        'email_verified' => 'setEmailVerified',
+        'created_at' => 'setCreatedAt',
         'plan_id' => 'setPlanId',
         'plan_name' => 'setPlanName'
     ];
@@ -201,6 +216,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $getters = [
         'id' => 'getId',
         'name' => 'getName',
+        'email' => 'getEmail',
+        'email_verified' => 'getEmailVerified',
+        'created_at' => 'getCreatedAt',
         'plan_id' => 'getPlanId',
         'plan_name' => 'getPlanName'
     ];
@@ -264,6 +282,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         $this->setIfExists('id', $data ?? [], null);
         $this->setIfExists('name', $data ?? [], null);
+        $this->setIfExists('email', $data ?? [], null);
+        $this->setIfExists('email_verified', $data ?? [], false);
+        $this->setIfExists('created_at', $data ?? [], null);
         $this->setIfExists('plan_id', $data ?? [], null);
         $this->setIfExists('plan_name', $data ?? [], null);
     }
@@ -300,6 +321,9 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
         }
         if ($this->container['name'] === null) {
             $invalidProperties[] = "'name' can't be null";
+        }
+        if ($this->container['created_at'] === null) {
+            $invalidProperties[] = "'created_at' can't be null";
         }
         if ($this->container['plan_id'] === null) {
             $invalidProperties[] = "'plan_id' can't be null";
@@ -372,6 +396,94 @@ class AuthMeAccount implements ModelInterface, ArrayAccess, \JsonSerializable
             throw new \InvalidArgumentException('non-nullable name cannot be null');
         }
         $this->container['name'] = $name;
+
+        return $this;
+    }
+
+    /**
+     * Gets email
+     *
+     * @return string|null
+     */
+    public function getEmail()
+    {
+        return $this->container['email'];
+    }
+
+    /**
+     * Sets email
+     *
+     * @param string|null $email email
+     *
+     * @return self
+     */
+    public function setEmail($email)
+    {
+        if (is_null($email)) {
+            array_push($this->openAPINullablesSetToNull, 'email');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('email', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['email'] = $email;
+
+        return $this;
+    }
+
+    /**
+     * Gets email_verified
+     *
+     * @return bool|null
+     */
+    public function getEmailVerified()
+    {
+        return $this->container['email_verified'];
+    }
+
+    /**
+     * Sets email_verified
+     *
+     * @param bool|null $email_verified Whether a Google or password sign-in has shown this account's email verified.
+     *
+     * @return self
+     */
+    public function setEmailVerified($email_verified)
+    {
+        if (is_null($email_verified)) {
+            throw new \InvalidArgumentException('non-nullable email_verified cannot be null');
+        }
+        $this->container['email_verified'] = $email_verified;
+
+        return $this;
+    }
+
+    /**
+     * Gets created_at
+     *
+     * @return string
+     */
+    public function getCreatedAt()
+    {
+        return $this->container['created_at'];
+    }
+
+    /**
+     * Sets created_at
+     *
+     * @param string $created_at created_at
+     *
+     * @return self
+     */
+    public function setCreatedAt($created_at)
+    {
+        if (is_null($created_at)) {
+            throw new \InvalidArgumentException('non-nullable created_at cannot be null');
+        }
+        $this->container['created_at'] = $created_at;
 
         return $this;
     }
