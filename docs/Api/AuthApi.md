@@ -304,7 +304,7 @@ requestPasswordReset($auth_forgot_password_request): \InvoicePDFs\Model\AuthMess
 
 Request Password Reset
 
-Send a password reset email via Firebase.
+Email a password reset link to the address, if it has an account.  The answer is the same `200` whether or not an account exists, so this cannot be used to find out which addresses are registered. Each client may ask 5 times per 10 minutes (`429` after that), and an address is sent at most one link a minute and 3 an hour; a request over that cap still gets the same `200` and sends nothing.
 
 ### Example
 
