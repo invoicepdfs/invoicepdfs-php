@@ -64,6 +64,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
         'header_text' => 'string',
         'footer_text' => 'string',
         'hide_invoicepdfs_branding' => 'bool',
+        'show_header_total' => 'bool',
         'is_default' => 'bool'
     ];
 
@@ -82,6 +83,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
         'header_text' => null,
         'footer_text' => null,
         'hide_invoicepdfs_branding' => null,
+        'show_header_total' => null,
         'is_default' => null
     ];
 
@@ -98,6 +100,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
         'header_text' => true,
         'footer_text' => false,
         'hide_invoicepdfs_branding' => false,
+        'show_header_total' => false,
         'is_default' => false
     ];
 
@@ -194,6 +197,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
         'header_text' => 'header_text',
         'footer_text' => 'footer_text',
         'hide_invoicepdfs_branding' => 'hide_invoicepdfs_branding',
+        'show_header_total' => 'show_header_total',
         'is_default' => 'is_default'
     ];
 
@@ -210,6 +214,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
         'header_text' => 'setHeaderText',
         'footer_text' => 'setFooterText',
         'hide_invoicepdfs_branding' => 'setHideInvoicepdfsBranding',
+        'show_header_total' => 'setShowHeaderTotal',
         'is_default' => 'setIsDefault'
     ];
 
@@ -226,6 +231,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
         'header_text' => 'getHeaderText',
         'footer_text' => 'getFooterText',
         'hide_invoicepdfs_branding' => 'getHideInvoicepdfsBranding',
+        'show_header_total' => 'getShowHeaderTotal',
         'is_default' => 'getIsDefault'
     ];
 
@@ -293,6 +299,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
         $this->setIfExists('header_text', $data ?? [], null);
         $this->setIfExists('footer_text', $data ?? [], null);
         $this->setIfExists('hide_invoicepdfs_branding', $data ?? [], null);
+        $this->setIfExists('show_header_total', $data ?? [], null);
         $this->setIfExists('is_default', $data ?? [], null);
     }
 
@@ -537,6 +544,33 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
             throw new \InvalidArgumentException('non-nullable hide_invoicepdfs_branding cannot be null');
         }
         $this->container['hide_invoicepdfs_branding'] = $hide_invoicepdfs_branding;
+
+        return $this;
+    }
+
+    /**
+     * Gets show_header_total
+     *
+     * @return bool|null
+     */
+    public function getShowHeaderTotal()
+    {
+        return $this->container['show_header_total'];
+    }
+
+    /**
+     * Sets show_header_total
+     *
+     * @param bool|null $show_header_total Print the total in the header of the first page, beside the document number and dates. false leaves it out; the totals table after the line items always shows the total. Default true. Has no effect on a template without a header total, such as `tpl_refined`, or on a delivery note, which prints no amounts.
+     *
+     * @return self
+     */
+    public function setShowHeaderTotal($show_header_total)
+    {
+        if (is_null($show_header_total)) {
+            throw new \InvalidArgumentException('non-nullable show_header_total cannot be null');
+        }
+        $this->container['show_header_total'] = $show_header_total;
 
         return $this;
     }

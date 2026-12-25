@@ -143,6 +143,15 @@ class BrandingProfileCreateRequestTest extends TestCase
     }
 
     /**
+     * Test attribute "show_header_total"
+     */
+    public function testPropertyShowHeaderTotal()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test attribute "is_default"
      */
     public function testPropertyIsDefault()

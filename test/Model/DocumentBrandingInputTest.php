@@ -132,4 +132,13 @@ class DocumentBrandingInputTest extends TestCase
         // TODO: implement
         self::markTestIncomplete('Not implemented');
     }
+
+    /**
+     * Test attribute "show_header_total"
+     */
+    public function testPropertyShowHeaderTotal()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
 }

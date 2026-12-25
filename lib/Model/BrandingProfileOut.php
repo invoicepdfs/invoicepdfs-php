@@ -67,6 +67,7 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         'header_text' => 'string',
         'footer_text' => 'string',
         'hide_invoicepdfs_branding' => 'bool',
+        'show_header_total' => 'bool',
         'created_at' => 'string',
         'updated_at' => 'string'
     ];
@@ -89,6 +90,7 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         'header_text' => null,
         'footer_text' => null,
         'hide_invoicepdfs_branding' => null,
+        'show_header_total' => null,
         'created_at' => null,
         'updated_at' => null
     ];
@@ -109,6 +111,7 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         'header_text' => true,
         'footer_text' => false,
         'hide_invoicepdfs_branding' => false,
+        'show_header_total' => false,
         'created_at' => false,
         'updated_at' => false
     ];
@@ -209,6 +212,7 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         'header_text' => 'header_text',
         'footer_text' => 'footer_text',
         'hide_invoicepdfs_branding' => 'hide_invoicepdfs_branding',
+        'show_header_total' => 'show_header_total',
         'created_at' => 'created_at',
         'updated_at' => 'updated_at'
     ];
@@ -229,6 +233,7 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         'header_text' => 'setHeaderText',
         'footer_text' => 'setFooterText',
         'hide_invoicepdfs_branding' => 'setHideInvoicepdfsBranding',
+        'show_header_total' => 'setShowHeaderTotal',
         'created_at' => 'setCreatedAt',
         'updated_at' => 'setUpdatedAt'
     ];
@@ -249,6 +254,7 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         'header_text' => 'getHeaderText',
         'footer_text' => 'getFooterText',
         'hide_invoicepdfs_branding' => 'getHideInvoicepdfsBranding',
+        'show_header_total' => 'getShowHeaderTotal',
         'created_at' => 'getCreatedAt',
         'updated_at' => 'getUpdatedAt'
     ];
@@ -320,6 +326,7 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
         $this->setIfExists('header_text', $data ?? [], null);
         $this->setIfExists('footer_text', $data ?? [], null);
         $this->setIfExists('hide_invoicepdfs_branding', $data ?? [], null);
+        $this->setIfExists('show_header_total', $data ?? [], true);
         $this->setIfExists('created_at', $data ?? [], null);
         $this->setIfExists('updated_at', $data ?? [], null);
     }
@@ -680,6 +687,33 @@ class BrandingProfileOut implements ModelInterface, ArrayAccess, \JsonSerializab
             throw new \InvalidArgumentException('non-nullable hide_invoicepdfs_branding cannot be null');
         }
         $this->container['hide_invoicepdfs_branding'] = $hide_invoicepdfs_branding;
+
+        return $this;
+    }
+
+    /**
+     * Gets show_header_total
+     *
+     * @return bool|null
+     */
+    public function getShowHeaderTotal()
+    {
+        return $this->container['show_header_total'];
+    }
+
+    /**
+     * Sets show_header_total
+     *
+     * @param bool|null $show_header_total show_header_total
+     *
+     * @return self
+     */
+    public function setShowHeaderTotal($show_header_total)
+    {
+        if (is_null($show_header_total)) {
+            throw new \InvalidArgumentException('non-nullable show_header_total cannot be null');
+        }
+        $this->container['show_header_total'] = $show_header_total;
 
         return $this;
     }

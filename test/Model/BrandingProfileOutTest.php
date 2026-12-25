@@ -170,6 +170,15 @@ class BrandingProfileOutTest extends TestCase
     }
 
     /**
+     * Test attribute "show_header_total"
+     */
+    public function testPropertyShowHeaderTotal()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test attribute "created_at"
      */
     public function testPropertyCreatedAt()
