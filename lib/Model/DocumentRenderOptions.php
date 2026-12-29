@@ -284,7 +284,7 @@ class DocumentRenderOptions implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function __construct(array $data = null)
     {
-        $this->setIfExists('template_id', $data ?? [], 'tpl_modern');
+        $this->setIfExists('template_id', $data ?? [], 'tpl_graphite');
         $this->setIfExists('template_version', $data ?? [], null);
         $this->setIfExists('page_size', $data ?? [], 'LETTER');
         $this->setIfExists('expires_in', $data ?? [], 3600);
@@ -367,7 +367,7 @@ class DocumentRenderOptions implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets template_id
      *
-     * @param string|null $template_id Which design to print with: a built-in template such as `tpl_modern` or `tpl_classic`, or the `id` of a custom template.
+     * @param string|null $template_id Which design to print with: a built-in template such as `tpl_graphite` or `tpl_orbit`, or the `id` of a custom template. One that does not exist prints with `tpl_graphite`, and `template_id` in the answer says so.
      *
      * @return self
      */

@@ -144,6 +144,18 @@ class TemplatesApiTest extends TestCase
     }
 
     /**
+     * Test case for getTemplatePreview
+     *
+     * Get Template Preview.
+     *
+     */
+    public function testGetTemplatePreview()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test case for listCustomTemplates
      *
      * List Custom Templates.

@@ -59,6 +59,12 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $openAPITypes = [
         'template_id' => 'string',
         'name' => 'string',
+        'description' => 'string',
+        'category' => 'string',
+        'colors' => 'string[]',
+        'tags' => 'string[]',
+        'preview_url' => 'string',
+        'thumbnail_url' => 'string',
         'document_type' => 'string'
     ];
 
@@ -72,6 +78,12 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $openAPIFormats = [
         'template_id' => null,
         'name' => null,
+        'description' => null,
+        'category' => null,
+        'colors' => null,
+        'tags' => null,
+        'preview_url' => null,
+        'thumbnail_url' => null,
         'document_type' => null
     ];
 
@@ -83,6 +95,12 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static array $openAPINullables = [
         'template_id' => false,
         'name' => false,
+        'description' => false,
+        'category' => false,
+        'colors' => false,
+        'tags' => false,
+        'preview_url' => false,
+        'thumbnail_url' => false,
         'document_type' => false
     ];
 
@@ -174,6 +192,12 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $attributeMap = [
         'template_id' => 'template_id',
         'name' => 'name',
+        'description' => 'description',
+        'category' => 'category',
+        'colors' => 'colors',
+        'tags' => 'tags',
+        'preview_url' => 'preview_url',
+        'thumbnail_url' => 'thumbnail_url',
         'document_type' => 'document_type'
     ];
 
@@ -185,6 +209,12 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $setters = [
         'template_id' => 'setTemplateId',
         'name' => 'setName',
+        'description' => 'setDescription',
+        'category' => 'setCategory',
+        'colors' => 'setColors',
+        'tags' => 'setTags',
+        'preview_url' => 'setPreviewUrl',
+        'thumbnail_url' => 'setThumbnailUrl',
         'document_type' => 'setDocumentType'
     ];
 
@@ -196,6 +226,12 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $getters = [
         'template_id' => 'getTemplateId',
         'name' => 'getName',
+        'description' => 'getDescription',
+        'category' => 'getCategory',
+        'colors' => 'getColors',
+        'tags' => 'getTags',
+        'preview_url' => 'getPreviewUrl',
+        'thumbnail_url' => 'getThumbnailUrl',
         'document_type' => 'getDocumentType'
     ];
 
@@ -240,7 +276,55 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
         return self::$openAPIModelName;
     }
 
+    public const CATEGORY_BASIC = 'basic';
+    public const CATEGORY_COLORFUL = 'colorful';
+    public const COLORS_BLACK = 'black';
+    public const COLORS_GREY = 'grey';
+    public const COLORS_BROWN = 'brown';
+    public const COLORS_BLUE = 'blue';
+    public const COLORS_TEAL = 'teal';
+    public const COLORS_GREEN = 'green';
+    public const COLORS_RED = 'red';
+    public const COLORS_ORANGE = 'orange';
+    public const COLORS_PURPLE = 'purple';
+    public const COLORS_YELLOW = 'yellow';
+    public const COLORS_PINK = 'pink';
     public const DOCUMENT_TYPE_INVOICE = 'invoice';
+
+    /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public function getCategoryAllowableValues()
+    {
+        return [
+            self::CATEGORY_BASIC,
+            self::CATEGORY_COLORFUL,
+        ];
+    }
+
+    /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public function getColorsAllowableValues()
+    {
+        return [
+            self::COLORS_BLACK,
+            self::COLORS_GREY,
+            self::COLORS_BROWN,
+            self::COLORS_BLUE,
+            self::COLORS_TEAL,
+            self::COLORS_GREEN,
+            self::COLORS_RED,
+            self::COLORS_ORANGE,
+            self::COLORS_PURPLE,
+            self::COLORS_YELLOW,
+            self::COLORS_PINK,
+        ];
+    }
 
     /**
      * Gets allowable values of the enum
@@ -271,6 +355,12 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         $this->setIfExists('template_id', $data ?? [], null);
         $this->setIfExists('name', $data ?? [], null);
+        $this->setIfExists('description', $data ?? [], null);
+        $this->setIfExists('category', $data ?? [], null);
+        $this->setIfExists('colors', $data ?? [], null);
+        $this->setIfExists('tags', $data ?? [], null);
+        $this->setIfExists('preview_url', $data ?? [], null);
+        $this->setIfExists('thumbnail_url', $data ?? [], null);
         $this->setIfExists('document_type', $data ?? [], 'invoice');
     }
 
@@ -306,6 +396,33 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
         }
         if ($this->container['name'] === null) {
             $invalidProperties[] = "'name' can't be null";
+        }
+        if ($this->container['description'] === null) {
+            $invalidProperties[] = "'description' can't be null";
+        }
+        if ($this->container['category'] === null) {
+            $invalidProperties[] = "'category' can't be null";
+        }
+        $allowedValues = $this->getCategoryAllowableValues();
+        if (!is_null($this->container['category']) && !in_array($this->container['category'], $allowedValues, true)) {
+            $invalidProperties[] = sprintf(
+                "invalid value '%s' for 'category', must be one of '%s'",
+                $this->container['category'],
+                implode("', '", $allowedValues)
+            );
+        }
+
+        if ($this->container['colors'] === null) {
+            $invalidProperties[] = "'colors' can't be null";
+        }
+        if ($this->container['tags'] === null) {
+            $invalidProperties[] = "'tags' can't be null";
+        }
+        if ($this->container['preview_url'] === null) {
+            $invalidProperties[] = "'preview_url' can't be null";
+        }
+        if ($this->container['thumbnail_url'] === null) {
+            $invalidProperties[] = "'thumbnail_url' can't be null";
         }
         $allowedValues = $this->getDocumentTypeAllowableValues();
         if (!is_null($this->container['document_type']) && !in_array($this->container['document_type'], $allowedValues, true)) {
@@ -381,6 +498,187 @@ class TemplateSummary implements ModelInterface, ArrayAccess, \JsonSerializable
             throw new \InvalidArgumentException('non-nullable name cannot be null');
         }
         $this->container['name'] = $name;
+
+        return $this;
+    }
+
+    /**
+     * Gets description
+     *
+     * @return string
+     */
+    public function getDescription()
+    {
+        return $this->container['description'];
+    }
+
+    /**
+     * Sets description
+     *
+     * @param string $description What the design looks like, in one line.
+     *
+     * @return self
+     */
+    public function setDescription($description)
+    {
+        if (is_null($description)) {
+            throw new \InvalidArgumentException('non-nullable description cannot be null');
+        }
+        $this->container['description'] = $description;
+
+        return $this;
+    }
+
+    /**
+     * Gets category
+     *
+     * @return string
+     */
+    public function getCategory()
+    {
+        return $this->container['category'];
+    }
+
+    /**
+     * Sets category
+     *
+     * @param string $category `basic` is plain on white paper; `colorful` has tinted paper or filled areas.
+     *
+     * @return self
+     */
+    public function setCategory($category)
+    {
+        if (is_null($category)) {
+            throw new \InvalidArgumentException('non-nullable category cannot be null');
+        }
+        $allowedValues = $this->getCategoryAllowableValues();
+        if (!in_array($category, $allowedValues, true)) {
+            throw new \InvalidArgumentException(
+                sprintf(
+                    "Invalid value '%s' for 'category', must be one of '%s'",
+                    $category,
+                    implode("', '", $allowedValues)
+                )
+            );
+        }
+        $this->container['category'] = $category;
+
+        return $this;
+    }
+
+    /**
+     * Gets colors
+     *
+     * @return string[]
+     */
+    public function getColors()
+    {
+        return $this->container['colors'];
+    }
+
+    /**
+     * Sets colors
+     *
+     * @param string[] $colors The colours it shows, the main one first.
+     *
+     * @return self
+     */
+    public function setColors($colors)
+    {
+        if (is_null($colors)) {
+            throw new \InvalidArgumentException('non-nullable colors cannot be null');
+        }
+        $allowedValues = $this->getColorsAllowableValues();
+        if (array_diff($colors, $allowedValues)) {
+            throw new \InvalidArgumentException(
+                sprintf(
+                    "Invalid value for 'colors', must be one of '%s'",
+                    implode("', '", $allowedValues)
+                )
+            );
+        }
+        $this->container['colors'] = $colors;
+
+        return $this;
+    }
+
+    /**
+     * Gets tags
+     *
+     * @return string[]
+     */
+    public function getTags()
+    {
+        return $this->container['tags'];
+    }
+
+    /**
+     * Sets tags
+     *
+     * @param string[] $tags Its typeface and layout, such as `serif`, `striped rows` or `side column`.
+     *
+     * @return self
+     */
+    public function setTags($tags)
+    {
+        if (is_null($tags)) {
+            throw new \InvalidArgumentException('non-nullable tags cannot be null');
+        }
+        $this->container['tags'] = $tags;
+
+        return $this;
+    }
+
+    /**
+     * Gets preview_url
+     *
+     * @return string
+     */
+    public function getPreviewUrl()
+    {
+        return $this->container['preview_url'];
+    }
+
+    /**
+     * Sets preview_url
+     *
+     * @param string $preview_url A picture of a sample invoice in this design (WebP, 1000 pixels wide). Public.
+     *
+     * @return self
+     */
+    public function setPreviewUrl($preview_url)
+    {
+        if (is_null($preview_url)) {
+            throw new \InvalidArgumentException('non-nullable preview_url cannot be null');
+        }
+        $this->container['preview_url'] = $preview_url;
+
+        return $this;
+    }
+
+    /**
+     * Gets thumbnail_url
+     *
+     * @return string
+     */
+    public function getThumbnailUrl()
+    {
+        return $this->container['thumbnail_url'];
+    }
+
+    /**
+     * Sets thumbnail_url
+     *
+     * @param string $thumbnail_url The same picture, 400 pixels wide. Public.
+     *
+     * @return self
+     */
+    public function setThumbnailUrl($thumbnail_url)
+    {
+        if (is_null($thumbnail_url)) {
+            throw new \InvalidArgumentException('non-nullable thumbnail_url cannot be null');
+        }
+        $this->container['thumbnail_url'] = $thumbnail_url;
 
         return $this;
     }

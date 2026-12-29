@@ -98,6 +98,60 @@ class TemplateDetailTest extends TestCase
     }
 
     /**
+     * Test attribute "description"
+     */
+    public function testPropertyDescription()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "category"
+     */
+    public function testPropertyCategory()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "colors"
+     */
+    public function testPropertyColors()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "tags"
+     */
+    public function testPropertyTags()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "preview_url"
+     */
+    public function testPropertyPreviewUrl()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "thumbnail_url"
+     */
+    public function testPropertyThumbnailUrl()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test attribute "document_type"
      */
     public function testPropertyDocumentType()
@@ -110,6 +164,15 @@ class TemplateDetailTest extends TestCase
      * Test attribute "engine"
      */
     public function testPropertyEngine()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "config"
+     */
+    public function testPropertyConfig()
     {
         // TODO: implement
         self::markTestIncomplete('Not implemented');

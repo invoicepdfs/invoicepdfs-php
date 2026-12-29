@@ -141,4 +141,13 @@ class DocumentBrandingInputTest extends TestCase
         // TODO: implement
         self::markTestIncomplete('Not implemented');
     }
+
+    /**
+     * Test attribute "style"
+     */
+    public function testPropertyStyle()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
 }

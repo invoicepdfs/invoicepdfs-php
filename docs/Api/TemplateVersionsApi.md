@@ -37,7 +37,7 @@ $apiInstance = new InvoicePDFs\Api\TemplateVersionsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_classic`, or the `id` of a custom template you created.
+$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_orbit`, or the `id` of a custom template you created.
 $template_version_create_request = new \InvoicePDFs\Model\TemplateVersionCreateRequest(); // \InvoicePDFs\Model\TemplateVersionCreateRequest
 
 try {
@@ -52,7 +52,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
+| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
 | **template_version_create_request** | [**\InvoicePDFs\Model\TemplateVersionCreateRequest**](../Model/TemplateVersionCreateRequest.md)|  | |
 
 ### Return type
@@ -99,7 +99,7 @@ $apiInstance = new InvoicePDFs\Api\TemplateVersionsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_classic`, or the `id` of a custom template you created.
+$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_orbit`, or the `id` of a custom template you created.
 $version = 56; // int | The template version's number, from the template's version list.
 
 try {
@@ -114,7 +114,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
+| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
 | **version** | **int**| The template version&#39;s number, from the template&#39;s version list. | |
 
 ### Return type
@@ -161,7 +161,7 @@ $apiInstance = new InvoicePDFs\Api\TemplateVersionsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_classic`, or the `id` of a custom template you created.
+$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_orbit`, or the `id` of a custom template you created.
 
 try {
     $result = $apiInstance->listTemplateVersions($template_id);
@@ -175,7 +175,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
+| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
 
 ### Return type
 
@@ -221,7 +221,7 @@ $apiInstance = new InvoicePDFs\Api\TemplateVersionsApi(
     new GuzzleHttp\Client(),
     $config
 );
-$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_classic`, or the `id` of a custom template you created.
+$template_id = 'template_id_example'; // string | The template's `id`: a built-in one such as `tpl_orbit`, or the `id` of a custom template you created.
 $version = 56; // int | The template version's number, from the template's version list.
 
 try {
@@ -236,7 +236,7 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
+| **template_id** | **string**| The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. | |
 | **version** | **int**| The template version&#39;s number, from the template&#39;s version list. | |
 
 ### Return type

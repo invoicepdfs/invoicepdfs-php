@@ -264,7 +264,7 @@ class TemplateCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     {
         $this->setIfExists('name', $data ?? [], null);
         $this->setIfExists('description', $data ?? [], null);
-        $this->setIfExists('base_template_id', $data ?? [], 'tpl_modern');
+        $this->setIfExists('base_template_id', $data ?? [], 'tpl_graphite');
         $this->setIfExists('config', $data ?? [], null);
     }
 
@@ -402,7 +402,7 @@ class TemplateCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets base_template_id
      *
-     * @param string|null $base_template_id The built-in design this template adjusts: `tpl_modern` (the default), `tpl_classic`, `tpl_minimal`, `tpl_bold`, `tpl_compact` or `tpl_refined`. Any other id is refused, and it cannot be changed later.
+     * @param string|null $base_template_id The built-in design this template adjusts, `tpl_graphite` by default. `GET /templates` lists them all. One that does not exist is saved as the default. It cannot be changed later.
      *
      * @return self
      */

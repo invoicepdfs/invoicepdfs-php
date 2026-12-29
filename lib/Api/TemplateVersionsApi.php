@@ -136,7 +136,7 @@ class TemplateVersionsApi
      *
      * Create Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplateVersionCreateRequest $template_version_create_request template_version_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createTemplateVersion'] to see the possible values for this operation
      *
@@ -155,7 +155,7 @@ class TemplateVersionsApi
      *
      * Create Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplateVersionCreateRequest $template_version_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createTemplateVersion'] to see the possible values for this operation
      *
@@ -315,7 +315,7 @@ class TemplateVersionsApi
      *
      * Create Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplateVersionCreateRequest $template_version_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createTemplateVersion'] to see the possible values for this operation
      *
@@ -337,7 +337,7 @@ class TemplateVersionsApi
      *
      * Create Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplateVersionCreateRequest $template_version_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createTemplateVersion'] to see the possible values for this operation
      *
@@ -388,7 +388,7 @@ class TemplateVersionsApi
     /**
      * Create request for operation 'createTemplateVersion'
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  \InvoicePDFs\Model\TemplateVersionCreateRequest $template_version_create_request (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createTemplateVersion'] to see the possible values for this operation
      *
@@ -501,7 +501,7 @@ class TemplateVersionsApi
      *
      * Get Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplateVersion'] to see the possible values for this operation
      *
@@ -520,7 +520,7 @@ class TemplateVersionsApi
      *
      * Get Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplateVersion'] to see the possible values for this operation
      *
@@ -680,7 +680,7 @@ class TemplateVersionsApi
      *
      * Get Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplateVersion'] to see the possible values for this operation
      *
@@ -702,7 +702,7 @@ class TemplateVersionsApi
      *
      * Get Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplateVersion'] to see the possible values for this operation
      *
@@ -753,7 +753,7 @@ class TemplateVersionsApi
     /**
      * Create request for operation 'getTemplateVersion'
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getTemplateVersion'] to see the possible values for this operation
      *
@@ -867,7 +867,7 @@ class TemplateVersionsApi
      *
      * List Template Versions
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTemplateVersions'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -885,7 +885,7 @@ class TemplateVersionsApi
      *
      * List Template Versions
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTemplateVersions'] to see the possible values for this operation
      *
      * @throws \InvoicePDFs\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1044,7 +1044,7 @@ class TemplateVersionsApi
      *
      * List Template Versions
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTemplateVersions'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1065,7 +1065,7 @@ class TemplateVersionsApi
      *
      * List Template Versions
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTemplateVersions'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1115,7 +1115,7 @@ class TemplateVersionsApi
     /**
      * Create request for operation 'listTemplateVersions'
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listTemplateVersions'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1213,7 +1213,7 @@ class TemplateVersionsApi
      *
      * Restore Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreTemplateVersion'] to see the possible values for this operation
      *
@@ -1232,7 +1232,7 @@ class TemplateVersionsApi
      *
      * Restore Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreTemplateVersion'] to see the possible values for this operation
      *
@@ -1392,7 +1392,7 @@ class TemplateVersionsApi
      *
      * Restore Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreTemplateVersion'] to see the possible values for this operation
      *
@@ -1414,7 +1414,7 @@ class TemplateVersionsApi
      *
      * Restore Template Version
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreTemplateVersion'] to see the possible values for this operation
      *
@@ -1465,7 +1465,7 @@ class TemplateVersionsApi
     /**
      * Create request for operation 'restoreTemplateVersion'
      *
-     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_classic&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
+     * @param  string $template_id The template&#39;s &#x60;id&#x60;: a built-in one such as &#x60;tpl_orbit&#x60;, or the &#x60;id&#x60; of a custom template you created. (required)
      * @param  int $version The template version&#39;s number, from the template&#39;s version list. (required)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['restoreTemplateVersion'] to see the possible values for this operation
      *

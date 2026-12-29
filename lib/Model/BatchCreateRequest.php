@@ -283,7 +283,7 @@ class BatchCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializab
     {
         $this->setIfExists('operation', $data ?? [], 'render');
         $this->setIfExists('items', $data ?? [], null);
-        $this->setIfExists('template_id', $data ?? [], 'tpl_modern');
+        $this->setIfExists('template_id', $data ?? [], 'tpl_graphite');
         $this->setIfExists('template_version', $data ?? [], null);
         $this->setIfExists('output', $data ?? [], null);
     }
@@ -438,7 +438,7 @@ class BatchCreateRequest implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets template_id
      *
-     * @param string|null $template_id The template every item renders with: a built-in id such as `tpl_modern` (the default) or one of your `ctpl_` templates. An unknown id refuses the whole batch.
+     * @param string|null $template_id The template every item renders with: a built-in id such as `tpl_graphite` (the default) or one of your `ctpl_` templates. One that does not exist prints with `tpl_graphite`, and `template_id` in the answer says so.
      *
      * @return self
      */

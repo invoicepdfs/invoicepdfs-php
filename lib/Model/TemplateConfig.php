@@ -62,7 +62,8 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
         'accent_color' => 'string',
         'font_family' => 'string',
         'header_text' => 'string',
-        'footer_text' => 'string'
+        'footer_text' => 'string',
+        'style' => '\InvoicePDFs\Model\TemplateStyle'
     ];
 
     /**
@@ -77,7 +78,8 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
         'accent_color' => null,
         'font_family' => null,
         'header_text' => null,
-        'footer_text' => null
+        'footer_text' => null,
+        'style' => null
     ];
 
     /**
@@ -90,7 +92,8 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
         'accent_color' => true,
         'font_family' => true,
         'header_text' => true,
-        'footer_text' => true
+        'footer_text' => true,
+        'style' => true
     ];
 
     /**
@@ -183,7 +186,8 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
         'accent_color' => 'accent_color',
         'font_family' => 'font_family',
         'header_text' => 'header_text',
-        'footer_text' => 'footer_text'
+        'footer_text' => 'footer_text',
+        'style' => 'style'
     ];
 
     /**
@@ -196,7 +200,8 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
         'accent_color' => 'setAccentColor',
         'font_family' => 'setFontFamily',
         'header_text' => 'setHeaderText',
-        'footer_text' => 'setFooterText'
+        'footer_text' => 'setFooterText',
+        'style' => 'setStyle'
     ];
 
     /**
@@ -209,7 +214,8 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
         'accent_color' => 'getAccentColor',
         'font_family' => 'getFontFamily',
         'header_text' => 'getHeaderText',
-        'footer_text' => 'getFooterText'
+        'footer_text' => 'getFooterText',
+        'style' => 'getStyle'
     ];
 
     /**
@@ -274,6 +280,7 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
         $this->setIfExists('font_family', $data ?? [], null);
         $this->setIfExists('header_text', $data ?? [], null);
         $this->setIfExists('footer_text', $data ?? [], null);
+        $this->setIfExists('style', $data ?? [], null);
     }
 
     /**
@@ -502,6 +509,40 @@ class TemplateConfig implements ModelInterface, ArrayAccess, \JsonSerializable
             }
         }
         $this->container['footer_text'] = $footer_text;
+
+        return $this;
+    }
+
+    /**
+     * Gets style
+     *
+     * @return \InvoicePDFs\Model\TemplateStyle|null
+     */
+    public function getStyle()
+    {
+        return $this->container['style'];
+    }
+
+    /**
+     * Sets style
+     *
+     * @param \InvoicePDFs\Model\TemplateStyle|null $style style
+     *
+     * @return self
+     */
+    public function setStyle($style)
+    {
+        if (is_null($style)) {
+            array_push($this->openAPINullablesSetToNull, 'style');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('style', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['style'] = $style;
 
         return $this;
     }

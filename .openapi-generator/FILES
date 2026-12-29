@@ -226,6 +226,7 @@ docs/Model/TemplateCreateRequest.md
 docs/Model/TemplateDetail.md
 docs/Model/TemplateDetailResponse.md
 docs/Model/TemplatePatchRequest.md
+docs/Model/TemplateStyle.md
 docs/Model/TemplateSummary.md
 docs/Model/TemplateVersionCreateRequest.md
 docs/Model/TemplateVersionOut.md
@@ -488,6 +489,7 @@ lib/Model/TemplateCreateRequest.php
 lib/Model/TemplateDetail.php
 lib/Model/TemplateDetailResponse.php
 lib/Model/TemplatePatchRequest.php
+lib/Model/TemplateStyle.php
 lib/Model/TemplateSummary.php
 lib/Model/TemplateVersionCreateRequest.php
 lib/Model/TemplateVersionOut.php
@@ -747,6 +749,7 @@ test/Model/TemplateCreateRequestTest.php
 test/Model/TemplateDetailResponseTest.php
 test/Model/TemplateDetailTest.php
 test/Model/TemplatePatchRequestTest.php
+test/Model/TemplateStyleTest.php
 test/Model/TemplateSummaryTest.php
 test/Model/TemplateVersionCreateRequestTest.php
 test/Model/TemplateVersionOutTest.php

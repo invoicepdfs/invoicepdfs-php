@@ -561,7 +561,7 @@ class BrandingProfilePatchRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets show_header_total
      *
-     * @param bool|null $show_header_total Print the total in the header of the first page, beside the document number and dates. false leaves it out; the totals table after the line items always shows the total. Default true. Has no effect on a template without a header total, such as `tpl_refined`, or on a delivery note, which prints no amounts.
+     * @param bool|null $show_header_total Print the total in the header of the first page, beside the document number and dates. false leaves it out; the totals table after the line items always shows the total. Default true. Has no effect on a delivery note, which prints no amounts.
      *
      * @return self
      */
