@@ -69,6 +69,8 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'customer_id' => 'string',
         'source_document_id' => 'string',
         'reason' => 'string',
+        'template_id' => 'string',
+        'template_version' => 'int',
         'data' => 'array<string,mixed>',
         'totals' => '\InvoicePDFs\Model\InvoiceTotalsOut',
         'created_at' => 'string',
@@ -96,6 +98,8 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'customer_id' => null,
         'source_document_id' => null,
         'reason' => null,
+        'template_id' => null,
+        'template_version' => null,
         'data' => null,
         'totals' => null,
         'created_at' => null,
@@ -121,6 +125,8 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'customer_id' => false,
         'source_document_id' => true,
         'reason' => true,
+        'template_id' => false,
+        'template_version' => true,
         'data' => false,
         'totals' => false,
         'created_at' => false,
@@ -226,6 +232,8 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'customer_id' => 'customer_id',
         'source_document_id' => 'source_document_id',
         'reason' => 'reason',
+        'template_id' => 'template_id',
+        'template_version' => 'template_version',
         'data' => 'data',
         'totals' => 'totals',
         'created_at' => 'created_at',
@@ -251,6 +259,8 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'customer_id' => 'setCustomerId',
         'source_document_id' => 'setSourceDocumentId',
         'reason' => 'setReason',
+        'template_id' => 'setTemplateId',
+        'template_version' => 'setTemplateVersion',
         'data' => 'setData',
         'totals' => 'setTotals',
         'created_at' => 'setCreatedAt',
@@ -276,6 +286,8 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         'customer_id' => 'getCustomerId',
         'source_document_id' => 'getSourceDocumentId',
         'reason' => 'getReason',
+        'template_id' => 'getTemplateId',
+        'template_version' => 'getTemplateVersion',
         'data' => 'getData',
         'totals' => 'getTotals',
         'created_at' => 'getCreatedAt',
@@ -379,6 +391,8 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         $this->setIfExists('customer_id', $data ?? [], null);
         $this->setIfExists('source_document_id', $data ?? [], null);
         $this->setIfExists('reason', $data ?? [], null);
+        $this->setIfExists('template_id', $data ?? [], null);
+        $this->setIfExists('template_version', $data ?? [], null);
         $this->setIfExists('data', $data ?? [], null);
         $this->setIfExists('totals', $data ?? [], null);
         $this->setIfExists('created_at', $data ?? [], null);
@@ -445,6 +459,9 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
         }
         if ($this->container['customer_id'] === null) {
             $invalidProperties[] = "'customer_id' can't be null";
+        }
+        if ($this->container['template_id'] === null) {
+            $invalidProperties[] = "'template_id' can't be null";
         }
         if ($this->container['data'] === null) {
             $invalidProperties[] = "'data' can't be null";
@@ -831,6 +848,67 @@ class DocumentOut implements ModelInterface, ArrayAccess, \JsonSerializable
             }
         }
         $this->container['reason'] = $reason;
+
+        return $this;
+    }
+
+    /**
+     * Gets template_id
+     *
+     * @return string
+     */
+    public function getTemplateId()
+    {
+        return $this->container['template_id'];
+    }
+
+    /**
+     * Sets template_id
+     *
+     * @param string $template_id The design it prints with.
+     *
+     * @return self
+     */
+    public function setTemplateId($template_id)
+    {
+        if (is_null($template_id)) {
+            throw new \InvalidArgumentException('non-nullable template_id cannot be null');
+        }
+        $this->container['template_id'] = $template_id;
+
+        return $this;
+    }
+
+    /**
+     * Gets template_version
+     *
+     * @return int|null
+     */
+    public function getTemplateVersion()
+    {
+        return $this->container['template_version'];
+    }
+
+    /**
+     * Sets template_version
+     *
+     * @param int|null $template_version template_version
+     *
+     * @return self
+     */
+    public function setTemplateVersion($template_version)
+    {
+        if (is_null($template_version)) {
+            array_push($this->openAPINullablesSetToNull, 'template_version');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('template_version', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['template_version'] = $template_version;
 
         return $this;
     }

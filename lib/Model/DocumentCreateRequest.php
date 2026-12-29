@@ -79,7 +79,8 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'custom_fields' => '\InvoicePDFs\Model\InvoiceCustomFieldInput[]',
         'payment' => '\InvoicePDFs\Model\InvoicePaymentInput',
         'branding' => '\InvoicePDFs\Model\InvoiceBrandingInput',
-        'branding_profile_id' => 'string'
+        'branding_profile_id' => 'string',
+        'template_id' => 'string'
     ];
 
     /**
@@ -112,7 +113,8 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'custom_fields' => null,
         'payment' => null,
         'branding' => null,
-        'branding_profile_id' => null
+        'branding_profile_id' => null,
+        'template_id' => null
     ];
 
     /**
@@ -143,7 +145,8 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'custom_fields' => false,
         'payment' => true,
         'branding' => true,
-        'branding_profile_id' => true
+        'branding_profile_id' => true,
+        'template_id' => true
     ];
 
     /**
@@ -254,7 +257,8 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'custom_fields' => 'custom_fields',
         'payment' => 'payment',
         'branding' => 'branding',
-        'branding_profile_id' => 'branding_profile_id'
+        'branding_profile_id' => 'branding_profile_id',
+        'template_id' => 'template_id'
     ];
 
     /**
@@ -285,7 +289,8 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'custom_fields' => 'setCustomFields',
         'payment' => 'setPayment',
         'branding' => 'setBranding',
-        'branding_profile_id' => 'setBrandingProfileId'
+        'branding_profile_id' => 'setBrandingProfileId',
+        'template_id' => 'setTemplateId'
     ];
 
     /**
@@ -316,7 +321,8 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'custom_fields' => 'getCustomFields',
         'payment' => 'getPayment',
         'branding' => 'getBranding',
-        'branding_profile_id' => 'getBrandingProfileId'
+        'branding_profile_id' => 'getBrandingProfileId',
+        'template_id' => 'getTemplateId'
     ];
 
     /**
@@ -426,6 +432,7 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         $this->setIfExists('payment', $data ?? [], null);
         $this->setIfExists('branding', $data ?? [], null);
         $this->setIfExists('branding_profile_id', $data ?? [], null);
+        $this->setIfExists('template_id', $data ?? [], null);
     }
 
     /**
@@ -487,6 +494,10 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         if ($this->container['line_items'] === null) {
             $invalidProperties[] = "'line_items' can't be null";
         }
+        if (!is_null($this->container['template_id']) && (mb_strlen($this->container['template_id']) > 64)) {
+            $invalidProperties[] = "invalid value for 'template_id', the character length must be smaller than or equal to 64.";
+        }
+
         return $invalidProperties;
     }
 
@@ -1227,6 +1238,44 @@ class DocumentCreateRequest implements ModelInterface, ArrayAccess, \JsonSeriali
             }
         }
         $this->container['branding_profile_id'] = $branding_profile_id;
+
+        return $this;
+    }
+
+    /**
+     * Gets template_id
+     *
+     * @return string|null
+     */
+    public function getTemplateId()
+    {
+        return $this->container['template_id'];
+    }
+
+    /**
+     * Sets template_id
+     *
+     * @param string|null $template_id template_id
+     *
+     * @return self
+     */
+    public function setTemplateId($template_id)
+    {
+        if (is_null($template_id)) {
+            array_push($this->openAPINullablesSetToNull, 'template_id');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('template_id', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        if (!is_null($template_id) && (mb_strlen($template_id) > 64)) {
+            throw new \InvalidArgumentException('invalid length for $template_id when calling DocumentCreateRequest., must be smaller than or equal to 64.');
+        }
+
+        $this->container['template_id'] = $template_id;
 
         return $this;
     }

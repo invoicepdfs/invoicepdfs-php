@@ -78,7 +78,8 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'terms' => '\InvoicePDFs\Model\InvoiceTermInput[]',
         'custom_fields' => '\InvoicePDFs\Model\InvoiceCustomFieldInput[]',
         'payment' => '\InvoicePDFs\Model\InvoicePaymentInput',
-        'branding' => '\InvoicePDFs\Model\InvoiceBrandingInput'
+        'branding' => '\InvoicePDFs\Model\InvoiceBrandingInput',
+        'template_id' => 'string'
     ];
 
     /**
@@ -110,7 +111,8 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'terms' => null,
         'custom_fields' => null,
         'payment' => null,
-        'branding' => null
+        'branding' => null,
+        'template_id' => null
     ];
 
     /**
@@ -140,7 +142,8 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'terms' => true,
         'custom_fields' => true,
         'payment' => true,
-        'branding' => true
+        'branding' => true,
+        'template_id' => true
     ];
 
     /**
@@ -250,7 +253,8 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'terms' => 'terms',
         'custom_fields' => 'custom_fields',
         'payment' => 'payment',
-        'branding' => 'branding'
+        'branding' => 'branding',
+        'template_id' => 'template_id'
     ];
 
     /**
@@ -280,7 +284,8 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'terms' => 'setTerms',
         'custom_fields' => 'setCustomFields',
         'payment' => 'setPayment',
-        'branding' => 'setBranding'
+        'branding' => 'setBranding',
+        'template_id' => 'setTemplateId'
     ];
 
     /**
@@ -310,7 +315,8 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'terms' => 'getTerms',
         'custom_fields' => 'getCustomFields',
         'payment' => 'getPayment',
-        'branding' => 'getBranding'
+        'branding' => 'getBranding',
+        'template_id' => 'getTemplateId'
     ];
 
     /**
@@ -419,6 +425,7 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         $this->setIfExists('custom_fields', $data ?? [], null);
         $this->setIfExists('payment', $data ?? [], null);
         $this->setIfExists('branding', $data ?? [], null);
+        $this->setIfExists('template_id', $data ?? [], null);
     }
 
     /**
@@ -463,6 +470,10 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
 
         if (!is_null($this->container['currency']) && (mb_strlen($this->container['currency']) < 3)) {
             $invalidProperties[] = "invalid value for 'currency', the character length must be bigger than or equal to 3.";
+        }
+
+        if (!is_null($this->container['template_id']) && (mb_strlen($this->container['template_id']) > 64)) {
+            $invalidProperties[] = "invalid value for 'template_id', the character length must be smaller than or equal to 64.";
         }
 
         return $invalidProperties;
@@ -1241,6 +1252,44 @@ class DocumentPatchRequest implements ModelInterface, ArrayAccess, \JsonSerializ
             }
         }
         $this->container['branding'] = $branding;
+
+        return $this;
+    }
+
+    /**
+     * Gets template_id
+     *
+     * @return string|null
+     */
+    public function getTemplateId()
+    {
+        return $this->container['template_id'];
+    }
+
+    /**
+     * Sets template_id
+     *
+     * @param string|null $template_id template_id
+     *
+     * @return self
+     */
+    public function setTemplateId($template_id)
+    {
+        if (is_null($template_id)) {
+            array_push($this->openAPINullablesSetToNull, 'template_id');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('template_id', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        if (!is_null($template_id) && (mb_strlen($template_id) > 64)) {
+            throw new \InvalidArgumentException('invalid length for $template_id when calling DocumentPatchRequest., must be smaller than or equal to 64.');
+        }
+
+        $this->container['template_id'] = $template_id;
 
         return $this;
     }

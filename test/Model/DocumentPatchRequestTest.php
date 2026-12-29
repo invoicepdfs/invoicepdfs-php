@@ -276,4 +276,13 @@ class DocumentPatchRequestTest extends TestCase
         // TODO: implement
         self::markTestIncomplete('Not implemented');
     }
+
+    /**
+     * Test attribute "template_id"
+     */
+    public function testPropertyTemplateId()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
 }

@@ -77,7 +77,8 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         'terms' => '\InvoicePDFs\Model\InvoiceTermInput[]',
         'custom_fields' => '\InvoicePDFs\Model\InvoiceCustomFieldInput[]',
         'payment' => '\InvoicePDFs\Model\InvoicePaymentInput',
-        'branding' => '\InvoicePDFs\Model\InvoiceBrandingInput'
+        'branding' => '\InvoicePDFs\Model\InvoiceBrandingInput',
+        'template_id' => 'string'
     ];
 
     /**
@@ -108,7 +109,8 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         'terms' => null,
         'custom_fields' => null,
         'payment' => null,
-        'branding' => null
+        'branding' => null,
+        'template_id' => null
     ];
 
     /**
@@ -137,7 +139,8 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         'terms' => false,
         'custom_fields' => false,
         'payment' => true,
-        'branding' => true
+        'branding' => true,
+        'template_id' => true
     ];
 
     /**
@@ -246,7 +249,8 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         'terms' => 'terms',
         'custom_fields' => 'custom_fields',
         'payment' => 'payment',
-        'branding' => 'branding'
+        'branding' => 'branding',
+        'template_id' => 'template_id'
     ];
 
     /**
@@ -275,7 +279,8 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         'terms' => 'setTerms',
         'custom_fields' => 'setCustomFields',
         'payment' => 'setPayment',
-        'branding' => 'setBranding'
+        'branding' => 'setBranding',
+        'template_id' => 'setTemplateId'
     ];
 
     /**
@@ -304,7 +309,8 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         'terms' => 'getTerms',
         'custom_fields' => 'getCustomFields',
         'payment' => 'getPayment',
-        'branding' => 'getBranding'
+        'branding' => 'getBranding',
+        'template_id' => 'getTemplateId'
     ];
 
     /**
@@ -412,6 +418,7 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         $this->setIfExists('custom_fields', $data ?? [], null);
         $this->setIfExists('payment', $data ?? [], null);
         $this->setIfExists('branding', $data ?? [], null);
+        $this->setIfExists('template_id', $data ?? [], null);
     }
 
     /**
@@ -468,6 +475,10 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
         if ($this->container['line_items'] === null) {
             $invalidProperties[] = "'line_items' can't be null";
         }
+        if (!is_null($this->container['template_id']) && (mb_strlen($this->container['template_id']) > 64)) {
+            $invalidProperties[] = "invalid value for 'template_id', the character length must be smaller than or equal to 64.";
+        }
+
         return $invalidProperties;
     }
 
@@ -1126,6 +1137,44 @@ class InvoiceDraftRequest implements ModelInterface, ArrayAccess, \JsonSerializa
             }
         }
         $this->container['branding'] = $branding;
+
+        return $this;
+    }
+
+    /**
+     * Gets template_id
+     *
+     * @return string|null
+     */
+    public function getTemplateId()
+    {
+        return $this->container['template_id'];
+    }
+
+    /**
+     * Sets template_id
+     *
+     * @param string|null $template_id template_id
+     *
+     * @return self
+     */
+    public function setTemplateId($template_id)
+    {
+        if (is_null($template_id)) {
+            array_push($this->openAPINullablesSetToNull, 'template_id');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('template_id', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        if (!is_null($template_id) && (mb_strlen($template_id) > 64)) {
+            throw new \InvalidArgumentException('invalid length for $template_id when calling InvoiceDraftRequest., must be smaller than or equal to 64.');
+        }
+
+        $this->container['template_id'] = $template_id;
 
         return $this;
     }

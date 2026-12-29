@@ -16,6 +16,8 @@ Name | Type | Description | Notes
 **customer_id** | **string** |  |
 **source_document_id** | **string** |  | [optional]
 **reason** | **string** |  | [optional]
+**template_id** | **string** | The design it prints with. |
+**template_version** | **int** |  | [optional]
 **data** | **array<string,mixed>** |  |
 **totals** | [**\InvoicePDFs\Model\InvoiceTotalsOut**](InvoiceTotalsOut.md) |  |
 **created_at** | **string** |  |
