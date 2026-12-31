@@ -58,6 +58,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
       */
     protected static $openAPITypes = [
         'document_type' => 'string',
+        'schema_version' => 'string',
         'data' => '\InvoicePDFs\Model\DocumentInvoiceDataInput',
         'profile' => 'string'
     ];
@@ -71,6 +72,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
       */
     protected static $openAPIFormats = [
         'document_type' => null,
+        'schema_version' => null,
         'data' => null,
         'profile' => null
     ];
@@ -82,6 +84,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
       */
     protected static array $openAPINullables = [
         'document_type' => false,
+        'schema_version' => false,
         'data' => false,
         'profile' => false
     ];
@@ -173,6 +176,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     protected static $attributeMap = [
         'document_type' => 'document_type',
+        'schema_version' => 'schema_version',
         'data' => 'data',
         'profile' => 'profile'
     ];
@@ -184,6 +188,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     protected static $setters = [
         'document_type' => 'setDocumentType',
+        'schema_version' => 'setSchemaVersion',
         'data' => 'setData',
         'profile' => 'setProfile'
     ];
@@ -195,6 +200,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     protected static $getters = [
         'document_type' => 'getDocumentType',
+        'schema_version' => 'getSchemaVersion',
         'data' => 'getData',
         'profile' => 'getProfile'
     ];
@@ -248,6 +254,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
     public const DOCUMENT_TYPE_PROFORMA = 'proforma';
     public const DOCUMENT_TYPE_PURCHASE_ORDER = 'purchase_order';
     public const DOCUMENT_TYPE_DELIVERY_NOTE = 'delivery_note';
+    public const SCHEMA_VERSION__1_0 = '1.0';
 
     /**
      * Gets allowable values of the enum
@@ -269,6 +276,18 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
     }
 
     /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public function getSchemaVersionAllowableValues()
+    {
+        return [
+            self::SCHEMA_VERSION__1_0,
+        ];
+    }
+
+    /**
      * Associative array for storing property values
      *
      * @var mixed[]
@@ -284,6 +303,7 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
     public function __construct(array $data = null)
     {
         $this->setIfExists('document_type', $data ?? [], 'invoice');
+        $this->setIfExists('schema_version', $data ?? [], '1.0');
         $this->setIfExists('data', $data ?? [], null);
         $this->setIfExists('profile', $data ?? [], null);
     }
@@ -320,6 +340,15 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
             $invalidProperties[] = sprintf(
                 "invalid value '%s' for 'document_type', must be one of '%s'",
                 $this->container['document_type'],
+                implode("', '", $allowedValues)
+            );
+        }
+
+        $allowedValues = $this->getSchemaVersionAllowableValues();
+        if (!is_null($this->container['schema_version']) && !in_array($this->container['schema_version'], $allowedValues, true)) {
+            $invalidProperties[] = sprintf(
+                "invalid value '%s' for 'schema_version', must be one of '%s'",
+                $this->container['schema_version'],
                 implode("', '", $allowedValues)
             );
         }
@@ -378,6 +407,45 @@ class DocumentComplianceRequest implements ModelInterface, ArrayAccess, \JsonSer
             );
         }
         $this->container['document_type'] = $document_type;
+
+        return $this;
+    }
+
+    /**
+     * Gets schema_version
+     *
+     * @return string|null
+     * @deprecated
+     */
+    public function getSchemaVersion()
+    {
+        return $this->container['schema_version'];
+    }
+
+    /**
+     * Sets schema_version
+     *
+     * @param string|null $schema_version Accepted for compatibility and changes nothing: `1.0` is the only version.
+     *
+     * @return self
+     * @deprecated
+     */
+    public function setSchemaVersion($schema_version)
+    {
+        if (is_null($schema_version)) {
+            throw new \InvalidArgumentException('non-nullable schema_version cannot be null');
+        }
+        $allowedValues = $this->getSchemaVersionAllowableValues();
+        if (!in_array($schema_version, $allowedValues, true)) {
+            throw new \InvalidArgumentException(
+                sprintf(
+                    "Invalid value '%s' for 'schema_version', must be one of '%s'",
+                    $schema_version,
+                    implode("', '", $allowedValues)
+                )
+            );
+        }
+        $this->container['schema_version'] = $schema_version;
 
         return $this;
     }

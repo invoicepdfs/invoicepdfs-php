@@ -215,6 +215,24 @@ class DocumentInvoiceDataInputTest extends TestCase
     }
 
     /**
+     * Test attribute "notes"
+     */
+    public function testPropertyNotes()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
+     * Test attribute "terms"
+     */
+    public function testPropertyTerms()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test attribute "payment"
      */
     public function testPropertyPayment()

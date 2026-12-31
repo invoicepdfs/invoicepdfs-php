@@ -72,6 +72,8 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
         'discounts' => '\InvoicePDFs\Model\DocumentDiscountInput[]',
         'shipping' => '\InvoicePDFs\Model\DocumentShippingInput',
         'custom_fields' => '\InvoicePDFs\Model\DocumentCustomFieldInput[]',
+        'notes' => '\InvoicePDFs\Model\InvoiceNoteInput[]',
+        'terms' => '\InvoicePDFs\Model\InvoiceTermInput[]',
         'payment' => '\InvoicePDFs\Model\DocumentPaymentInput',
         'branding' => '\InvoicePDFs\Model\DocumentBrandingInput'
     ];
@@ -99,6 +101,8 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
         'discounts' => null,
         'shipping' => null,
         'custom_fields' => null,
+        'notes' => null,
+        'terms' => null,
         'payment' => null,
         'branding' => null
     ];
@@ -124,6 +128,8 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
         'discounts' => false,
         'shipping' => true,
         'custom_fields' => false,
+        'notes' => false,
+        'terms' => false,
         'payment' => true,
         'branding' => true
     ];
@@ -229,6 +235,8 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
         'discounts' => 'discounts',
         'shipping' => 'shipping',
         'custom_fields' => 'custom_fields',
+        'notes' => 'notes',
+        'terms' => 'terms',
         'payment' => 'payment',
         'branding' => 'branding'
     ];
@@ -254,6 +262,8 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
         'discounts' => 'setDiscounts',
         'shipping' => 'setShipping',
         'custom_fields' => 'setCustomFields',
+        'notes' => 'setNotes',
+        'terms' => 'setTerms',
         'payment' => 'setPayment',
         'branding' => 'setBranding'
     ];
@@ -279,6 +289,8 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
         'discounts' => 'getDiscounts',
         'shipping' => 'getShipping',
         'custom_fields' => 'getCustomFields',
+        'notes' => 'getNotes',
+        'terms' => 'getTerms',
         'payment' => 'getPayment',
         'branding' => 'getBranding'
     ];
@@ -355,6 +367,8 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
         $this->setIfExists('discounts', $data ?? [], null);
         $this->setIfExists('shipping', $data ?? [], null);
         $this->setIfExists('custom_fields', $data ?? [], null);
+        $this->setIfExists('notes', $data ?? [], null);
+        $this->setIfExists('terms', $data ?? [], null);
         $this->setIfExists('payment', $data ?? [], null);
         $this->setIfExists('branding', $data ?? [], null);
     }
@@ -869,6 +883,60 @@ class DocumentInvoiceDataInput implements ModelInterface, ArrayAccess, \JsonSeri
             throw new \InvalidArgumentException('non-nullable custom_fields cannot be null');
         }
         $this->container['custom_fields'] = $custom_fields;
+
+        return $this;
+    }
+
+    /**
+     * Gets notes
+     *
+     * @return \InvoicePDFs\Model\InvoiceNoteInput[]|null
+     */
+    public function getNotes()
+    {
+        return $this->container['notes'];
+    }
+
+    /**
+     * Sets notes
+     *
+     * @param \InvoicePDFs\Model\InvoiceNoteInput[]|null $notes Printed under Notes.
+     *
+     * @return self
+     */
+    public function setNotes($notes)
+    {
+        if (is_null($notes)) {
+            throw new \InvalidArgumentException('non-nullable notes cannot be null');
+        }
+        $this->container['notes'] = $notes;
+
+        return $this;
+    }
+
+    /**
+     * Gets terms
+     *
+     * @return \InvoicePDFs\Model\InvoiceTermInput[]|null
+     */
+    public function getTerms()
+    {
+        return $this->container['terms'];
+    }
+
+    /**
+     * Sets terms
+     *
+     * @param \InvoicePDFs\Model\InvoiceTermInput[]|null $terms Printed under Terms.
+     *
+     * @return self
+     */
+    public function setTerms($terms)
+    {
+        if (is_null($terms)) {
+            throw new \InvalidArgumentException('non-nullable terms cannot be null');
+        }
+        $this->container['terms'] = $terms;
 
         return $this;
     }

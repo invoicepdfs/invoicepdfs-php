@@ -89,6 +89,15 @@ class DocumentComplianceRequestTest extends TestCase
     }
 
     /**
+     * Test attribute "schema_version"
+     */
+    public function testPropertySchemaVersion()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test attribute "data"
      */
     public function testPropertyData()

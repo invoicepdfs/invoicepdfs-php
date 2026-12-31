@@ -116,6 +116,15 @@ class DocumentBrandingInputTest extends TestCase
     }
 
     /**
+     * Test attribute "header_text"
+     */
+    public function testPropertyHeaderText()
+    {
+        // TODO: implement
+        self::markTestIncomplete('Not implemented');
+    }
+
+    /**
      * Test attribute "footer_text"
      */
     public function testPropertyFooterText()

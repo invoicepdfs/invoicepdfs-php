@@ -19,6 +19,8 @@ Name | Type | Description | Notes
 **discounts** | [**\InvoicePDFs\Model\DocumentDiscountInput[]**](DocumentDiscountInput.md) |  | [optional]
 **shipping** | [**\InvoicePDFs\Model\DocumentShippingInput**](DocumentShippingInput.md) |  | [optional]
 **custom_fields** | [**\InvoicePDFs\Model\DocumentCustomFieldInput[]**](DocumentCustomFieldInput.md) |  | [optional]
+**notes** | [**\InvoicePDFs\Model\InvoiceNoteInput[]**](InvoiceNoteInput.md) | Printed under Notes. | [optional]
+**terms** | [**\InvoicePDFs\Model\InvoiceTermInput[]**](InvoiceTermInput.md) | Printed under Terms. | [optional]
 **payment** | [**\InvoicePDFs\Model\DocumentPaymentInput**](DocumentPaymentInput.md) |  | [optional]
 **branding** | [**\InvoicePDFs\Model\DocumentBrandingInput**](DocumentBrandingInput.md) |  | [optional]
 

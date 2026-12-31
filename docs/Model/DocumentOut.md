@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 **reason** | **string** |  | [optional]
 **template_id** | **string** | The design it prints with. |
 **template_version** | **int** |  | [optional]
-**data** | **array<string,mixed>** |  |
+**data** | **array<string,mixed>** | The document&#39;s content, in the shape &#x60;data&#x60; takes on the stateless endpoints such as &#x60;POST /documents/calculate&#x60; and &#x60;POST /documents/validate-compliance&#x60;, so it can be sent to them as is. Its state is on the document itself: &#x60;status&#x60;, &#x60;locale&#x60;, &#x60;source_document_id&#x60;. |
 **totals** | [**\InvoicePDFs\Model\InvoiceTotalsOut**](InvoiceTotalsOut.md) |  |
 **created_at** | **string** |  |
 **updated_at** | **string** |  |
